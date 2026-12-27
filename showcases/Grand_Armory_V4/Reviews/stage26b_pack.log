@@ -1,0 +1,22 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:12.464  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Stage26b/Baseline/03_World_x_Wilds_Dual_Altar.blend"
+Info: Saved copy as "03_World_x_Wilds_Dual_Altar.blend"
+Repacked 03_World_x_Wilds_Dual_Altar.blend 083d823e77d84efe25206efe4cebd9254d159fbc1452fa961573694ee8901830
+00:15.437  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Stage26b/Baseline/01_Grand_Cathedral_Overview.blend"
+Info: Saved copy as "01_Grand_Cathedral_Overview.blend"
+Repacked 01_Grand_Cathedral_Overview.blend 207d7c0b4c3fa2982bd15a919ec18a7d99cf3f1ad80d437ea063e843a1b9c9d3
+00:17.981  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Stage26b/Baseline/02_Central_Nave_Oblique.blend"
+Info: Saved copy as "02_Central_Nave_Oblique.blend"
+Repacked 02_Central_Nave_Oblique.blend 9c1f12d2293ac9d60f4abc000c2cda1c38dc85fb8ea9f7ece38530fa540ded8e
+00:21.130  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Stage26b/Baseline/04_South_Portal_Entrance.blend"
+Info: Saved copy as "04_South_Portal_Entrance.blend"
+Repacked 04_South_Portal_Entrance.blend 353cf783511d846c349f3fb2cb0f713e35a3359bb139fa69ac516c3278291829
+00:24.540  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Stage26b/Baseline/Grand_Armory_V4_Master.blend"
+Info: Saved copy as "Grand_Armory_V4_Master.blend"
+Repacked Grand_Armory_V4_Master.blend 61d7d3fd08c0d8269057e2f5bebdeec3587b49c5330b853bdeeade7f713a54a9
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

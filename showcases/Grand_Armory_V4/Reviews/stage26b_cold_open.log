@@ -1,0 +1,80 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.929  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Batches/03_World_x_Wilds_Dual_Altar.blend"
+Sightlines 03_World_x_Wilds_Dual_Altar 21 blocked probes 0
+PASS 03_World_x_Wilds_Dual_Altar.blend 38291681 error 1.6715474149107824e-09 clear 35.0
+00:09.212  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Batches/01_Grand_Cathedral_Overview.blend"
+Overview extent [0.048099199049284724, 0.026066351155702813, 0.9519008009392353, 0.9739336453353522]
+Sightlines 01_Grand_Cathedral_Overview 129 blocked probes 1
+PASS 01_Grand_Cathedral_Overview.blend 38292140 error 1.6715474149107824e-09 clear 1812.1832136955688
+00:18.270  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Batches/02_Central_Nave_Oblique.blend"
+Sightlines 02_Central_Nave_Oblique 24 blocked probes 0
+PASS 02_Central_Nave_Oblique.blend 38270368 error 1.6715474149107824e-09 clear 1.8708286933869707
+00:28.121  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Batches/04_South_Portal_Entrance.blend"
+Sightlines 04_South_Portal_Entrance 24 blocked probes 0
+PASS 04_South_Portal_Entrance.blend 38293987 error 1.6715474149107824e-09 clear 26.0
+00:36.612  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Batches/05_West_Alabaster_Cloister.blend"
+Sightlines 05_West_Alabaster_Cloister 21 blocked probes 0
+PASS 05_West_Alabaster_Cloister.blend 38263835 error 1.6715474149107824e-09 clear 38.58129375345956
+00:45.302  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Batches/06_West_Frost_Apex_Close.blend"
+Sightlines 06_West_Frost_Apex_Close 12 blocked probes 0
+PASS 06_West_Frost_Apex_Close.blend 38262348 error 1.6715474149107824e-09 clear 52.0
+00:53.356  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Batches/07_NW_Forbidden_Legends.blend"
+Sightlines 07_NW_Forbidden_Legends 15 blocked probes 0
+PASS 07_NW_Forbidden_Legends.blend 38269957 error 1.6715474149107824e-09 clear 33.24154027718932
+01:01.635  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Batches/08_NE_Wilds_Frontier.blend"
+Sightlines 08_NE_Wilds_Frontier 12 blocked probes 0
+PASS 08_NE_Wilds_Frontier.blend 38263862 error 1.6715474149107824e-09 clear 25.865034312755125
+01:11.893  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Batches/09_East_14Class_Vault_Wide.blend"
+Sightlines 09_East_14Class_Vault_Wide 52 blocked probes 10
+PASS 09_East_14Class_Vault_Wide.blend 38263871 error 1.6715474149107824e-09 clear 35.869468527917775
+01:27.533  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Batches/10_East_Artian_High_Altar.blend"
+Sightlines 10_East_Artian_High_Altar 16 blocked probes 0
+PASS 10_East_Artian_High_Altar.blend 38261587 error 1.6715474149107824e-09 clear 26.0
+01:49.228  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Batches/Walkthrough_24fps.blend"
+camera channels Walkthrough_24fps {('location', 1), ('rotation_euler', 0), ('location', 0), ('rotation_euler', 2), ('location', 2), ('rotation_euler', 1)}
+camera channels Walkthrough_24fps {('lens', 0)}
+PASS Walkthrough_24fps.blend 38346631 error 1.6715474149107824e-09 clear 26.0
+04:25.508  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Grand_Armory_V4_Master.blend"
+camera channels Walkthrough_24fps {('location', 1), ('rotation_euler', 0), ('location', 0), ('rotation_euler', 2), ('location', 2), ('rotation_euler', 1)}
+camera channels Walkthrough_24fps {('lens', 0)}
+PASS Grand_Armory_V4_Master.blend 38372591 error 1.6715474149107824e-09 clear 26.0
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit
+01_Grand_Cathedral_Overview 38292140 0
+02_Central_Nave_Oblique 38270368 58
+03_World_x_Wilds_Dual_Altar 38291681 0
+04_South_Portal_Entrance 38293987 0
+05_West_Alabaster_Cloister 38263835 0
+06_West_Frost_Apex_Close 38262348 0
+07_NW_Forbidden_Legends 38269957 0
+08_NE_Wilds_Frontier 38263862 0
+09_East_14Class_Vault_Wide 38263871 712
+10_East_Artian_High_Altar 38261587 0
+Walkthrough_24fps 38346631 0
+master 38372591 payload total 421080267
+01_Grand_Cathedral_Overview pilot 1280 720 16 1
+01_Grand_Cathedral_Overview production 3840 2160 128 1
+02_Central_Nave_Oblique pilot 1280 720 16 1
+02_Central_Nave_Oblique production 3840 2160 128 1
+03_World_x_Wilds_Dual_Altar pilot 1280 720 16 1
+03_World_x_Wilds_Dual_Altar production 3840 2160 128 1
+04_South_Portal_Entrance pilot 1280 720 16 1
+04_South_Portal_Entrance production 3840 2160 128 1
+05_West_Alabaster_Cloister pilot 1280 720 16 1
+05_West_Alabaster_Cloister production 3840 2160 128 1
+06_West_Frost_Apex_Close pilot 1280 720 16 1
+06_West_Frost_Apex_Close production 3840 2160 128 1
+07_NW_Forbidden_Legends pilot 1280 720 16 1
+07_NW_Forbidden_Legends production 3840 2160 128 1
+08_NE_Wilds_Frontier pilot 1280 720 16 1
+08_NE_Wilds_Frontier production 3840 2160 128 1
+09_East_14Class_Vault_Wide pilot 1280 720 16 1
+09_East_14Class_Vault_Wide production 3840 2160 128 1
+10_East_Artian_High_Altar pilot 1280 720 16 1
+10_East_Artian_High_Altar production 3840 2160 128 1
+Walkthrough_24fps pilot 960 540 12 12
+Walkthrough_24fps production 1920 1080 48 300

@@ -7,7 +7,8 @@
 - **Wave A (`cbfe9f9`)**: Completed **14/14 Gogmazios family** (`20`–`26`, `9.90/10` avg) + `14×5 = 70` zero-chassis-diff elemental matrix + `25_Gogmazios_IG` V3.1 rigid straight `60.00 BB` pole.
 - **Wave B (`7c19605`)**: Completed **7/7 Star Monsters & Forbidden Elder Dragons** (`27`–`33`, `9.90/10` avg) including rigid straight `63.00 BB` `33_Velkhana_IG` + 4-pivot Frost Butterfly Kinsect.
 - **`v2.0.0` (`9c7423f`)**: Completed **4/4 *MH Wilds* Icons** (`34`–`37`, led by Nolan Lu's *Shatterseal* at **`10.0 / 10`**!) — **38 / 38 Master Weapons**, **`15,938` Pure Sculpted Cubes (`0` meshes)**, **`9.895 / 10` Overall Blind-Audit Average**!
-- **`v2.1.0` (`Grand_Armory_V4` Final Museum Pass — `9.9 / 10`)**: 5-District 38-Weapon Grand Cathedral (`28,910` pure cubes, `163` modular assets, `check_placements.py 0` diff, `0` collisions) rendered 100% on the **RayFlock GPU Cluster** (Blender `5.3.1`, `OPTIX`/`HIP`/`METAL`, `0` local Cycles renders): **10 × 4K (`3840×2160 @ 128 spp`) Stills (`9.92/10` avg, `03` & `10` = `10.0/10`) + 300-Frame (`12.5s`) `1080p @ 48 spp` 24fps Walkthrough (`9.9/10`)**!
+- **`v2.1.0` (`40f94d3` · `Grand_Armory_V4` Final Museum Pass — `9.9 / 10`)**: 5-District 38-Weapon Grand Cathedral (`28,910` pure cubes, `163` modular assets, `check_placements.py 0` diff, `0` collisions) rendered 100% on the **RayFlock GPU Cluster** (Blender `5.3.1`, `OPTIX`/`HIP`/`METAL`, `0` local Cycles renders): **10 × 4K (`3840×2160 @ 128 spp`) Stills (`9.92/10` avg, `03` & `10` = `10.0/10`) + 300-Frame (`12.5s`) `1080p @ 48 spp` 24fps Walkthrough (`9.9/10`)**!
+- **`v2.1.1` (`37_Shatterseal_GS` V3.1 Translucent Crystal Glass & `Grand_Armory_V4` Stage 2.6b Refresh — `10.0 / 10`)**: Upgraded Nolan Lu's *Shatterseal* (`37_Shatterseal_GS`) to genuinely translucent crystal glass (`albedo.png` RGBA `Alpha 95–145` + `Textures/transmission.png` `215–242`, preserving `430` cubes & `0.0 BB` seal), tuned Cycles `Grand_Armory_V4` thin crystal glass (`IOR 1.09` + wired `Alpha` + `0.55×transmission` + `Coat 0.38/0.05` + light-linked `18 W` silver-cyan apse backlight), and selectively re-rendered affected 4K stills `01`–`04` on RayFlock (`03_World_x_Wilds_Dual_Altar` **`10.0 / 10`**, updated 10×4K avg **`9.92 / 10`**) + refreshed 4K posters!
 
 ## Curated 4K Posters & `Grand_Armory_V4` Galleries
 - **All 38 Weapons Master Wall**: [`posters/all_38_weapons_master_poster.png`](posters/all_38_weapons_master_poster.png) (`4096×2560`)
@@ -59,7 +60,7 @@
 | `34` | 冻峰龙连枷片手剑 | Precipice Mateptro | Jin Dahaad | Sword & Shield | ✅ `9.9/10` (`430` cubes) |
 | `35` | 煌雷龙电磁轨道轻弩 | Szelatya Clairgun | Rey Dau | Light Bowgun | ✅ `9.9/10` (`428` cubes) |
 | `36` | 锁刃龙双剑 | Inspired Ywain | Arkveld | Dual Blades | ✅ `9.9/10` (`428` cubes) |
-| `37` | 破碎封镜之剑（玻璃大剑） | Shatterseal *(Wilds Contest #1 by Nolan Lu)* | Design Contest Winner | Great Sword | 🏆 **`10.0/10`** (`430` cubes · 4-Cluster Seal) |
+| `37` | 破碎封镜之剑（玻璃大剑） | Shatterseal *(Wilds Contest #1 by Nolan Lu · V3.1 Translucent Crystal Glass)* | Design Contest Winner | Great Sword | 🏆 **`10.0/10`** (`430` cubes · RGBA + Transmission) |
 
 ## Repository Layout
 - `weapons/<id>_<slug>/` — Authoritative `.bbmodel`, 6-channel PBR `Textures/`, `Source/`, `Variants/`, `Preview/`, `weapon.json`

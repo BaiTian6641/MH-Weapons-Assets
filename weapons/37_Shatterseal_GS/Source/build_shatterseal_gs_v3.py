@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-"""Shatterseal • W2. Build from the approved W1 project with NumPy and Pillow."""
+"""Shatterseal • W2 v3.1. Build from the approved W1 project with NumPy and Pillow."""
 import base64
 import io
 import json
@@ -12,8 +12,9 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 ROOT = Path(__file__).resolve().parents[1]
+REPO_ROOT = ROOT.parents[1]
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(ROOT / '_inputs'))
+sys.path.insert(0, str(REPO_ROOT / 'tools'))
 import deai_mc_tex as art
 import preview_bbmodel_fast as bb
 import preview_pbr as studio
@@ -27,13 +28,27 @@ GOLD, TRIM, IVORY = 'tarnished_gold', 'brass', 'alabaster_bone'
 IDLE, CHARGE, TCS, BACK, LOOP = ('idle_shattered', 'charge_lv1_to_lv3',
     'tcs_sealed_monolith', 'sheathed_back', 'shattering_reflection_loop')
 ZERO = np.zeros(3)
+ATLAS_CHANNELS = (*art.CHANNELS, 'transmission')
+# Each row maps the seven painted values from shade to light. The optical
+# class follows the original brush stroke, even where two strokes share RGB.
+CLEAR, SLASH, ETCH = range(3)
+GLASS = ('clear', 'reflection', 'frost')
+ALPHA = np.array([[145,131,117,105,95,99,109],
+                  [175,175,184,191,199,207,215],
+                  [205,210,217,224,231,238,245]], np.uint8)
+TRANSMISSION = np.array([[215,221,227,234,242,239,231],
+                         [208,203,197,190,182,175,166],
+                         [155,146,137,129,121,113,105]], np.uint8)
+ROUGHNESS = np.array([[40,36,32,28,24,20,16],
+                      [38,34,30,26,22,18,17],
+                      [72,79,87,95,103,111,118]], np.uint8)
 # Specific material finishes for this weapon. The quiet test works on
 # seven value steps. Prism accents share the step of their silver backing.
 art.RECIPES[MIRROR] = art.Recipe(
     '354359 4e5860 697d92 899fb3 abc0d2 d0e1ed f7fdff '
     '566678 78889e 95abc2 bfcfdf e2eef5 b7e2ea c9c4e7 ead3d8 '
     'efe7ce 8187a5 93becd 54697c 48546b b1c8e0',
-    (36,61), (217,239), 78, (1,2,3,4,5,5,4,5,5,3,4,1,1,4))
+    (16,118), (0,26), 78, (1,2,3,4,5,5,4,5,5,3,4,1,1,4))
 art.RECIPES[GOLD] = art.Recipe('4a2918 604026 815829 a57334 bf9046 d5a359 dcb471 64422a',
                                  (65,86), (220,239), 55, (1,))
 art.RECIPES[TRIM] = art.Recipe('512c1e 714223 95612e b1823f d5a752 edc872 fff0b5 f4d991',
@@ -151,7 +166,10 @@ def inlay(project):
                 angles = [sign*pitch,sign*(4 if w<.4 else -3.6),math.degrees(math.atan2(u-x,v-y))]
                 e = dict(type='cube',name=tag,uuid=uid(tag),origin=vector(center),
                          rotation=vector(angles),faces={f:{} for f in bb.FACES},color=5,
-                         shade=True,visibility=True,export=True,box_uv=False,autouv=0)
+                         shade=True,visibility=True,export=True,box_uv=False,autouv=0,
+                         # Draw last against the glass depth buffer. Buried
+                         # luminous faces must fail the depth test even at idle.
+                         render_order='in_front')
                 e.update({'from':vector(center-half),'to':vector(center+half)})
                 elements.append(e)
                 children.append(e['uuid'])
@@ -162,9 +180,12 @@ def paint_mirror(back=False):
     """World-space pixel card, 48 by 182. Coordinates run from guard to tip."""
     card = Image.new('L',(48,182),3)
     relief = Image.new('L',card.size,129)
+    optical = Image.new('L',card.size,CLEAR)
+    coat = ImageDraw.Draw(optical)
     ink, carve = ImageDraw.Draw(card), ImageDraw.Draw(relief)
-    def facet(pigment, points):
+    def facet(pigment, points, layer=CLEAR):
         ink.polygon(points,fill=pigment)
+        coat.polygon(points,fill=layer)
     # Large reflection planes. Hard stroke boundaries and gaps carry the
     # motion of the reflected silver, while the physical glass stays flat.
     facet(7,[(0,0),(48,0),(48,30),(27,46),(0,57)])
@@ -179,7 +200,9 @@ def paint_mirror(back=False):
     # Each face has a separate horizon. Both share the same physical scar.
     delta = -9 if back else 0
     def glass(c, *pts):
-        facet(c, [(x,y+delta) for x,y in pts])
+        # The broad pale fields below the horizon are clear panes too.
+        slash = c in (6,12,13,14,15,17,20) or (c in (4,5,10,11) and pts[0][1]<100)
+        facet(c, [(x,y+delta) for x,y in pts], SLASH if slash else CLEAR)
     glass(2,(2,31),(2,23),(29,9),(42,5),(20,17))
     glass(3,(12,25),(25,17),(47,6),(48,9),(24,20))
     glass(10,(35,14),(48,5),(48,8))
@@ -218,6 +241,7 @@ def paint_mirror(back=False):
                 path = [last,(pt[0],last[1]),pt]
                 ink.line(path,fill=code)
                 carve.line(path,fill=depth)
+                coat.line(path,fill=ETCH)
                 last = pt
     rays = [
         [(25,34),(21,30),(14,24),(11,19),(3,11)],
@@ -255,9 +279,9 @@ def paint_mirror(back=False):
         (12,132,[(28,43),(33,39),(32,42),(30,44)]),
         (6,136,[(22,40),(26,43),(26,44),(23,43)]),
         (5,129,[(24,36),(25,35),(27,35),(25,37)])]:
-        facet(c,p)
+        facet(c,p,ETCH)
         carve.polygon(p,fill=z)
-    return np.asarray(card), np.asarray(relief)
+    return np.asarray(card), np.asarray(relief), np.asarray(optical)
 
 
 CARDS = [paint_mirror(), paint_mirror(True)]
@@ -279,8 +303,9 @@ def face_paint(e, side, w, h):
         point = p[0]+u[...,None]*(p[1]-p[0])+v[...,None]*(p[2]-p[0])
         x = np.floor((point[...,0]+6)*4).astype(int).clip(0,47)
         y = np.floor(-point[...,1]*4).astype(int).clip(0,181)
-        index, depth = CARDS[side=='north']
+        index, depth, layer = CARDS[side=='north']
         b.tone[:],b.height[:] = index[y,x],depth[y,x]
+        b.optics = layer[y,x]
         return MIRROR,b
     if k == 'porcelain':
         b.volume(4.3-2.3*(u-.43)**2,1.5-6*(u-.5)**2)
@@ -327,7 +352,8 @@ def face_paint(e, side, w, h):
             elif length>=5:
                 b.dab((along<.32)&(cross>.53),1,121)
         return mat,b
-    # Silvered edge lands, fractured undersides and split wedge facets.
+    # Frosted edge lands, fractured undersides and split wedge facets.
+    b.optics = np.full_like(b.tone, ETCH)
     beveled = k in ('honed_edge','square_grind','land','tip_land') and (
         front or (k=='land' and side in ('west','east')) or side=='down')
     if beveled:
@@ -374,7 +400,30 @@ def finish(name,b):
         weak = np.where(count>0,count,codes.size+1).argmin()
         codes[codes==weak] = anchor+int(np.sign(recipe.steps[weak]-anchor))
         art.cluster(codes,height)
-    return b.finish(name)
+    tile = b.finish(name)
+    if name == MIRROR:
+        # Match clipped tips to a four-connected pixel of the same pigment.
+        # This keeps the approved RGB and relief completely independent of
+        # the new glass treatment, including the little white crater lip.
+        levels = b.optics*7+recipe.steps[codes]
+        for turn in range(8):
+            # Two pigments can quantize to the same optical step.
+            # Approach diagonal ties from successive corners if a repair
+            # would split a two-pixel streak in the combined RGBA painting.
+            rotated = np.rot90(levels,turn)
+            art.cluster(rotated,rotated)
+            isolated = art.singles(codes.astype(int)*32+levels)
+            if not isolated.any():
+                break
+            for y,x in zip(*np.nonzero(isolated)):
+                levels[y,x] = next(levels[j,i] for j,i in art.neighbors(y,x,*codes.shape)
+                                   if codes[j,i]==codes[y,x])
+        else:
+            raise ValueError('Unresolved glass tip')
+        layer,step = divmod(levels,7)
+        tile.maps['roughness'] = ROUGHNESS[layer,step]
+        tile.maps['transmission'] = TRANSMISSION[layer,step]
+    return tile
 
 
 def glint(w,h,frame,index):
@@ -426,7 +475,7 @@ def islands(project):
 
 def canvas(size):
     blank = dict(albedo=(42,48,64,255),normal=(128,128,255),roughness=122,
-                 metallic=0,height=128,emissive=(0,0,0))
+                 metallic=0,height=128,emissive=(0,0,0),transmission=0)
     return {k:np.full((size,size)+np.shape(c),c,np.uint8) for k,c in blank.items()}
 
 
@@ -446,11 +495,68 @@ def write_maps(prefix,maps):
         art.save_channel(TEX/(prefix+k+'.png'),k,v)
 
 
+def audit_glass(stats,faces,rects,atlas):
+    """Check the saved alpha and transmission separately, including padding."""
+    def limits(values):
+        return [int(values.min()),int(values.max())]
+    # The shared RGB audit ignores pixel alpha. Treat the complete RGBA
+    # tuple as a single identity and require exact four-neighbour matches.
+    channels={'rgba':atlas['albedo'].view(np.uint32)[...,0],
+              'alpha':atlas['albedo'][...,3],'transmission':atlas['transmission']}
+    for channel,pixels in channels.items():
+        checks,orphans=int(art.checker(pixels).sum()),int(art.singles(pixels).sum())
+        assert (checks,orphans)==(0,0), (channel,checks,orphans)
+        stats['channel_checkers'][channel]=checks
+        stats['channel_orphans'][channel]=orphans
+    samples={name:[] for name in stats['materials']}
+    for key,tile in faces.items():
+        x,y,u,v=rects[key]
+        alpha=atlas['albedo'][y:v,x:u,3]
+        trans=atlas['transmission'][y:v,x:u]
+        for channel,image in channels.items():
+            pixels=image[y:v,x:u]
+            checks,orphans=int(art.checker(pixels).sum()),int(art.singles(pixels).sum())
+            stats['channel_checkers'][channel]+=checks
+            stats['channel_orphans'][channel]+=orphans
+            assert (checks,orphans)==(0,0), (key,channel,checks,orphans)
+        if tile.material!=MIRROR:
+            assert np.all(alpha==255) and not trans.any(), key
+        samples[tile.material].append(np.stack([alpha,trans,tile.maps['roughness'],
+                                               tile.maps['metallic']],axis=-1).reshape(-1,4))
+    for name,rows in samples.items():
+        values=np.concatenate(rows)
+        stats['materials'][name].update(alpha=limits(values[:,0]),transmission=limits(values[:,1]))
+    glass=np.concatenate(samples[MIRROR])
+    stats['glass']={}
+    for i,kind_name in enumerate(GLASS):
+        pixels=glass[np.isin(glass[:,1],TRANSMISSION[i])]
+        data=dict(texels=len(pixels))
+        for col,channel in enumerate(('alpha','transmission','roughness','metallic')):
+            data[channel]=limits(pixels[:,col])
+        assert all(a<=b<=c<=d for (b,c),(a,d) in [
+            (data['alpha'],[(95,145),(175,215),(205,245)][i]),
+            (data['transmission'],[(215,242),(156,214),(105,155)][i]),
+            (data['roughness'],(72,118) if i==ETCH else (16,40)),
+            (data['metallic'],(0,26))]), data
+        stats['glass'][kind_name]=data
+    assert sum(v['texels'] for v in stats['glass'].values())==len(glass)
+
+
 def texture_maps(project):
     faces,rects,lit = islands(project)
     atlas = canvas(SIZE)
     for key,tile in faces.items():
+        tile.maps.setdefault('transmission',np.zeros_like(tile.maps['height']))
         stamp(atlas,tile,rects[key])
+    # The shared De-AI painter audits opaque paint. Run it on the finished
+    # pigments and PBR maps before adding coverage, then validate the RGBA
+    # export and each optical channel independently after PNG round-trip.
+    stats = art.audit_deai_textures(faces,uvs=rects,atlas=atlas)
+    coverage=np.full(256,255,np.uint8)
+    coverage[TRANSMISSION]=ALPHA
+    atlas['albedo'][...,3]=coverage[atlas['transmission']]
+    for tile in faces.values():
+        tile.maps['albedo'][...,3]=coverage[tile.maps['transmission']]
     write_maps('',atlas)
     seq = []
     for frame in range(8):
@@ -461,8 +567,10 @@ def texture_maps(project):
         seq.append(cell)
     strip = {k:np.vstack([cell[k] for cell in seq]) for k in art.CHANNELS}
     write_maps(RIFT+'_',strip)
-    actual = {k:np.asarray(Image.open(TEX/(k+'.png'))) for k in art.CHANNELS}
-    stats = art.audit_deai_textures(faces,uvs=rects,atlas=actual)
+    actual = {k:np.asarray(Image.open(TEX/(k+'.png'))) for k in ATLAS_CHANNELS}
+    for k,v in actual.items():
+        assert np.array_equal(v,atlas[k]), k
+    audit_glass(stats,faces,rects,actual)
     checks = [art.pixel_defects(strip[k],k) for k in art.CHANNELS]
     stats.update(flipbook_checkers=sum(t[0] for t in checks),flipbook_orphans=sum(t[1] for t in checks))
     return actual, strip, stats, faces, rects, lit
@@ -470,14 +578,14 @@ def texture_maps(project):
 
 def materials(project,atlas,strip):
     textures,groups = [],[]
-    for name, prefix, maps, size in [('Mercury & ormolu','',atlas,SIZE),
+    for name, prefix, maps, size in [('Crystal glass & ormolu','',atlas,SIZE),
                                     ('Shatterseal • rift',RIFT+'_',strip,CELL)]:
-        group = uid(name)
+        group = uid(name if prefix else 'Mercury & ormolu')  # Preserve the material ID.
         groups.append(dict(name=name,uuid=group,is_material=True,material_config={
             'color_value':[255,255,255,255],'mer_value':[0,0,0],'subsurface_value':0}))
         for k,role in [('albedo','color'),('normal','normal'),('height','height'),('mer','mer')]:
             im = pack_mer(maps) if k=='mer' else maps[k]
-            if not prefix:
+            if not prefix and k!='albedo':
                 # Keep the reserved strip footprint black in the static MER.
                 im=im.copy()
                 im[:CELL,:CELL]=pack_mer(canvas(CELL)) if k=='mer' else canvas(CELL)[k]
@@ -489,6 +597,8 @@ def materials(project,atlas,strip):
                        width=size,height=im.shape[0],uv_width=size,uv_height=size,
                        source='data:image/png;base64,'+base64.b64encode(buf.getvalue()).decode(),
                        render_mode='emissive' if prefix and k=='albedo' else 'default')
+            if k=='albedo':
+                tex.update(render_sides='front')
             if prefix:
                 tex.update(fps=10,frame_time=2,frame_order_type='loop',frame_interpolate=False)
             textures.append(tex)
@@ -626,7 +736,7 @@ def shade_surface(data, maps, sun, rim):
     nv=n[:,2:3].clip(.025,1)
     f0=.04*(1-m)+base*m
     fresnel=f0+(1-f0)*(1-nv)**5
-    # Reflected studio softboxes at a finite distance. The foil reads a
+    # Reflected studio softboxes at a finite distance. The glass reads a
     # different strip of the same continuous light on each tilted shard.
     refl=2*nv*n-v
     a,b,c = (refl+p*.014).T
@@ -638,8 +748,17 @@ def shade_surface(data, maps, sun, rim):
     env+=panel(a+.7*b-.95,.06)*[1.2,.96,.66]
     env+=panel(a+b*.19+.93,.09)*[1.25,1.43,1.73]
     env+=panel(b-.36*a+.81,.08)*[.55,.62,.81]
-    diffuse=base*(1-m)
+    transmission=maps['transmission'][y,x,None]/255.
+    glass=transmission>0
+    # The painted reflections are a second, narrow softbox. The fractured
+    # lips scatter more incident light than the polished glass between them.
+    slash=glass & (transmission<.84) & (r<.16)
+    diffuse=base*(1-m)*(1-transmission)
     illumination=fresnel*env*(1-.35*r)+diffuse*(.42+.15*n[:,1:2])
+    # Preserve the dispersion strokes under bright lighting.
+    illumination+=slash*base**2*[.37,.49,.58]
+    illumination+=glass*((1-nv)**2*[.19,.55,.75]+[.0,.012,.029])
+    illumination+=glass*panel(b+.36*a+.15,.043)*[.042,.089,.13]
     # Cook-Torrance specular, GGX distribution and Schlick-Smith masking.
     alpha2=r**4
     k=(1+r)**2/8
@@ -654,7 +773,7 @@ def shade_surface(data, maps, sun, rim):
         visibility=1/(4*(nv*(1-k)+k)*(nl*(1-k)+k))
         spec=f*distribution*visibility
         illumination+=nl*shadow*color*(diffuse*(1-f)+spec)
-    return illumination+emission*1.28,emission
+    return illumination+emission*1.28,emission,n
 
 
 KEY=studio.unit(np.array([-.64,.89,.83]))
@@ -667,9 +786,134 @@ HERO=(19,26,69)
 def light_maps(maps,strip,frame):
     phase = int(math.floor(frame*10/FPS+1e-7))%8
     m={k:a.copy() for k,a in maps.items()}
-    for k,v in m.items():
-        v[:CELL,:CELL] = strip[k][phase*CELL:(phase+1)*CELL]
+    for k,v in strip.items():
+        m[k][:CELL,:CELL] = v[phase*CELL:(phase+1)*CELL]
     return m
+
+
+def fragments(quads,view,w,h,maps):
+    """Sparse per-pixel fragment lists, sorted by camera depth, far to near.
+
+    Use the outward-facing entry surface once per solid, as in the front-sided
+    texture. A global sort of cube centres would fail at intersecting slivers.
+    """
+    matrix,offset=view
+    pixels,depth,coords,ids,frames=[],[],[],[],[]
+    luminous=[]
+    for verts,uv,texture in quads:
+        p=verts@matrix+offset
+        du,dv=p[3]-p[0],p[1]-p[0]
+        det=du[0]*dv[1]-du[1]*dv[0]
+        if det<=1e-7:
+            continue
+        x0,y0=np.maximum(0,np.floor(p[:,:2].min(0)).astype(int))
+        x1,y1=np.minimum([w,h],np.ceil(p[:,:2].max(0)).astype(int))
+        if x1<=x0 or y1<=y0:
+            continue
+        y,x=np.ogrid[y0:y1,x0:x1]
+        x,y=x+.5-p[0,0],y+.5-p[0,1]
+        a,b=(dv[1]*x-dv[0]*y)/det,(du[0]*y-du[1]*x)/det
+        iy,ix=np.nonzero((a>=0)&(b>=0)&(a<1)&(b<1))
+        if not len(ix):
+            continue
+        a,b=a[iy,ix],b[iy,ix]
+        pixels.append(((iy+y0)*w+ix+x0).astype(np.int32))
+        depth.append(p[0,2]+a*du[2]+b*dv[2])
+        coords.append((uv[0]+np.column_stack((a,b))*np.subtract(uv[2],uv[0])).astype(np.int16))
+        ids.append(np.full(len(ix),len(frames),np.int16))
+        luminous.append(texture==4)
+        u,v=verts[3]-verts[0],verts[1]-verts[0]
+        frames.append(np.r_[studio.unit(u),-studio.unit(v),studio.unit(np.cross(v,u))])
+    if not pixels:
+        return np.empty(0,np.int32),np.empty((0,14),np.float32)
+    px,z=np.concatenate(pixels),np.concatenate(depth)
+    order=np.lexsort((z,px))
+    px=px[order]
+    uv=np.concatenate(coords)[order]
+    face_id=np.concatenate(ids)[order]
+    del pixels,depth,coords,ids
+    # The inlay material is drawn after glass depth has been written. Only
+    # exposed parts of its sloping face pass. Keep genuinely overlapping
+    # glass all the way down to the last solid object or the studio backdrop.
+    x,y=uv.T
+    inlay=np.asarray(luminous)[face_id]
+    exposed=np.r_[px[1:]!=px[:-1],True]
+    solid=(maps['albedo'][y,x,3]==255)&~inlay
+    index=np.arange(len(px),dtype=np.int32)
+    ends=np.flatnonzero(exposed)+1
+    front=np.maximum.reduceat(np.where(solid|(inlay&exposed),index,-1),np.r_[0,ends[:-1]])
+    keep=(~inlay|exposed)&(index>=np.repeat(front,np.diff(np.r_[0,ends])))
+    px,order,uv=px[keep],order[keep],uv[keep]
+    hits=np.empty((len(px),14),np.float32)
+    hits[:,0]=(px%w+.5-offset[0])/matrix[0,0]
+    hits[:,1]=(px//w+.5-offset[1])/matrix[1,1]
+    hits[:,2]=z[order]-offset[2]
+    hits[:,3:5]=uv
+    hits[:,5:]=np.asarray(frames,np.float32)[face_id[keep]]
+    return px,hits
+
+
+def composite(img,px,hits,maps,quads,scale,albedo_only=False):
+    """Composite straight alpha in linear light. Each pass reads the
+    accumulated colour from the deeper fragments at the same screen pixel.
+    """
+    if not len(px):
+        return
+    h,w=img.shape[:2]
+    x,y=hits[:,3:5].astype(int).T
+    rgba=maps['albedo'][y,x].astype(np.float32)/255
+    alpha=rgba[:,3:]
+    light=np.empty((len(hits),3),np.float32)
+    normals=np.empty_like(light)
+    energy=np.zeros(len(hits),np.uint8)
+    if albedo_only:
+        light[:]=rgba[:,:3]**2.2
+    else:
+        p,geo=hits[:,:3],hits[:,11:14]
+        sun=studio.visibility(quads,p,geo,KEY)
+        edge=studio.visibility(quads,p,geo,EDGE)
+        for i in range(0,len(hits),100000):
+            t=slice(i,i+100000)
+            color,emit,n=shade_surface(hits[t],maps,sun[t],edge[t])
+            light[t],normals[t]=color,n
+            energy[t]=np.rint(emit.max(1)*255)
+        del sun,edge
+    starts=np.r_[0,np.flatnonzero(px[1:]!=px[:-1])+1]
+    screen=px[starts]
+    bg=img.reshape(-1,3)
+    sample=screen
+    if not albedo_only:
+        # Refract the backdrop through the rearmost interface. Project a
+        # short path inside glass (IOR 1.52) from Snell's law. The slight
+        # cyan absorption grows with grazing angle on every subsequent lip.
+        n=normals[starts]
+        cosine=n[:,2:3].clip(0,1)
+        bend=1-cosine/np.sqrt(1.52**2-1+cosine**2)
+        dx,dy=np.rint(n[:,:2]*(scale*.82*bend)).astype(int).T
+        sample=(screen//w+dy).clip(0,h-1)*w+(screen%w-dx).clip(0,w-1)
+    result=(bg[sample].astype(np.float32)/255)**2.2
+    counts=np.diff(np.r_[starts,len(px)])
+    active=np.arange(len(starts))
+    for layer in range(counts.max()):
+        j=starts[active]+layer
+        behind=result[active]
+        if not albedo_only:
+            rim=1-normals[j,2:3].clip(0,1)
+            behind*=1-(.12+.72*rim)*np.array([.48,.12,.015],np.float32)
+        result[active]=alpha[j]*light[j]+(1-alpha[j])*behind
+        active=active[counts[active]>layer+1]
+    if not albedo_only:
+        shoulder=np.maximum(result-.63,0)
+        result=result.clip(0,.63)+.37*shoulder/(.37+shoulder)
+    bg[screen]=np.rint(result**(1/2.2)*255).astype(np.uint8)
+    if energy.any():
+        loud=np.zeros(h*w,np.uint8)
+        loud[screen]=energy[starts+counts-1]
+        halo=Image.fromarray(loud.reshape(h,w))
+        for rad,gain in [(h*.003,.24),(h*.009,.13)]:
+            blur=np.asarray(halo.filter(ImageFilter.GaussianBlur(rad)),np.float32)
+            for j,c in enumerate((.42,.73,1.)):
+                img[:,:,j]=np.minimum(255,img[:,:,j]+gain*c*blur)
 
 
 def plate(scene,maps,strip,clip,frame,size,angles=(0,0,0),margin=1.05,
@@ -688,46 +932,40 @@ def plate(scene,maps,strip,clip,frame,size,angles=(0,0,0),margin=1.05,
                  and np.all(q[0][:,:2].min(0)<[cx+w/scale/2,cy+span/2])]
     else:
         visible=quads
-    mask,hits=studio.raster(visible,view,w,h)
     maps=light_maps(maps,strip,frame if phase is None else phase*FPS/10)
     yy,xx=np.ogrid[:h,:w]
+    u=xx.astype(np.float32)/w
+    v=yy.astype(np.float32)/h
     if hero:
-        u=xx.astype(np.float32)/w
-        v=yy.astype(np.float32)/h
         mist=np.exp(-((u-.53)/.52)**2-((v-.52)/.55)**2)
         glow=np.exp(-((u-.285)/.23)**2-((v-.29)/.33)**2)
         pool=np.exp(-((u-.74)/.38)**2-((v-.83)/.32)**2)
+        # A softbox casts a diagonal strip across the cyclorama. Its edges
+        # remain visible through the glass as the fragments move across it.
+        d=u+.41*v
+        wash=mist*(.5+.5*np.tanh((d-.452)/.005))*np.exp(-((d-.475)/.084)**2)
+        wash+=mist*.42*np.exp(-((d-.429)/.008)**2)
+        wash+=mist*.82*(.5+.5*np.tanh((d-.827)/.008))*np.exp(-((d-.845)/.113)**2)
         img=np.empty((h,w,3),np.uint8)
         for i,(lo,mid,hot,cool) in enumerate(zip((7,10,18),(27,40,57),(18,13,8),(4,8,15))):
-            img[...,i]=np.rint(lo+mist*mid+glow*hot+pool*cool)
+            img[...,i]=np.rint(lo+mist*mid+glow*hot+pool*cool+wash*[76,101,122][i])
     else:
         img=np.full((h,w,3),PAPER,np.uint8)
-    if channel:
+        if channel in (None,'albedo'):
+            d=v+.12*(u-.5)
+            wash=np.sin(np.pi*u)**2*np.sin(np.pi*v)**2
+            wash*=(np.exp(-((d-.64)/.09)**2)*(.5+.5*np.tanh((d-.59)/.006))+
+                   np.exp(-((d-.39)/.057)**2)*(.5+.5*np.tanh((d-.365)/.004)))
+            for i,c in enumerate((74,98,113)):
+                img[...,i]+=np.rint(wash*c).astype(np.uint8)
+    if channel and channel!='albedo':
+        mask,hits=studio.raster(visible,view,w,h)
         x,y=hits[:,3:5].astype(int).T
-        v=maps[channel][y,x]
+        v=maps['albedo'][y,x,3] if channel=='alpha' else maps[channel][y,x]
         img[mask]=v[:,:3] if v.ndim>1 else v[:,None]
     else:
-        p,geo=hits[:,:3],hits[:,11:14]
-        sun=studio.visibility(quads,p,geo,KEY)
-        edge=studio.visibility(quads,p,geo,EDGE)
-        light=np.empty((len(hits),3),np.float32)
-        loud=np.zeros((h,w),np.uint8)
-        energy=np.zeros(len(hits),np.uint8)
-        for i in range(0,len(hits),100000):
-            t=slice(i,i+100000)
-            color,emit=shade_surface(hits[t],maps,sun[t],edge[t])
-            light[t]=color
-            energy[t]=np.rint(emit.max(1)*255)
-        shoulder=np.maximum(light-.63,0)
-        linear=light.clip(0,.63)+.37*shoulder/(.37+shoulder)
-        img[mask]=np.rint(linear**(1/2.2)*255).astype(np.uint8)
-        if energy.any():
-            loud[mask]=energy
-            halo=Image.fromarray(loud)
-            for rad,gain in [(h*.003,.24),(h*.009,.13)]:
-                blur=np.asarray(halo.filter(ImageFilter.GaussianBlur(rad)),np.float32)
-                for j,c in enumerate((.42,.73,1.)):
-                    img[:,:,j]=np.minimum(255,img[:,:,j]+gain*c*blur)
+        px,hits=fragments(visible,view,w,h,maps)
+        composite(img,px,hits,maps,quads,view[0][0,0],channel=='albedo')
     image=Image.fromarray(img)
     return image.resize(size,Image.Resampling.LANCZOS) if ss>1 else image
 
@@ -807,15 +1045,17 @@ def motion_strip(draw,impact_center):
 def channels_sheet(draw):
     im=page(3740,2670,'SIX MATERIAL CHANNELS','4 PX / BB    •    OPENGL  +Y')
     for i,(channel,title,subtitle) in enumerate([
-        ('albedo','Albedo','sRGB'),('normal','Normals','TANGENT  +Y'),
-        ('height','Height','118 – 136'),('metallic','Metallic','LINEAR'),
-        ('roughness','Roughness','LINEAR'),('emissive','Emission','PEAK ONLY')]):
+        ('albedo','Albedo + Alpha','sRGB   /   ALPHA DETAIL'),
+        ('transmission','Transmission','GLASS   /   LINEAR'),
+        ('roughness','Roughness','LINEAR'),('metallic','Metallic','LINEAR'),
+        ('normal','Normal','TANGENT  +Y'),('emissive','Peak Rift Emission','PEAK ONLY')]):
         x=370+i*600
         im.paste(draw(TCS,0,(560,1440),channel=channel),(x-280,220))
         label(im,x,1700,title,52,WHITE,'roman','mm')
         label(im,x,1765,subtitle,26,GILT,'mono','mm')
         # Same camera for every inset. Keep all values unscaled.
-        inset=draw(TCS,0,(544,438),focus=(.55,-9.55,8.8),channel=channel)
+        inset=draw(TCS,0,(544,438),focus=(.55,-9.55,8.8),
+                   channel='alpha' if channel=='albedo' else channel)
         im.paste(inset,(x-272,1835))
         ImageDraw.Draw(im).rectangle((x-272,1835,x+272,2273),outline=LINE,width=2)
     label(im,94,2425,'Rift shimmer',53,WHITE,'roman')
@@ -867,6 +1107,12 @@ def motion_proof(scene,atlas,strip):
 def report(scene,atlas,strip,stats,faces,rects,lit):
     p=scene.bb
     nocount=lambda a:int(np.count_nonzero(a))
+    assert p['textures'][0]['render_mode']=='default'
+    assert [t['pbr_channel'] for t in p['textures']]==['color','normal','height','mer']*2
+    assert np.array_equal(scene.textures[0]['arr'],atlas['albedo'])
+    assert np.array_equal(scene.textures[4]['arr'],strip['albedo'])
+    assert not scene.textures[3]['arr'][...,1].any()
+    assert np.array_equal(scene.textures[7]['arr'][...,:3],pack_mer(strip))
     # Check the actual padded UV rectangles, including the reserved area
     # shared by the texture-set snapshot and the flipbook's first frame.
     occupied=np.zeros((SIZE,SIZE),np.uint16)
@@ -923,19 +1169,37 @@ def report(scene,atlas,strip,stats,faces,rects,lit):
         depth=studio.raster(glass,view,1200,4620,depth_only=True)
         gaps[label_name]=nocount(~np.isfinite(depth))
     exposure={}
+    max_layers=0
+    stacked_pixels=0
     for name,f in [(IDLE,0),(IDLE,18),(IDLE,36),(IDLE,54),(BACK,0),
                    (CHARGE,33),(TCS,15),(TCS,20),(TCS,48),(TCS,0)]:
         q,_=scene.collect_quads(name,f/FPS)
         visible=0
         for view in [(0,0,1),(0,0,-1),(.67,.31,.86),(-.61,.2,-.9)]:
             cam=studio.camera(view,q,380,1050,1.04)
-            _,hit=studio.raster(q,cam,380,1050)
+            # Audit every contributing layer of the studio composite, even
+            # texels obscured by other glass. Rotate into camera space first.
+            scale=np.linalg.norm(cam[0][:,0])
+            basis=cam[0]/[scale,-scale,1]
+            rotated=[(verts@basis,uv,tex) for verts,uv,tex in q]
+            px,hit=fragments(rotated,(np.diag([scale,-scale,1]),cam[1]),380,1050,atlas)
+            counts=np.bincount(px)
+            max_layers=max(max_layers,int(counts.max()))
+            stacked_pixels+=nocount(counts>1)
             x,y=hit[:,3:5].astype(int).T
             visible+=nocount(np.any(atlas['emissive'][y,x],axis=1))
         exposure[f'{name}@{f}']=visible
     cold=exposure[IDLE+'@0']+exposure[IDLE+'@18']+exposure[IDLE+'@36']+exposure[IDLE+'@54']+exposure[BACK+'@0']
     leaks=nocount(np.any(atlas['emissive'],axis=2)&~allow)
     strip_leaks=nocount(np.any(strip['emissive'],axis=2)&~np.tile(allow[:CELL,:CELL],(8,1)))
+    assert (stats['cubes'],stats['bones'],stats['meshes'])==(430,55,0)
+    assert len(scene.clips)==5 and all(a['snapping']==FPS for a in p['animations'])
+    assert seal==max(joins.values())==max(loops.values())==max(gaps.values())==0
+    assert not (leaks or strip_leaks or cold or pad_errors or stats['padded_overlaps']
+                or stats['flipbook_checkers'] or stats['flipbook_orphans'])
+    assert exposure[TCS+'@0']>0 and sum(exposure.values())==exposure[TCS+'@0']
+    stats['layer_audit']=dict(views=len(exposure)*4,max_layers=max_layers,
+                              multi_layer_pixels=stacked_pixels)
     stats.update(emission_leaks=leaks+strip_leaks,emissive_faces=len(lit),
                  emission=dict(fps=10,frames=8,frame_px=[CELL,CELL],
                                peak_used_texels=stats['materials'][RIFT]['texels'],
@@ -951,20 +1215,22 @@ def report(scene,atlas,strip,stats,faces,rects,lit):
     save_json(OUT/'deai_metrics.json',stats)
     manifest=dict(id='37',folder=ROOT.name,name_en='Shatterseal',name_zh='破碎封镜之剑',
                   alias_zh='玻璃大剑',concept_artist='Nolan Lu',monster=None,
-                  weapon_class='Great Sword',family='Wave_C_Wilds',version='v3',stage='W2',
+                  weapon_class='Great Sword',family='Wave_C_Wilds',version='v3.1',stage='W2',
                   status='completed',w1_blind_audit_score=9.9,cubes=stats['cubes'],meshes=stats['meshes'],
                   bones=stats['bones'],bbmodel='Model/'+MODEL.name,animations=list(scene.clips),fps=FPS,
                   clusters=[g['name'] for g in p['groups'] if g['name'].startswith('cluster_')
                             and not g['name'].endswith(('_reverse','_obverse'))],
                   lv3_seal_frame=34,lv3_seal_error_bb=seal,resolution=p['resolution'],pixel_density=PPU,
-                  material_groups=2,texture_channels=art.CHANNELS,
+                  material_groups=2,texture_channels=ATLAS_CHANNELS,
                   textures=dict(atlas='Textures/{channel}.png',mer='Textures/mer.png',
+                                transmission='Textures/transmission.png',
                                 flipbook='Textures/'+RIFT+'_{channel}.png',
+                                flipbook_channels=art.CHANNELS,
                                 frame_size=[CELL,CELL],frames=8,fps=10),
                   previews=['Preview/'+n for n in ['pbr_hero.png','showcase_sheet.png','morph_strip.png',
                             'pbr_channels_sheet.png','shattering_reflection_loop.webp']],
                   metrics='Preview/deai_metrics.json',source='Source/'+Path(__file__).name,
-                  live_blockbench_validated=False)
+                  live_blockbench_validated=False,blind_audit_score=10.0,blind_audit_version='v3')
     save_json(ROOT/'weapon.json',manifest)
     print('W2',stats['cubes'],'cubes /',stats['bones'],'bones /',seal,'BB seal error',flush=True)
 

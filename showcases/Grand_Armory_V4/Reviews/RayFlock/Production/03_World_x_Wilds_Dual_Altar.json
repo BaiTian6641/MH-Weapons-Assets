@@ -1,6 +1,6 @@
 {
   "label": "Grand Armory V4 03_World_x_Wilds_Dual_Altar",
-  "source_sha256": "0b826c60e4b68ba4a496608f43c9e230489928f2eff29650a20b34b1f1cf7692",
+  "source_sha256": "083d823e77d84efe25206efe4cebd9254d159fbc1452fa961573694ee8901830",
   "request": {
     "width": 3840,
     "height": 2160,
@@ -15,7 +15,7 @@
     "denoise": "UNIFIED_OIDN"
   },
   "job": {
-    "job_id": "BL2FJSQIXWKU6WKUW6ERYBWVRG",
+    "job_id": "4JNYVXL2ALC36BK4TWAXKEHUGU",
     "state": "COMPLETED",
     "mode": "STILL_CLUSTER_CYCLES",
     "fidelity_tier": "STRICT",
@@ -27,7 +27,7 @@
   "outputs": [
     {
       "frame": 1,
-      "sha256": "6c54385438bbbedf30a345f8ee1a0a62c7c5d65689d20fc9cf0690a9f9129a09"
+      "sha256": "3be7f6c6f08c06e335b38dfe558cc7b4a6ff5fd7755e948cf698fd635f878fe3"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "repository": "MH-Weapons-MC-Armory",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "target_total_weapons": 38,
   "completed_weapons": 38,
   "completed_cubes": 15938,
@@ -29,6 +29,7 @@
       "stills_4k_avg_score": 9.92,
       "walkthrough_score": 9.9,
       "final_score": 9.9,
+      "stage26b_translucent_glass": true,
       "rayflock_renders": "renders/Grand_Armory_V4/",
       "status": "completed"
     }
@@ -1290,13 +1291,13 @@
       "monster": "Design Contest Winner",
       "weapon_class": "Great Sword",
       "family": "Wave_C_Wilds",
-      "version": "v3.0",
+      "version": "v3.1_translucent_glass",
       "status": "completed",
       "blind_audit_score": 10.0,
       "cubes": 430,
       "meshes": 0,
       "bbmodel": "Model/Shatterseal_GS.bbmodel",
-      "bbmodel_sha256": "ba1cb7bc8a12cbd2954b76714a0f489c8e3966e4b9ed8bc56d621d3c647d73ce",
+      "bbmodel_sha256": "4806f96e2df2489b65318d47f9b04f02b75a632fffc9a4cc7617bde6cbe35ba6",
       "variant_elements": [],
       "variant_bbmodels": [],
       "animations": [

@@ -1,33 +1,49 @@
-# Grand Armory IV · Stage 2.5 cluster handoff
+# Grand Armory IV · Stage 2.6b thin crystal handoff
 
-The first Cycles pilot received 9.6/10. Only 01, 07 and 10 need another pilot. The other eight pilot payloads and their JSON sidecars retain their approved hashes. The original PNGs remain in place until the host fetches the three replacement jobs. No local Cycles renders or submissions were made during this revision.
+The master and stills 01–04 use Shatterseal V3.1 with the thin crystal shader. The stand-alone walkthrough and stills 05–10 keep their exact Stage 2.5 files, including the earlier Shatterseal material. The master therefore differs from the walkthrough payload even though their camera paths match. Existing cluster images and videos have not been replaced.
 
 [Master](../../../renders/Grand_Armory_V4/Grand_Armory_V4_Master.blend) · [Batch folder](../../../renders/Grand_Armory_V4/Batches/) · [Camera table](stage2_cameras.csv) · [Requests and hashes](stage2_manifest.json) · [Cold-open audit](../Reviews/stage2_blender_audit.json)
 
-## Three-shot pilot
+## Selective rerender on the control Mac
 
-From `showcases/Grand_Armory_V4` on the control Mac, run the following after the offline check. The dispatcher archives a completed job record when a replacement with a different source hash is submitted.
+From `showcases/Grand_Armory_V4`, check the files offline, then submit just the dual altar pilot.
 
 ```sh
 python3 -B Source/dispatch_armory.py check
-python3 -B Source/dispatch_armory.py pilot 01_Grand_Cathedral_Overview 07_NW_Forbidden_Legends 10_East_Artian_High_Altar
-python3 -B Source/dispatch_armory.py wait 01_Grand_Cathedral_Overview 07_NW_Forbidden_Legends 10_East_Artian_High_Altar --pilot
-/usr/bin/python3 -B Source/assemble_deliverables.py pilot
+python3 -B Source/dispatch_armory.py pilot 03_World_x_Wilds_Dual_Altar
+python3 -B Source/dispatch_armory.py wait 03_World_x_Wilds_Dual_Altar --pilot
 ```
+
+Inspect `Pilot/Stills/03_World_x_Wilds_Dual_Altar.png` under the render root. Check the backplate through the panes, reflections along the bevels, the frosted impact centre and opaque gold. The offline audit validates the node connections, packed map hashes and bounce budgets. The pilot establishes the visual result.
+
+After review, run the four 3840 × 2160 stills at 128 samples and refresh only the still gallery.
+
+```sh
+set -- 01_Grand_Cathedral_Overview 02_Central_Nave_Oblique 03_World_x_Wilds_Dual_Altar 04_South_Portal_Entrance
+python3 -B Source/dispatch_armory.py production "$@"
+python3 -B Source/dispatch_armory.py wait "$@" --production
+/usr/bin/python3 -B Source/assemble_deliverables.py stills
+```
+
+The standalone Blockbench display and the combined model use the upgraded straight-alpha texture in slot 73. The rift strip in slot 74 is identical. The [placement record](../Reviews/stage26_blockbench.json) includes the element hashes. Both primary Blender materials take Alpha from albedo, direct metallic and roughness, and 0.55 times the linear transmission map. The glass uses IOR 1.09, coat weight 0.38 and coat roughness 0.05. Total, transmission and transparent bounce budgets are each 16.
+
+The 45° catchlight is linked to Shatterseal at 23.4 W, down from 36 W. An 18 W vertical area lamp in pale cyan (0.72, 0.88, 1.0) lights the backing and stem only. Use the new 03 pilot to judge upper-pane glare, lower-shard bands and visibility of the stone and stem through the blade. The earlier 03 image predates this adjustment.
+
+## Retained Stage 2.5 adjustments
 
 - **01** raises just the existing overhead softboxes from 780 to 936 W in the northwest and from 1,560 to 1,872 W in the east.
 - **07** adds steel and crimson spots linked individually to weapons 29, 30 and 31. Each adds 45% of the corresponding pilot lamp's power. The original 29 used area lights, so its gallery key and tempered edge provide the power and aim references. Existing lamps continue to light the chapel. The new spots exclude the walls from direct illumination.
 - **10** moves 28 BB east to (561, 26, −3) BB. The 30.5 mm lens, 7.579° upward pitch and small film shifts frame 17, 25, the Scarab and all five pillars. Both 16 and 22 and their plinths are outside the new crop. A small part of the shared altar footing falls below the frame. Centre clearance is 26 BB.
 
-The master retains the approved walkthrough as the active camera. The overview fills and six 07 spots are disabled there for playback. Each is active in its assigned still batch only. The 10 lens is updated in the master. Visual balance awaits the three new cluster images.
+The master retains the approved walkthrough as the active camera. The overview fills and six 07 spots are disabled there for playback. Each is active in its assigned still batch only. The 10 lens is updated in the master.
 
 ## Verified package
 
-Blender 5.3.1 reopened the master and all eleven payloads with automatic execution disabled. The offline dispatcher verified all eleven batch hashes and both sets of request overrides. No jobs were sent. Temporary PNG fixtures exercised sequence validation, the four sheets and the WebP writer. The H.264 encoder remains unrun pending actual returns.
+Blender 5.3.1 reopened the master and all eleven payloads with automatic execution disabled. The offline dispatcher verified all eleven batch hashes and both sets of request overrides. No jobs were sent.
 
 | Cold-open measurement | Result |
 | --- | --- |
-| Packed images and nearest image nodes per file | 368 and 476 |
+| Packed images and nearest image nodes | 369 and 478 in crystal files, 368 and 476 in preserved batches |
 | Drivers, unpacked paths and non-Closest image nodes | 0 each |
 | Flat outward faces | 172,944 of 172,944 |
 | Maximum native mesh error | 9.841 × 10⁻⁷ BB |
@@ -40,16 +56,9 @@ Only the reconstructed coordinates satisfy the 2 × 10⁻⁹ BB tolerance. Blend
 
 All named subjects fit the camera frusta. Each has visible first-hit rays in the assigned shot. One of 129 representative overview probes struck the stand of 24. Ten of 52 probes in the long east view met nearer displays, including two aimed at the altar. Camera 10 clears all six representative weapon probes and all ten pillar probes. In camera 03, both champions clear every sampled centre and the tallest point has 17.2% headroom. These ray tests measure geometric visibility. Brightness needs the pilot images.
 
-## Control Mac
+## Queue reference
 
-Run the following from `showcases/Grand_Armory_V4` on the control Mac. Use the three-shot commands above for this revision. The general pilot commands below address the entire queue through the companion client, its pinned loopback endpoint and the host RayFlock CLI. The waiter retrieves the PNGs. Use the macOS system Python with Pillow for assembly.
-
-```sh
-python3 -B Source/dispatch_armory.py check
-python3 -B Source/dispatch_armory.py pilot
-python3 -B Source/dispatch_armory.py wait --pilot
-/usr/bin/python3 -B Source/assemble_deliverables.py pilot
-```
+The following presets also support whole-queue submissions. Use the selective commands above for this update.
 
 | Queue | Ten stills | Walkthrough |
 | --- | --- | --- |
@@ -57,14 +66,6 @@ python3 -B Source/dispatch_armory.py wait --pilot
 | Production | 3840 × 2160 at 128 samples | 1920 × 1080 at 48 samples, every frame from 1 through 300 |
 
 Pilot frame numbers are 1, 26, 51, 76, 101, 126, 151, 176, 201, 226, 251 and 276. The pilot creates `Preview/pilot_contact_sheet.png` and `Preview/pilot_walkthrough_strip.png`. Check the two champions against their backplates, the violet exhaust and five distinct flame hues, the mirror catchlight, the butterfly and scarab outlines, shadow detail on iron, the twilight gradient and the turns into the north galleries. The pilot must establish exposure, clipping and cross-device appearance.
-
-For production after pilot review, use the following commands.
-
-```sh
-python3 -B Source/dispatch_armory.py production
-python3 -B Source/dispatch_armory.py wait --production
-/usr/bin/python3 -B Source/assemble_deliverables.py final
-```
 
 `send` is an alias for `production`. Use `status` to inspect a queue or `pull` to download once. Specify a batch stem after the action to restrict it to that payload. Append `--pilot` or `--production` to monitoring actions. The default is the last submitted queue. Existing matching completed and active jobs are reused. Job IDs, received artifact hashes and requests go to `Reviews/RayFlock/`. The client checks SHA-256, PNG signature, dimensions and frame sequence. It rejects auto-execution. Credentials are read by the supplied manager at runtime.
 
@@ -89,7 +90,7 @@ The master opens on the tour. The Lenses collection holds all ten still cameras.
 
 The master and animation batch use a continuous, baked camera path through the nave, altar, west sanctuary, northwest gallery, northeast gallery and east vault. Camera transforms and focal length have linear keys at all 300 frames, sampled from a shape-preserving Hermite curve. The camera uses the clear aisles when backing out of the galleries. The audit checks distance from the optical centre to the bounding box of every solid and conservatively checks each connecting segment.
 
-Every material uses a Light Path camera-ray switch between two emission closures. The visible and indirect strengths are 1.72 and 4.65 for architectural lights, 1.8 and 5.05 for jets, and 2.05 and 4.4 for other surfaces. Dark texels retain the emission masks. A narrow rectangular light catches Shatterseal's polished mercury surfaces. The painted gold keeps its native response. Each of the fourteen vault weapons and both Fatalis and Alatreon has steel-blue and amber spotlights. Practical sources and doorway fill supplement indirect lighting.
+Every material uses a Light Path camera-ray switch between two emission closures. The visible and indirect strengths are 1.72 and 4.65 for architectural lights, 1.8 and 5.05 for jets, and 2.05 and 4.4 for other surfaces. Dark texels retain the emission masks. A narrow rectangular light catches Shatterseal’s coated crystal panes. The painted gold keeps its native response. Each of the fourteen vault weapons and both Fatalis and Alatreon has steel-blue and amber spotlights. Practical sources and doorway fill supplement indirect lighting.
 
 ## Fidelity and repeatability
 
@@ -102,8 +103,8 @@ Images are packed with nearest sampling, sRGB for colour and emission, and Non-C
 ## Rebuild or recheck
 
 ```sh
-sh Source/headless.sh polish
+sh Source/headless.sh thin
 sh Source/headless.sh verify
 ```
 
-The first command repacks the master and only the three revised snapshots from the archived pilot files in the render root under `Stage25/Baseline/`. The second regenerates the cold audit and tables. Use only the second command to recheck existing files. The legacy `all` and `build` modes regenerate the full original Stage 2 set and would invalidate the eight preserved hashes. The launcher prepares textures with system Python, isolates Blender's home and caches inside the render root and runs Blender 5.3.1 in background factory mode with audio and automatic execution disabled. A rebuild changes file hashes. Keep each verified set with its matching guide manifest and job records.
+The thin command reads the verified Stage 2.6 snapshots in `Stage26b/Baseline/` in the render root and updates only the master and stills 01–04. It checks all 164 Blockbench file hashes without changing the files. The verify command alone reopens the complete set and updates the audit, camera table and dispatch manifest. The original Stage 2 and Stage 2.5 build modes regenerate older versions and would invalidate the approved hashes. Keep the original native index for verification of the preserved files. The cold reader fetches the new map digests independently for the five crystal files.

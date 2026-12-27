@@ -4,6 +4,8 @@ from pathlib import Path
 sys.dont_write_bytecode=True
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from armory_common import *
+import thin_crystal as thin
+from crystal_stage26 import BASE, TEX, VALUES, DEPTH, CHANNELS
 VIEWS=SHOTS
 import bpy,numpy as np
 from mathutils.bvhtree import BVHTree
@@ -20,7 +22,7 @@ def drivers():
     all_ids=set(bpy.data.user_map())
     all_ids.update(o.node_tree for o in list(bpy.data.materials)+list(bpy.data.worlds)+list(bpy.data.lights) if getattr(o,'node_tree',None))
     return sum(len(o.animation_data.drivers) for o in all_ids if getattr(o,'animation_data',None))
-def texture_audit(moving):
+def texture_audit(moving,glass):
     count=steps=0
     image_hash={}
     for im in bpy.data.images:
@@ -30,6 +32,11 @@ def texture_audit(moving):
     for mat in bpy.data.materials:
         tree=mat.node_tree
         source=meta['materials'][str(mat['source_slot'])]
+        if glass and mat['source_slot']==73:
+            maps=dict(source['maps'])
+            for ch in CHANNELS:
+                maps[ch]=dict(rows=1,sha256=sha(TEX/(ch+'.png')))
+            source=dict(source,maps=maps)
         for k,desc in source['maps'].items():
             t=tree.nodes[k];im=t.image
             check(t.type=='TEX_IMAGE' and t.interpolation=='Closest' and t.outputs[0].is_linked,mat.name,k)
@@ -208,6 +215,60 @@ def cameras(sc,key,points,allowed,tags):
     return dict(min_clearance_bb=minimum,collisions=0,frames_checked=1,camera=coords[0],framing=frame,
         primary_rays=checks,camera_obstructions=len(blocked),clear_pct=100*(1-len(blocked)/max(1,len(checks)))
     )
+def verify_crystal(sc):
+    materials=[m for m in bpy.data.materials if m.get('source_slot')==73]
+    check(len(materials)==2,'body material count')
+    tuned=thin.WASH in sc.objects
+    settings=thin.SETTINGS if tuned else VALUES
+    for mat in materials:
+        t=mat.node_tree
+        bs=t.nodes['Pixel PBR']
+        check(mat.get('shatterseal_finish')=='V3.1 Crystal',mat.name)
+        for ch,socket in [('albedo','Base Color'),('metallic','Metallic'),('roughness','Roughness'),('transmission','Transmission Weight')]:
+            link=bs.inputs[socket].links[0]
+            if tuned and ch=='transmission':
+                scale=link.from_node
+                check(scale.type=='MATH' and scale.operation=='MULTIPLY' and not scale.inputs[1].is_linked and
+                      abs(scale.inputs[1].default_value-.55)<1e-6,mat.name,'throughput')
+                alpha=bs.inputs['Alpha'].links[0].from_socket
+                check(alpha==t.nodes['albedo'].outputs['Alpha'] and mat['thin_crystal'],mat.name,'alpha')
+                link=scale.inputs[0].links[0]
+            check(link.from_node==t.nodes[ch] and link.from_socket.name=='Color',mat.name,socket)
+        check(not any(n.type=='MAP_RANGE' for n in t.nodes),'old mercury override',mat.name)
+        bump=bs.inputs['Normal'].links[0].from_node
+        tangent=bump.inputs['Normal'].links[0].from_node
+        check(tangent.inputs['Color'].links[0].from_node==t.nodes['normal'],'normal texture')
+        for socket,value in settings.items():
+            inp=bs.inputs[socket]
+            check(not inp.is_linked and abs(inp.default_value-value)<1e-6,mat.name,socket)
+        check(t.nodes['albedo'].image.alpha_mode=='CHANNEL_PACKED','straight RGB')
+    depth={ch:getattr(sc.cycles,ch) for ch in DEPTH}
+    check(min(depth.values())>=8,depth)
+    result=dict(materials=[m.name for m in materials],sockets=settings,cycles=depth,
+        direct_transmission=not tuned,map_hashes={ch:sha(TEX/(ch+'.png')) for ch in CHANNELS})
+    if tuned:
+        check(depth==DEPTH,'depth',depth)
+        rim,wall=sc.objects[thin.RIM],sc.objects[thin.WASH]
+        check(abs(rim.data.energy-23.4)<1e-5 and wall.data.energy==18,'local intensity')
+        check(wall.data.shape=='RECTANGLE' and wall.data.size_y>wall.data.size and
+              np.allclose(wall.data.color,[.72,.88,1]),'backplate wash')
+        for lamp,start,target in [(rim,thin.RIM_POS,thin.RIM_TARGET),(wall,thin.WASH_POS,thin.WASH_TARGET)]:
+            check(not lamp.hide_render and lamp.data.type=='AREA',lamp.name)
+            T=np.array(lamp.matrix_world)
+            bb=T[[0,2,1],3]*[16,16,-16]
+            axis=-T[[0,2,1],2]*[1,1,-1]
+            dest=np.array(target)-bb
+            check(np.allclose(bb,start) and np.allclose(axis,dest/np.linalg.norm(dest),atol=1e-6),lamp.name,'aim')
+        linked=wall.light_linking.receiver_collection.objects
+        check(all(o.name.startswith(('auric_mirror_','stand_37_')) for o in linked),'wash spill')
+        check({2964,6965,6968}<={i for o in linked for i in o['cube_ids']},'missing receivers')
+        check(all(o.get('weapon')=='37' for o in rim.light_linking.receiver_collection.objects),'rim spill')
+        result.update(alpha_source='albedo.Alpha',transmission_multiplier=.55,rim_w=round(rim.data.energy,3),
+            rim_angle_deg=math.degrees(math.acos(float(rim.matrix_world[1][2]*-1))),
+            wash_w=wall.data.energy,wash_rgb=list(wall.data.color),wash_receivers=sorted(o.name for o in linked))
+        check(abs(result['rim_angle_deg']-45)<.001,'rim angle')
+    return result
+
 def lookdev(sc,key):
     splits={}
     for mat in bpy.data.materials:
@@ -222,8 +283,9 @@ def lookdev(sc,key):
         check(add.type=='ADD_SHADER' and add.inputs[1].links[0].from_node==mix,'output')
         splits[mat.name]=energy
     mirror=next(m for m in bpy.data.materials if m.get('variant')=='Mercury')
-    for ch in ('Metallic','Roughness'):
-        check(mirror.node_tree.nodes['Pixel PBR'].inputs[ch].links[0].from_node.type=='MAP_RANGE',ch)
+    if sc.get('crystal_stage')!=2.6:
+        for ch in ('Metallic','Roughness'):
+            check(mirror.node_tree.nodes['Pixel PBR'].inputs[ch].links[0].from_node.type=='MAP_RANGE',ch)
     skies=sc.world.node_tree.nodes
     sky=sc.world['sky']
     check(sky==('slate' if key==KEYS[0] else 'twilight'),sky)
@@ -252,7 +314,9 @@ def verify(key,path,master=False):
     check(sc.view_settings.view_transform=='AgX' and sc.view_settings.look=='AgX - Medium High Contrast','AgX')
     check((render.resolution_x,render.resolution_y,render.resolution_percentage,sc.frame_start,sc.frame_end,sc.frame_step)==(a['width'],a['height'],100,1,a['frames'],1),key,'range')
     check(sc.cycles.use_denoising and sc.cycles.denoiser=='OPENIMAGEDENOISE' and not render.use_persistent_data and not sc.cycles.use_adaptive_sampling and sc.cycles.seed==173 and not sc.cycles.use_animated_seed,'sampling')
-    tx=texture_audit(key==MOVIE)
+    glass=sc.get('crystal_stage')==2.6
+    tx=texture_audit(key==MOVIE,glass)
+    if glass:tx['crystal']=verify_crystal(sc)
     g,points,allowed,tags=geometry(sc,key==KEYS[0])
     view=cameras(sc,key,points,allowed,tags)
     g["lookdev"]=lookdev(sc,key)
@@ -280,14 +344,37 @@ def verify(key,path,master=False):
     print('PASS',path.name,path.stat().st_size,'error',g['corner_max_bb'],'clear',view['min_clearance_bb'],flush=True)
     return dict(**a,blend=path.name,bytes=path.stat().st_size,sha256=digest,drivers=count,denoiser=sc.cycles.denoiser,persistent_data=render.use_persistent_data,unpacked_paths=len(external),**tx,**g,**view)
 result={}
-for key in [KEYS[9],KEYS[6],KEYS[0],MOVIE,*KEYS[1:6],*KEYS[7:9]]:
+for key in [KEYS[2],KEYS[0],KEYS[1],*KEYS[3:]]:
     result[key]=verify(key,BATCH/(key+'.blend'))
 master=verify(MOVIE,MASTER,True)
 check(len({tuple(b['camera']['bb']) for k,b in result.items() if k!=MOVIE})==10,'distinct views')
 check(result[MOVIE]['path']==master['path'],'master and batch disagree')
 stage=2.5 if 'polish' in master else 2
 preserved=[]
-if stage==2.5:
+if 'crystal' in master:
+    tuned='alpha_source' in master['crystal']
+    stage='2.6b' if tuned else 2.6
+    baseline=thin.BASELINE if tuned else BASE
+    old=read(baseline/'stage2_blender_audit.json')
+    if tuned:
+        check(thin.bb_hashes()==read(baseline/'bb_hashes.json'),'Blockbench file changed')
+        check(sha(ROOT/'Guide/scene_manifest.json')==sha(baseline/'scene_manifest.json'),'scene manifest')
+        check(master['lookdev']==dict(old['master']['lookdev'],lights=old['master']['lookdev']['lights']+1),'master lighting')
+    check(old['master']['path']==master['path'],'master motion changed')
+    check(master['sha256']!=old['master']['sha256'],'master unchanged')
+    for k,b in result.items():
+        prev=old['batches'][k]
+        for field in ('camera','path','framing','lookdev','polish','weapon_cubes','core_cubes','outward_faces','native_mesh_max_bb','uv_max_delta'):
+            expected=prev.get(field)
+            if field=='lookdev' and tuned and k in KEYS[:4]:
+                expected=dict(expected,lights=expected['lights']+1)
+            check(b.get(field)==expected,k,field,'regression')
+        if k in KEYS[:4]:
+            check(b.get('crystal')==master['crystal'] and b['sha256']!=prev['sha256'],k,'crystal patch')
+        else:
+            check(b['sha256']==prev['sha256'] and sha(BATCH/(k+'.json'))==sha(baseline/(k+'.json')),k,'changed')
+            preserved.append(k)
+elif stage==2.5:
     baseline=OUTPUT/'Stage25/Baseline'
     old=read(baseline/'stage2_blender_audit.json')
     check(master['path']==old['master']['path'],'master path changed')

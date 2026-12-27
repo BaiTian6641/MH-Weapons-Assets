@@ -1,6 +1,6 @@
 {
   "label": "Grand Armory V4 01_Grand_Cathedral_Overview",
-  "source_sha256": "c3e777221cd6943aa606f15fe48228232e3fe8d172ccde552b8b89c5ae25d6d1",
+  "source_sha256": "207d7c0b4c3fa2982bd15a919ec18a7d99cf3f1ad80d437ea063e843a1b9c9d3",
   "request": {
     "width": 3840,
     "height": 2160,
@@ -15,7 +15,7 @@
     "denoise": "UNIFIED_OIDN"
   },
   "job": {
-    "job_id": "V765K34PXGEGVZ7367TNRVYNWE",
+    "job_id": "QS2PZMZRGCZLKMVQ5DXAWBIYJL",
     "state": "COMPLETED",
     "mode": "STILL_CLUSTER_CYCLES",
     "fidelity_tier": "STRICT",
@@ -27,7 +27,7 @@
   "outputs": [
     {
       "frame": 1,
-      "sha256": "e9785dce9bcbb78889803c5cdbdfe48bed758c06ca440f2089e9773dba6feba9"
+      "sha256": "98f4db56003a3d8d4fdf431f70c853e3ffa3fee486d0233a0a718b7dfc44a06a"
     }
   ]
 }

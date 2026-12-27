@@ -22,12 +22,12 @@
         251.869
       ],
       "roughness": [
-        36,
-        61
+        16,
+        118
       ],
       "metallic": [
-        217,
-        239
+        0,
+        26
       ],
       "height": [
         118,
@@ -35,7 +35,15 @@
       ],
       "delta_L_pct": 73.042,
       "quiet_pct": 76.969,
-      "min_face_quiet_pct": 55.102
+      "min_face_quiet_pct": 55.102,
+      "alpha": [
+        95,
+        245
+      ],
+      "transmission": [
+        105,
+        242
+      ]
     },
     "tarnished_gold": {
       "texels": 16464,
@@ -58,7 +66,15 @@
       ],
       "delta_L_pct": 53.678,
       "quiet_pct": 70.791,
-      "min_face_quiet_pct": 55.102
+      "min_face_quiet_pct": 55.102,
+      "alpha": [
+        255,
+        255
+      ],
+      "transmission": [
+        0,
+        0
+      ]
     },
     "alabaster_bone": {
       "texels": 1824,
@@ -81,7 +97,15 @@
       ],
       "delta_L_pct": 19.649,
       "quiet_pct": 82.895,
-      "min_face_quiet_pct": 76.923
+      "min_face_quiet_pct": 76.923,
+      "alpha": [
+        255,
+        255
+      ],
+      "transmission": [
+        0,
+        0
+      ]
     },
     "brass": {
       "texels": 7910,
@@ -104,7 +128,15 @@
       ],
       "delta_L_pct": 64.775,
       "quiet_pct": 79.229,
-      "min_face_quiet_pct": 56.25
+      "min_face_quiet_pct": 56.25,
+      "alpha": [
+        255,
+        255
+      ],
+      "transmission": [
+        0,
+        0
+      ]
     },
     "shatterseal_rift_glow": {
       "texels": 116,
@@ -125,7 +157,15 @@
         131,
         131
       ],
-      "delta_L_pct": 61.131
+      "delta_L_pct": 61.131,
+      "alpha": [
+        255,
+        255
+      ],
+      "transmission": [
+        0,
+        0
+      ]
     }
   },
   "channel_checkers": {
@@ -134,7 +174,10 @@
     "roughness": 0,
     "metallic": 0,
     "height": 0,
-    "emissive": 0
+    "emissive": 0,
+    "rgba": 0,
+    "alpha": 0,
+    "transmission": 0
   },
   "channel_orphans": {
     "albedo": 0,
@@ -142,10 +185,72 @@
     "roughness": 0,
     "metallic": 0,
     "height": 0,
-    "emissive": 0
+    "emissive": 0,
+    "rgba": 0,
+    "alpha": 0,
+    "transmission": 0
   },
   "normal_min_blue": 241,
   "normal_max_length_error": 0.0051081,
+  "glass": {
+    "clear": {
+      "texels": 14599,
+      "alpha": [
+        95,
+        145
+      ],
+      "transmission": [
+        215,
+        242
+      ],
+      "roughness": [
+        16,
+        40
+      ],
+      "metallic": [
+        6,
+        26
+      ]
+    },
+    "reflection": {
+      "texels": 4157,
+      "alpha": [
+        175,
+        215
+      ],
+      "transmission": [
+        166,
+        203
+      ],
+      "roughness": [
+        17,
+        34
+      ],
+      "metallic": [
+        6,
+        15
+      ]
+    },
+    "frost": {
+      "texels": 59256,
+      "alpha": [
+        205,
+        245
+      ],
+      "transmission": [
+        105,
+        155
+      ],
+      "roughness": [
+        72,
+        118
+      ],
+      "metallic": [
+        0,
+        26
+      ]
+    }
+  },
   "flipbook_checkers": 0,
   "flipbook_orphans": 0,
   "pixel_density": 4,
@@ -161,6 +266,11 @@
   "bones": 55,
   "material_groups": 2,
   "min_cube_dimension_bb": 0.32,
+  "layer_audit": {
+    "views": 40,
+    "max_layers": 19,
+    "multi_layer_pixels": 3386940
+  },
   "emission_leaks": 0,
   "emissive_faces": 14,
   "emission": {

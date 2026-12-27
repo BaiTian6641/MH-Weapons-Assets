@@ -1,6 +1,6 @@
 {
   "label": "Grand Armory V4 02_Central_Nave_Oblique",
-  "source_sha256": "b17a07d19c7f745a6b399fe5d910bdb24a1e5425270f84cd313495c5b9d23972",
+  "source_sha256": "9c1f12d2293ac9d60f4abc000c2cda1c38dc85fb8ea9f7ece38530fa540ded8e",
   "request": {
     "width": 3840,
     "height": 2160,
@@ -15,7 +15,7 @@
     "denoise": "UNIFIED_OIDN"
   },
   "job": {
-    "job_id": "NZJOF724NO674OKAFBFR46AT5K",
+    "job_id": "VIO6FMIGL3BPX4FTWRFSKSGX2L",
     "state": "COMPLETED",
     "mode": "STILL_CLUSTER_CYCLES",
     "fidelity_tier": "STRICT",
@@ -27,7 +27,7 @@
   "outputs": [
     {
       "frame": 1,
-      "sha256": "e651b02e5bfc7db7ceebf17d9d4d9a7406ee8d38c194fb4b94deb99824644bb4"
+      "sha256": "33cefb558d40f3243227c7066ff35f52f17d9129c3f9ff65db3aacfaabadb1c5"
     }
   ]
 }

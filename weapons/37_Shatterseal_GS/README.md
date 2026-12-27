@@ -1,7 +1,8 @@
 # Shatterseal · 破碎封镜之剑
 
-**Great Sword · MH Wilds · 37 · W2 v3**  
-Based on [Nolan Lu’s contest concept and four-cluster rig sheet](_inputs/refs/01_nolan_lu_official_concept.png).
+**Great Sword · MH Wilds · 37 · W2 v3.1**
+
+Based on [Nolan Lu’s contest concept and four-cluster rig sheet](../../references/37_Shatterseal_GS/01_nolan_lu_official_concept.png).
 
 [Open the Blockbench project](Model/Shatterseal_GS.bbmodel) · [Play the 24 fps loop](Preview/shattering_reflection_loop.webp) · [Inspect the showcase](Preview/showcase_sheet.png)
 
@@ -9,7 +10,7 @@ Based on [Nolan Lu’s contest concept and four-cluster rig sheet](_inputs/refs/
 
 ## Viewing the model
 
-The Blockbench 5.0 Free project embeds two material groups. The edit pose is the sealed mirror with a cold impact scar. For the suspended silhouette, select `idle_shattered` in Animate. Select `shattering_reflection_loop` for the full action. Material view uses the embedded PBR maps. Enable animated texture playback for the changing colors of the rift. The physical inlays follow the bones even if the texture clock is paused.
+The Blockbench Free project embeds two material groups. In Blockbench 5.2, use Textured view to see the glass alpha. Material view uses the embedded PBR maps and may display the glass as opaque. The edit pose is the sealed mirror with a cold impact scar. For the suspended silhouette, select `idle_shattered` in Animate. Select `shattering_reflection_loop` for the full action and enable animated texture playback for the changing colors of the rift.
 
 The hilt points up along +Y. The +Z face shows the gold spine on the left and the cutting land on the right. The sealed weapon is approximately 66 BB long with a 12 BB blade, a 2 BB mirror core and a 0.56 BB cutting land. The back-carry pose has a fixed 27° cant and a 2.6 BB offset behind the grip. It is a weapon-only pose, with no hunter model attached.
 
@@ -42,17 +43,22 @@ The build projects two hand-authored pixel paintings from the sealed blade onto 
 
 [Six-channel sheet and rift frames](Preview/pbr_channels_sheet.png) · [Texture files](Textures/) · [Manifest](weapon.json)
 
-- The 768 × 768 PNG set is the combined frame-zero atlas. Albedo and emission use sRGB. The normal map uses OpenGL +Y. Height, metallic and roughness use linear 8-bit values. `mer.png` packs metallic, emissive strength and roughness into R, G and B.
-- The upper-left 64 × 64 reservation holds the 14 luminous face islands. Blockbench uses a separate animated material at those UVs and clears the reservation in the embedded static group. Only the outward faces of the inlays use the animated material. All other faces have zero emission.
+- The 768 × 768 PNG set is the combined frame-zero atlas. The embedded `albedo.png` matches the exported straight-alpha RGBA image. The color and emission channels use sRGB. The normal map uses OpenGL +Y. Height, metallic, transmission and roughness use linear 8-bit values. `mer.png` packs metallic, emissive strength and roughness into R, G and B.
+- In Cycles, load [transmission.png](Textures/transmission.png) as Non-Color and connect its Color output to Principled BSDF → Transmission Weight on the same UVs. Use the albedo RGB for Base Color and leave shader Alpha at 1 to avoid applying transparency twice. The studio preview uses an IOR of 1.52.
+- The upper-left 64 × 64 reservation holds the 14 luminous face islands. Blockbench uses a separate animated material at those UVs. The static group's MER has zero emission. The inlays draw last against the glass depth buffer so only exposed parts of the outward faces can glow. For a Cycles animation, enable the rift emission only during the lock and impact, from F106 through F126 in the combined loop.
 - `shatterseal_rift_glow_*.png` holds eight vertically stacked 64 × 64 frames at 10 fps. The inlays stay inside the host fragments until the final catch. Only their slanted edges appear at peak charge. They retract at the break. Each file uses the same layout and two-pixel edge padding.
-- The build specializes the supplied De-AI recipes in memory for this weapon. It keeps the supplied clustering, normal derivation and audit functions. The original tools and W1 project remain unchanged.
+- The build runs the shared De-AI audit on the painted pigments and PBR maps before applying alpha. It checks the saved RGBA pixels, alpha and transmission separately on the atlas and individual islands. The original tools and W1 project remain unchanged.
 
-| Material | Metallic bytes | Roughness bytes | Quiet area |
-|---|---:|---:|---:|
-| Mercury mirror and slate bevels | 217–239 | 36–61 | 76.969% |
-| Antique frame | 220–239 | 65–86 | 70.791% |
-| Polished gold trim | 223–237 | 65–82 | 79.229% |
-| Porcelain | 0 | 137–152 | 82.895% |
+The following ranges are measured on the face islands, in bytes. The glass retains 76.969% quiet area across the three finishes.
+
+| Material | Alpha | Transmission | Metallic | Roughness |
+|---|---:|---:|---:|---:|
+| Clear crystal | 95–145 | 215–242 | 6–26 | 16–40 |
+| Reflection strokes and prism streaks | 175–215 | 166–203 | 6–15 | 17–34 |
+| Frosted crater, cracks and bevels | 205–245 | 105–155 | 0–26 | 72–118 |
+| Antique frame | 255 | 0 | 220–239 | 65–86 |
+| Polished gold trim | 255 | 0 | 223–237 | 65–82 |
+| Porcelain | 255 | 0 | 0 | 137–152 |
 
 ## Verification
 
@@ -64,11 +70,11 @@ The build projects two hand-authored pixel paintings from the sealed blade onto 
 - The full atlas and all eight strip frames have zero emission outside the allowed inlay islands and their padding. Four viewing angles at four idle times and the back-carry pose show zero visible emission.
 - All 3,440 exported cube corners match the opening TCS pose with 0.0 BB maximum deviation throughout charge F34–40. The three clip joins and three loop boundaries have 0.0 BB maximum deviation. A separate glass-only coverage test at 100 samples per BB on each axis finds zero uncovered samples on either side of the sealed rectangle.
 
-The supplied Blockbench reader and NumPy rasterizer evaluate the saved project. The studio previews use GGX lighting, shadow maps and analytic softbox reflections. Lighting and texture playback can differ in a live editor. Live Blockbench and in-game validation have not been run. No Blender rendering is involved.
+The supplied Blockbench reader and NumPy rasterizer evaluate the saved project. The CPU studio renderer sorts overlapping surfaces per pixel and composites them back to front in linear light. It uses GGX lighting, Fresnel reflections, a refracted studio backdrop and cool absorption along the edges. Live Blockbench and in-game validation have not been run. No Blender rendering is involved.
 
 ## Rebuild
 
-Run from the weapon directory with Python 3, NumPy and Pillow. The build reads [the approved W1 model](Model/Shatterseal_GS_W1.bbmodel) and the local `_inputs` modules. It writes the W2 model, texture maps, manifest, audit and four PNG previews.
+Run from the weapon directory with Python 3, NumPy and Pillow. The build reads [the approved W1 model](Model/Shatterseal_GS_W1.bbmodel) and imports the texture and preview modules from [the repository tools directory](../../tools/). It writes the W2 model, texture maps, manifest, audit and four PNG previews.
 
 ```sh
 ./Source/build_shatterseal_gs_v3.py

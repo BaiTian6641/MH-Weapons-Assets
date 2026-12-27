@@ -1,0 +1,27 @@
+{
+  "files": {
+    "weapon_37_Shatterseal_GS.bbmodel": {
+      "cubes": 430,
+      "changed_slot": 73,
+      "elements_sha256": "405ebe9e5a24c6b43ed45ead251c19033d25e299d317450874d01eee27d3aa33",
+      "sha256": "673ae3e6fafd6cfeff135727d4ef0af78081f28d1fb807eac8b675b9f0f80039"
+    },
+    "Grand_Armory_V4.bbmodel": {
+      "cubes": 28910,
+      "changed_slot": 73,
+      "elements_sha256": "f8350bad68319f21c3165740de06e7fc16e3de3cd266374f37407d327b73ac50",
+      "sha256": "f69ab6b5a5d234204d86a472bb0b39c55f9c5fe7f0585f0af0680bd052edafca"
+    }
+  },
+  "placements": "163 件素材，5 个分区，28910 个元素，0 个元素有差异",
+  "exit_code": 0,
+  "embedded_albedo_matches": true,
+  "opaque_emitting_transmission_pixels": 0,
+  "maps": {
+    "albedo": "9cabc62dbd2548ab952d11c131c820a6072993fa2f3b3a0d2dde6e5f74523d8f",
+    "metallic": "b05c8a35d6cd0bad1e05ade3c526b51bc657c5a5ac41bcfa89ea430b62b84519",
+    "roughness": "02b587c62b877c5dd2e94e2bb931068f28d263612a8634f3c6b4cc169b89f530",
+    "normal": "81b61a92833350b40f83c3352176121417408197ef3a845fa0cbb3eb2e9dd152",
+    "transmission": "4c0b404946e7c22d53403e6b496893ec57353b878709be3e4bd77d3fa36e7070"
+  }
+}

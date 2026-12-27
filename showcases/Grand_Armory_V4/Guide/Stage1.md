@@ -55,8 +55,8 @@ export PYTHONDONTWRITEBYTECODE=1
 /usr/bin/python3 Source/boards.py
 ```
 
-The checker joins its scene argument to the showcase root. The local relative symlink `showcases/Grand_Armory_V4/Model` inside V4 points back to V4's own `Model` directory so the requested repository-root command resolves to the same file. Verification creates that alias if absent. A checkout without symlink support can use `--scene Model/Grand_Armory_V4.bbmodel` with the same first two arguments.
+The checker resolves its scene argument relative to the showcase root. The verification script creates a temporary directory link for the original repository-root invocation and removes it on exit. For a direct check without the link, run the following from the repository root.
 
 ```sh
-python3 tools/check_placements.py showcases/Grand_Armory_V4 showcases/Grand_Armory_V4/Guide/placements.csv --scene showcases/Grand_Armory_V4/Model/Grand_Armory_V4.bbmodel
+python3 tools/check_placements.py showcases/Grand_Armory_V4 showcases/Grand_Armory_V4/Guide/placements.csv --scene Model/Grand_Armory_V4.bbmodel
 ```

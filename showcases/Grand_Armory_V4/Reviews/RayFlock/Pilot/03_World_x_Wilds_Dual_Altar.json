@@ -1,6 +1,6 @@
 {
   "label": "Grand Armory V4 Pilot 03_World_x_Wilds_Dual_Altar",
-  "source_sha256": "0b826c60e4b68ba4a496608f43c9e230489928f2eff29650a20b34b1f1cf7692",
+  "source_sha256": "083d823e77d84efe25206efe4cebd9254d159fbc1452fa961573694ee8901830",
   "request": {
     "width": 1280,
     "height": 720,
@@ -15,7 +15,7 @@
     "denoise": "UNIFIED_OIDN"
   },
   "job": {
-    "job_id": "JD2CUE3VFGSJEY2H6WZRB26XTD",
+    "job_id": "GBIOPG5GS2RFRRMYD5TFAO35Q5",
     "state": "COMPLETED",
     "mode": "STILL_CLUSTER_CYCLES",
     "fidelity_tier": "STRICT",
@@ -27,7 +27,7 @@
   "outputs": [
     {
       "frame": 1,
-      "sha256": "41bd0dccab57203d7a5c6051cab66a546d2761db2fab60310600bf6756f9f153"
+      "sha256": "da19ce5023e3497b30a97c836ddecb0f6160bd4e24f7cc50ac13a533ac6e890a"
     }
   ]
 }

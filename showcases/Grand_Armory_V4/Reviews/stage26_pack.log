@@ -1,0 +1,29 @@
+163 件素材，5 个分区，28910 个元素，0 个元素有差异
+ 
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:13.231  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Stage26/Baseline/03_World_x_Wilds_Dual_Altar.blend"
+Info: No new files have been packed
+Info: Saved copy as "03_World_x_Wilds_Dual_Altar.blend"
+Packed 03_World_x_Wilds_Dual_Altar.blend 80b6be2989cae3cb704f0537212c40c91c85b761451c8fdec1dcecf455514e26
+00:23.111  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Stage26/Baseline/01_Grand_Cathedral_Overview.blend"
+Info: No new files have been packed
+Info: Saved copy as "01_Grand_Cathedral_Overview.blend"
+Packed 01_Grand_Cathedral_Overview.blend 01faf70665cf9867f1d17bffb0a935c70fd2c6558ed956a74c5c65a25139a2f3
+00:29.861  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Stage26/Baseline/02_Central_Nave_Oblique.blend"
+Info: No new files have been packed
+Info: Saved copy as "02_Central_Nave_Oblique.blend"
+Packed 02_Central_Nave_Oblique.blend 9a258bc4713b3d4bdce9aba5b3fdc54cd56e07a1896e0a8354e666ca25915c12
+00:41.196  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Stage26/Baseline/04_South_Portal_Entrance.blend"
+Info: No new files have been packed
+Info: Saved copy as "04_South_Portal_Entrance.blend"
+Packed 04_South_Portal_Entrance.blend 328e26f51e49a08a1f5464959ece80669680b20679c02d252f2c394933016d0e
+00:52.323  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Stage26/Baseline/Grand_Armory_V4_Master.blend"
+Info: No new files have been packed
+Info: Saved copy as "Grand_Armory_V4_Master.blend"
+Packed Grand_Armory_V4_Master.blend 99ee4388774d850d4b0d1d448e12656fd270dd633823eb44aac702a09ac500cc
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

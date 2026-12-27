@@ -3,16 +3,25 @@ from core import *
 import io
 route=[[0,360],[0,-56],[0,0],[-320,0],[-408,0],[-320,0],[-320,-318],[-320,0],
        [324,0],[324,-320],[324,0],[678,0],[324,0],[0,0],[0,360]]
-def check():
+def placement_check():
     root='showcases/Grand_Armory_V4'
     cmd=f'python3 tools/check_placements.py {root} {root}/Guide/placements.csv --scene {root}/Model/Grand_Armory_V4.bbmodel'
     # The repository checker resolves --scene relative to the showcase root.
     alias=ROOT/root/'Model'
-    if not alias.exists():
-        alias.parent.mkdir(parents=True,exist_ok=True)
-        alias.symlink_to('../../Model',target_is_directory=True)
-    assert alias.resolve()==ROOT/'Model'
-    proc=subprocess.run(cmd.split(),cwd=REPO,text=True,capture_output=True)
+    # Use a temporary directory entry only for the exact repository-root invocation.
+    alias.parent.mkdir(parents=True,exist_ok=True)
+    alias.symlink_to('../../Model',target_is_directory=True)
+    try:
+        assert alias.resolve()==ROOT/'Model'
+        return subprocess.run(cmd.split(),cwd=REPO,text=True,capture_output=True)
+    finally:
+        alias.unlink()
+        alias.parent.rmdir()
+        alias.parent.parent.rmdir()
+
+def check():
+    proc=placement_check()
+    cmd=' '.join(proc.args)
     print(proc.stdout,proc.stderr)
     assert proc.returncode==0
     bb=json.loads(MODEL.read_bytes())

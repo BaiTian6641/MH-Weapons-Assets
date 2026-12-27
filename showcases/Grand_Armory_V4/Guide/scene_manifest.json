@@ -8953,7 +8953,8 @@
         "shatterseal_rift_glow_mer": "weapons/37_Shatterseal_GS/Textures/shatterseal_rift_glow_mer.png",
         "shatterseal_rift_glow_metallic": "weapons/37_Shatterseal_GS/Textures/shatterseal_rift_glow_metallic.png",
         "shatterseal_rift_glow_normal": "weapons/37_Shatterseal_GS/Textures/shatterseal_rift_glow_normal.png",
-        "shatterseal_rift_glow_roughness": "weapons/37_Shatterseal_GS/Textures/shatterseal_rift_glow_roughness.png"
+        "shatterseal_rift_glow_roughness": "weapons/37_Shatterseal_GS/Textures/shatterseal_rift_glow_roughness.png",
+        "transmission": "weapons/37_Shatterseal_GS/Textures/transmission.png"
       },
       "source_slot_to_scene": {
         "0": 73,

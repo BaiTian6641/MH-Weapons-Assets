@@ -1,15 +1,15 @@
 {
-  "stage": 2.5,
+  "stage": "2.6b",
   "blender": "5.3.1",
   "master": {
     "file": "Grand_Armory_V4_Master.blend",
-    "sha256": "08f9764f88a923401c8faef9078a62d5ef1ca3d1e4b26bccd866b151583398c8"
+    "sha256": "61d7d3fd08c0d8269057e2f5bebdeec3587b49c5330b853bdeeade7f713a54a9"
   },
   "root": "renders/Grand_Armory_V4",
   "batches": {
     "01_Grand_Cathedral_Overview": {
       "file": "Batches/01_Grand_Cathedral_Overview.blend",
-      "sha256": "c3e777221cd6943aa606f15fe48228232e3fe8d172ccde552b8b89c5ae25d6d1",
+      "sha256": "207d7c0b4c3fa2982bd15a919ec18a7d99cf3f1ad80d437ea063e843a1b9c9d3",
       "pilot": {
         "width": 1280,
         "height": 720,
@@ -39,7 +39,7 @@
     },
     "02_Central_Nave_Oblique": {
       "file": "Batches/02_Central_Nave_Oblique.blend",
-      "sha256": "b17a07d19c7f745a6b399fe5d910bdb24a1e5425270f84cd313495c5b9d23972",
+      "sha256": "9c1f12d2293ac9d60f4abc000c2cda1c38dc85fb8ea9f7ece38530fa540ded8e",
       "pilot": {
         "width": 1280,
         "height": 720,
@@ -69,7 +69,7 @@
     },
     "03_World_x_Wilds_Dual_Altar": {
       "file": "Batches/03_World_x_Wilds_Dual_Altar.blend",
-      "sha256": "0b826c60e4b68ba4a496608f43c9e230489928f2eff29650a20b34b1f1cf7692",
+      "sha256": "083d823e77d84efe25206efe4cebd9254d159fbc1452fa961573694ee8901830",
       "pilot": {
         "width": 1280,
         "height": 720,
@@ -99,7 +99,7 @@
     },
     "04_South_Portal_Entrance": {
       "file": "Batches/04_South_Portal_Entrance.blend",
-      "sha256": "977d7b971d2ef6c673d506a146b225eb860d46b3e9b15c00d091dd4f7a70f954",
+      "sha256": "353cf783511d846c349f3fb2cb0f713e35a3359bb139fa69ac516c3278291829",
       "pilot": {
         "width": 1280,
         "height": 720,
