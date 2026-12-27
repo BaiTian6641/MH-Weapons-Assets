@@ -1,0 +1,41 @@
+{
+  "id": "15",
+  "folder": "15_Gogmazios_DB",
+  "name_en": "Eternal Cusp",
+  "name_zh": "巨戟龙双剑",
+  "monster": "Gogmazios",
+  "weapon_class": "Dual Blades",
+  "family": "Gogmazios",
+  "version": "v3.5",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 400,
+  "meshes": 0,
+  "bbmodel": "Model/Gogmazios_DB.bbmodel",
+  "bbmodel_sha256": "01ec28c22943239204c524119dbeebb4dff8914b8ced9d2e98b33ae793251904",
+  "variant_elements": [
+    "fire_blast",
+    "dragon_violet",
+    "thunder_gold",
+    "ice_cyan",
+    "poison_green"
+  ],
+  "variant_bbmodels": [
+    "Variants/Gogmazios_DB_dragon_violet.bbmodel",
+    "Variants/Gogmazios_DB_fire_blast.bbmodel",
+    "Variants/Gogmazios_DB_ice_cyan.bbmodel",
+    "Variants/Gogmazios_DB_poison_green.bbmodel",
+    "Variants/Gogmazios_DB_thunder_gold.bbmodel"
+  ],
+  "animations": [
+    "sheathed_back",
+    "unsheathe_split",
+    "dual_wield_idle",
+    "demon_mode_ignite",
+    "demon_flurry_loop"
+  ],
+  "resolution": {
+    "width": 704,
+    "height": 704
+  }
+}

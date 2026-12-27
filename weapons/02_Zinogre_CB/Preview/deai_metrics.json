@@ -1,0 +1,352 @@
+{
+  "faces": 2580,
+  "texels": 113706,
+  "atlas": [
+    1024,
+    1024
+  ],
+  "min_uv_det": 4,
+  "uv_overlaps": 0,
+  "atlas_checkers": 0,
+  "atlas_orphans": 0,
+  "dark_frames": 0,
+  "white_rims": 0,
+  "checkers": 0,
+  "orphans": 0,
+  "materials": {
+    "fulgur": {
+      "texels": 320,
+      "faces": 12,
+      "luma": [
+        102.147,
+        238.63
+      ],
+      "roughness": [
+        91,
+        107
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        124,
+        132
+      ],
+      "delta_L_pct": 53.523
+    },
+    "gunmetal": {
+      "texels": 9792,
+      "faces": 174,
+      "luma": [
+        30.807,
+        202.109
+      ],
+      "roughness": [
+        85,
+        118
+      ],
+      "metallic": [
+        197,
+        226
+      ],
+      "height": [
+        123,
+        133
+      ],
+      "delta_L_pct": 67.177,
+      "quiet_pct": 89.941,
+      "min_face_quiet_pct": 75.0
+    },
+    "jade_scale": {
+      "texels": 12230,
+      "faces": 294,
+      "luma": [
+        42.415,
+        158.72
+      ],
+      "roughness": [
+        141,
+        175
+      ],
+      "metallic": [
+        6,
+        15
+      ],
+      "height": [
+        123,
+        132
+      ],
+      "delta_L_pct": 45.61,
+      "quiet_pct": 95.585,
+      "min_face_quiet_pct": 56.25
+    },
+    "honed_steel": {
+      "texels": 6060,
+      "faces": 170,
+      "luma": [
+        45.676,
+        234.513
+      ],
+      "roughness": [
+        63,
+        85
+      ],
+      "metallic": [
+        219,
+        236
+      ],
+      "height": [
+        125,
+        134
+      ],
+      "delta_L_pct": 74.054,
+      "quiet_pct": 68.63,
+      "min_face_quiet_pct": 50.0
+    },
+    "dormant": {
+      "texels": 928,
+      "faces": 60,
+      "luma": [
+        28.474,
+        74.11
+      ],
+      "roughness": [
+        139,
+        155
+      ],
+      "metallic": [
+        3,
+        9
+      ],
+      "height": [
+        125,
+        131
+      ],
+      "delta_L_pct": 17.897,
+      "quiet_pct": 88.901,
+      "min_face_quiet_pct": 66.667
+    },
+    "deep_scale": {
+      "texels": 37002,
+      "faces": 480,
+      "luma": [
+        26.614,
+        133.645
+      ],
+      "roughness": [
+        154,
+        184
+      ],
+      "metallic": [
+        3,
+        12
+      ],
+      "height": [
+        123,
+        132
+      ],
+      "delta_L_pct": 41.973,
+      "quiet_pct": 95.849,
+      "min_face_quiet_pct": 65.0
+    },
+    "wolf_silk": {
+      "texels": 11876,
+      "faces": 300,
+      "luma": [
+        91.642,
+        246.253
+      ],
+      "roughness": [
+        228,
+        233
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        123,
+        131
+      ],
+      "delta_L_pct": 60.632,
+      "quiet_pct": 78.57,
+      "min_face_quiet_pct": 58.333
+    },
+    "bloodcloth": {
+      "texels": 2546,
+      "faces": 120,
+      "luma": [
+        28.718,
+        84.996
+      ],
+      "roughness": [
+        222,
+        229
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        124,
+        131
+      ],
+      "delta_L_pct": 22.07,
+      "quiet_pct": 87.903,
+      "min_face_quiet_pct": 51.667
+    },
+    "amber_chitin": {
+      "texels": 32182,
+      "faces": 898,
+      "luma": [
+        59.186,
+        184.648
+      ],
+      "roughness": [
+        171,
+        198
+      ],
+      "metallic": [
+        1,
+        16
+      ],
+      "height": [
+        122,
+        132
+      ],
+      "delta_L_pct": 49.201,
+      "quiet_pct": 82.074,
+      "min_face_quiet_pct": 51.042
+    },
+    "brow_horn": {
+      "texels": 770,
+      "faces": 72,
+      "luma": [
+        40.841,
+        176.503
+      ],
+      "roughness": [
+        180,
+        200
+      ],
+      "metallic": [
+        2,
+        13
+      ],
+      "height": [
+        123,
+        132
+      ],
+      "delta_L_pct": 53.2,
+      "quiet_pct": 84.286,
+      "min_face_quiet_pct": 50.0
+    }
+  },
+  "channel_checkers": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "channel_orphans": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "normal_min_blue": 251,
+  "normal_max_length_error": 0.0044346,
+  "pixels_per_bb": 4,
+  "edge_padding": 2,
+  "padded_overlaps": 0,
+  "atlas_rows_used": 531,
+  "frame_pixels": 128,
+  "strip_fps": 10,
+  "strip_frames": 8,
+  "quiet_pct": 87.822,
+  "min_face_quiet_pct": 50.0,
+  "emission_faces": 12,
+  "emission_leaks": 0,
+  "mer_mismatches": 0,
+  "mer_defects": [
+    0,
+    0
+  ],
+  "strip_checkers": 0,
+  "strip_orphans": 0,
+  "strip_atlas_defects": [
+    0,
+    0
+  ],
+  "cubes": 430,
+  "meshes": 0,
+  "groups": 58,
+  "motion": {
+    "fps": 24,
+    "frames": {
+      "sns_idle_uncharged": 72,
+      "sword_dock_phial_charge": 96,
+      "morph_sns_to_axe": 48,
+      "axe_saed_overload": 96,
+      "morph_axe_to_sns": 84
+    },
+    "frame_samples": 401,
+    "join_errors_bb": {
+      "sns_idle_uncharged -> sns_idle_uncharged": 0.0,
+      "sns_idle_uncharged -> sword_dock_phial_charge": 0.0,
+      "sword_dock_phial_charge -> morph_sns_to_axe": 0.0,
+      "morph_sns_to_axe -> axe_saed_overload": 0.0,
+      "axe_saed_overload -> axe_saed_overload": 0.0,
+      "axe_saed_overload -> morph_axe_to_sns": 0.0,
+      "morph_sns_to_axe -> morph_axe_to_sns": 0.0,
+      "morph_axe_to_sns -> sns_idle_uncharged": 0.0
+    },
+    "maximum_join_error_bb": 0.0,
+    "idle_emitting_faces": 0,
+    "idle_burial_bb": {
+      "rear_channel_socket1": 0.13,
+      "rear_channel_socket2": 0.13,
+      "rear_channel_socket3": 0.13,
+      "rear_channel_socket4": 0.13,
+      "rear_channel_socket5": 0.13,
+      "wing_left_mantle_split": 0.119488,
+      "wing_right_mantle_split": 0.119488,
+      "jaw_left_jaw_split": 0.131638,
+      "jaw_left_eye": 0.196311,
+      "jaw_right_jaw_split": 0.131638,
+      "jaw_right_eye": 0.196311,
+      "leaf_blade_fuller": 0.025
+    },
+    "deployed_gaps_bb": {
+      "harness_grip_wrap": 2.0,
+      "harness_cuff_arch": 3.56
+    },
+    "folded_seating_error_bb": {
+      "harness_grip_wrap": 0.0,
+      "harness_cuff_arch": 0.0
+    },
+    "slot_clearance_bb": {
+      "side": 0.1634685,
+      "roof": 0.13,
+      "bridge": 0.28,
+      "harness": 0.03,
+      "tongue": 0.0917827,
+      "stop_gap": 0.0,
+      "fuller_turn": 0.2691369
+    },
+    "maximum_axial_offset_bb": 0.0,
+    "axe_length_bb": 52.673263,
+    "axe_span_bb": 20.94497,
+    "sleeve_travel_bb": 7.65,
+    "phials": 5
+  },
+  "minimum_dimension_bb": 0.28,
+  "w1_unchanged_elements": 430,
+  "w1_max_rest_delta_bb": 4.803559250984066e-15,
+  "identical_models": true
+}

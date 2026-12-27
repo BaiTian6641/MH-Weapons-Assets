@@ -1,0 +1,413 @@
+{
+  "faces": 2580,
+  "texels": 216638,
+  "atlas": [
+    1024,
+    1024
+  ],
+  "min_uv_det": 4,
+  "uv_overlaps": 0,
+  "atlas_checkers": 0,
+  "atlas_orphans": 0,
+  "dark_frames": 0,
+  "white_rims": 0,
+  "checkers": 0,
+  "orphans": 0,
+  "materials": {
+    "spirit_hamon": {
+      "texels": 2142,
+      "faces": 20,
+      "luma": [
+        28.339,
+        167.905
+      ],
+      "roughness": [
+        98,
+        98
+      ],
+      "metallic": [
+        15,
+        15
+      ],
+      "height": [
+        129,
+        129
+      ],
+      "delta_L_pct": 54.732
+    },
+    "old_brass": {
+      "texels": 14170,
+      "faces": 132,
+      "luma": [
+        57.635,
+        217.546
+      ],
+      "roughness": [
+        78,
+        134
+      ],
+      "metallic": [
+        199,
+        219
+      ],
+      "height": [
+        121,
+        135
+      ],
+      "delta_L_pct": 62.71,
+      "quiet_pct": 72.844,
+      "min_face_quiet_pct": 56.863
+    },
+    "lacquer": {
+      "texels": 38940,
+      "faces": 144,
+      "luma": [
+        19.36,
+        33.336
+      ],
+      "roughness": [
+        171,
+        171
+      ],
+      "metallic": [
+        13,
+        13
+      ],
+      "height": [
+        126,
+        126
+      ],
+      "delta_L_pct": 5.481,
+      "quiet_pct": 100.0,
+      "min_face_quiet_pct": 100.0
+    },
+    "rathalos_plate": {
+      "texels": 83388,
+      "faces": 942,
+      "luma": [
+        20.998,
+        102.426
+      ],
+      "roughness": [
+        126,
+        171
+      ],
+      "metallic": [
+        13,
+        30
+      ],
+      "height": [
+        119,
+        133
+      ],
+      "delta_L_pct": 31.933,
+      "quiet_pct": 76.563,
+      "min_face_quiet_pct": 50.0
+    },
+    "black_horn": {
+      "texels": 17514,
+      "faces": 408,
+      "luma": [
+        10.578,
+        75.925
+      ],
+      "roughness": [
+        103,
+        156
+      ],
+      "metallic": [
+        20,
+        50
+      ],
+      "height": [
+        122,
+        134
+      ],
+      "delta_L_pct": 25.627,
+      "quiet_pct": 76.288,
+      "min_face_quiet_pct": 50.0
+    },
+    "wing_web": {
+      "texels": 14736,
+      "faces": 210,
+      "luma": [
+        26.466,
+        121.338
+      ],
+      "roughness": [
+        140,
+        181
+      ],
+      "metallic": [
+        7,
+        19
+      ],
+      "height": [
+        119,
+        133
+      ],
+      "delta_L_pct": 37.205,
+      "quiet_pct": 75.848,
+      "min_face_quiet_pct": 50.0
+    },
+    "navy_ito": {
+      "texels": 10516,
+      "faces": 312,
+      "luma": [
+        26.535,
+        63.351
+      ],
+      "roughness": [
+        222,
+        228
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        131
+      ],
+      "delta_L_pct": 14.438,
+      "quiet_pct": 86.402,
+      "min_face_quiet_pct": 66.667
+    },
+    "tempered": {
+      "texels": 32088,
+      "faces": 400,
+      "luma": [
+        44.382,
+        160.687
+      ],
+      "roughness": [
+        77,
+        96
+      ],
+      "metallic": [
+        211,
+        225
+      ],
+      "height": [
+        127,
+        133
+      ],
+      "delta_L_pct": 45.61,
+      "quiet_pct": 76.365,
+      "min_face_quiet_pct": 50.0
+    },
+    "samegawa": {
+      "texels": 3144,
+      "faces": 12,
+      "luma": [
+        195.01,
+        229.742
+      ],
+      "roughness": [
+        177,
+        195
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        127,
+        134
+      ],
+      "delta_L_pct": 13.621,
+      "quiet_pct": 94.338,
+      "min_face_quiet_pct": 84.659
+    }
+  },
+  "channel_checkers": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "channel_orphans": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "normal_min_blue": 246,
+  "normal_max_length_error": 0.0049244,
+  "min_quiet_pct": 50.0,
+  "face_density_px_per_bb": {
+    "10": 20,
+    "8": 1288,
+    "4": 1272
+  },
+  "uv_padding": 2,
+  "emission_leaks": 0,
+  "flipbook": {
+    "size": [
+      160,
+      160
+    ],
+    "frames": 8,
+    "fps": 10,
+    "unique": 8,
+    "faces": 20,
+    "checkerboards": 0,
+    "orphans": 0
+  },
+  "geometry": {
+    "cubes": 430,
+    "meshes": 0,
+    "minimum_dimension_bb": 0.301,
+    "original_cubes_unchanged": 420,
+    "heat_inserts": 10,
+    "blade_segments": 14,
+    "radius_bb": 116.0,
+    "groups": 34,
+    "clearance_lower_bound_bb": 0.221783,
+    "closest": "dorsal_barb_05_lappet",
+    "angular_exit_deg": 18.59039211366251,
+    "sweep_degrees": {
+      "idle_sheathed": -0.0,
+      "iai_draw_slash": 20.49805905,
+      "combat_idle": -0.0,
+      "spirit_red_ignition": -0.0,
+      "sheathe_return": 20.49805905
+    },
+    "quarter_frame_checks": 1701,
+    "cold_clips": {
+      "idle_sheathed": true,
+      "iai_draw_slash": true,
+      "combat_idle": true,
+      "sheathe_return": true
+    },
+    "method": "Continuous radial bounds along the circle, then transverse separation in the bearing frame."
+  },
+  "animations": {
+    "fps": 24,
+    "frame_lengths": {
+      "idle_sheathed": 96,
+      "iai_draw_slash": 64,
+      "combat_idle": 96,
+      "spirit_red_ignition": 96,
+      "sheathe_return": 72
+    },
+    "join_error_bb": {
+      "idle_sheathed -> idle_sheathed": 0.0,
+      "combat_idle -> combat_idle": 0.0,
+      "idle_sheathed -> iai_draw_slash": 0.0,
+      "iai_draw_slash -> combat_idle": 0.0,
+      "combat_idle -> spirit_red_ignition": 0.0,
+      "spirit_red_ignition -> combat_idle": 0.0,
+      "spirit_red_ignition -> sheathe_return": 0.0,
+      "combat_idle -> sheathe_return": 0.0,
+      "sheathe_return -> idle_sheathed": 0.0
+    },
+    "max_join_error_bb": 0.0
+  },
+  "heat_readback": [
+    {
+      "clip": "edit",
+      "frame": 0,
+      "side": "south",
+      "visible_heat_pixels": 0
+    },
+    {
+      "clip": "edit",
+      "frame": 0,
+      "side": "north",
+      "visible_heat_pixels": 0
+    },
+    {
+      "clip": "idle_sheathed",
+      "frame": 0,
+      "side": "south",
+      "visible_heat_pixels": 0
+    },
+    {
+      "clip": "idle_sheathed",
+      "frame": 0,
+      "side": "north",
+      "visible_heat_pixels": 0
+    },
+    {
+      "clip": "iai_draw_slash",
+      "frame": 16,
+      "side": "south",
+      "visible_heat_pixels": 0
+    },
+    {
+      "clip": "iai_draw_slash",
+      "frame": 16,
+      "side": "north",
+      "visible_heat_pixels": 0
+    },
+    {
+      "clip": "combat_idle",
+      "frame": 24,
+      "side": "south",
+      "visible_heat_pixels": 0
+    },
+    {
+      "clip": "combat_idle",
+      "frame": 24,
+      "side": "north",
+      "visible_heat_pixels": 0
+    },
+    {
+      "clip": "spirit_red_ignition",
+      "frame": 0,
+      "side": "south",
+      "visible_heat_pixels": 0
+    },
+    {
+      "clip": "spirit_red_ignition",
+      "frame": 0,
+      "side": "north",
+      "visible_heat_pixels": 0
+    },
+    {
+      "clip": "spirit_red_ignition",
+      "frame": 29,
+      "side": "south",
+      "visible_heat_pixels": 1291
+    },
+    {
+      "clip": "spirit_red_ignition",
+      "frame": 29,
+      "side": "north",
+      "visible_heat_pixels": 1291
+    },
+    {
+      "clip": "spirit_red_ignition",
+      "frame": 96,
+      "side": "south",
+      "visible_heat_pixels": 0
+    },
+    {
+      "clip": "spirit_red_ignition",
+      "frame": 96,
+      "side": "north",
+      "visible_heat_pixels": 0
+    },
+    {
+      "clip": "sheathe_return",
+      "frame": 49,
+      "side": "south",
+      "visible_heat_pixels": 0
+    },
+    {
+      "clip": "sheathe_return",
+      "frame": 49,
+      "side": "north",
+      "visible_heat_pixels": 0
+    }
+  ],
+  "models_identical": true,
+  "clay_preserved": true,
+  "embedded_pngs_verified": 8,
+  "renderer": "BBScene + preview_pbr GGX, offline"
+}

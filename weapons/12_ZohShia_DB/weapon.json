@@ -1,0 +1,29 @@
+{
+  "id": "12",
+  "folder": "12_ZohShia_DB",
+  "name_en": "Blazing Liel",
+  "name_zh": "白炽龙双剑",
+  "monster": "Zoh Shia",
+  "weapon_class": "Dual Blades",
+  "family": "Wilds",
+  "version": "v3.5",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 409,
+  "meshes": 0,
+  "bbmodel": "Model/ZohShia_DB.bbmodel",
+  "bbmodel_sha256": "5cc4cc05c24cbddfd926a75c752637b656dc1305716978a1401e8bcb8b2c5049",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "animations": [
+    "combined_sheathed",
+    "unsheathe_split",
+    "dual_wield_idle",
+    "demon_mode_ignite",
+    "demon_mode_loop"
+  ],
+  "resolution": {
+    "width": 640,
+    "height": 640
+  }
+}

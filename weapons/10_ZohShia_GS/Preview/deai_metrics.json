@@ -1,0 +1,225 @@
+{
+  "faces": 2544,
+  "texels": 164268,
+  "atlas": [
+    768,
+    768
+  ],
+  "min_uv_det": 4,
+  "uv_overlaps": 0,
+  "atlas_checkers": 0,
+  "atlas_orphans": 0,
+  "dark_frames": 0,
+  "white_rims": 0,
+  "checkers": 0,
+  "orphans": 0,
+  "materials": {
+    "wylk_radiance": {
+      "texels": 23139,
+      "faces": 309,
+      "luma": [
+        9.726,
+        242.03
+      ],
+      "roughness": [
+        95,
+        114
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        124,
+        131
+      ],
+      "delta_L_pct": 91.1
+    },
+    "volcanic_obsidian": {
+      "texels": 23403,
+      "faces": 195,
+      "luma": [
+        11.293,
+        78.329
+      ],
+      "roughness": [
+        163,
+        205
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        121,
+        132
+      ],
+      "delta_L_pct": 26.289,
+      "quiet_pct": 81.754,
+      "min_face_quiet_pct": 50.0
+    },
+    "alabaster_bone": {
+      "texels": 101528,
+      "faces": 1764,
+      "luma": [
+        116.882,
+        244.048
+      ],
+      "roughness": [
+        201,
+        233
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        122,
+        134
+      ],
+      "delta_L_pct": 49.869,
+      "quiet_pct": 90.621,
+      "min_face_quiet_pct": 50.0
+    },
+    "obsidian_horn": {
+      "texels": 15638,
+      "faces": 264,
+      "luma": [
+        18.586,
+        116.108
+      ],
+      "roughness": [
+        144,
+        170
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        124,
+        134
+      ],
+      "delta_L_pct": 38.244,
+      "quiet_pct": 91.93,
+      "min_face_quiet_pct": 50.0
+    },
+    "tarnished_gold": {
+      "texels": 560,
+      "faces": 12,
+      "luma": [
+        48.527,
+        141.878
+      ],
+      "roughness": [
+        85,
+        127
+      ],
+      "metallic": [
+        183,
+        225
+      ],
+      "height": [
+        122,
+        134
+      ],
+      "delta_L_pct": 36.608,
+      "quiet_pct": 93.571,
+      "min_face_quiet_pct": 85.0
+    }
+  },
+  "channel_checkers": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "channel_orphans": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "normal_min_blue": 251,
+  "normal_max_length_error": 0.0044346,
+  "version": "3.5",
+  "byte_identical_models": true,
+  "cubes": 424,
+  "meshes": 0,
+  "min_dimension_BB": 0.268,
+  "unchanged_W1_cubes": 237,
+  "pose_roundtrip_error_BB": {
+    "dormant_idle": 7.105427357601002e-15,
+    "level3_charged_loop": 1.4210854715202004e-14
+  },
+  "damascus": {
+    "start_BB": 3.85,
+    "v3_end_BB": 23.35,
+    "end_BB": 26.275,
+    "extension_pct": 15
+  },
+  "padding_px": 2,
+  "px_per_BB": 4,
+  "emission_leaks": 0,
+  "bones": 20,
+  "flipbook": {
+    "frames": 8,
+    "fps": 10,
+    "size": 320,
+    "checkers": 0,
+    "orphans": 0,
+    "emission_leaks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "charge_frames": [
+      0,
+      19,
+      38,
+      58
+    ],
+    "visible_RGB_linear_sum_BB2": [
+      1.5828,
+      2.5439,
+      7.8284,
+      13.9033
+    ]
+  },
+  "motion": {
+    "fps": 24,
+    "end_frames": {
+      "dormant_idle": 96,
+      "charge_level1_to_level3": 58,
+      "level3_charged_loop": 96,
+      "tcs_slash_and_retract": 39,
+      "sheathed_back": 96
+    },
+    "joins_BB": {
+      "dormant_idle -> dormant_idle": 0.0,
+      "dormant_idle -> charge_level1_to_level3": 0.0,
+      "charge_level1_to_level3 -> level3_charged_loop": 0.0,
+      "level3_charged_loop -> level3_charged_loop": 0.0,
+      "level3_charged_loop -> tcs_slash_and_retract": 0.0,
+      "tcs_slash_and_retract -> dormant_idle": 0.0,
+      "sheathed_back -> sheathed_back": 0.0
+    },
+    "max_error_BB": 0.0,
+    "impact": 12,
+    "feather_cascade_frames": 8,
+    "back_glint_scale": [
+      0,
+      0,
+      0
+    ]
+  }
+}

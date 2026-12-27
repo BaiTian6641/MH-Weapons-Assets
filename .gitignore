@@ -1,0 +1,14 @@
+# Local heavy renders, Blender batch packs & raw animation frames
+renders/
+**/Work/
+*.blend
+*.blend1
+*.mp4
+*.mov
+*.zip
+
+# Python & OS caches
+__pycache__/
+*.pyc
+.DS_Store
+**/.DS_Store

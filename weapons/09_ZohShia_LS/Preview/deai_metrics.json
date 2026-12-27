@@ -1,0 +1,944 @@
+{
+  "version": "3.5",
+  "byte_identical_models": true,
+  "geometry": {
+    "source": "ZohShia_LS_W1.bbmodel",
+    "cubes": 425,
+    "meshes": 0,
+    "ribbon_cubes": 132,
+    "turns": 6,
+    "tail_forks": 4,
+    "tail_cubes": 28,
+    "fan_ribs": 5,
+    "kissaki_min_BB": 0.2745,
+    "crystal_beds": 6,
+    "vine_cubes": 56
+  },
+  "motion": {
+    "fps": 24,
+    "clips": {
+      "sheathed_spiral_idle": 36,
+      "unsheathe_collapse": 32,
+      "spirit_iai_loop": 96,
+      "sheathe_bloom": 32
+    },
+    "join_errors_BB": {
+      "sheathed_spiral_idle -> sheathed_spiral_idle": 0.0,
+      "sheathed_spiral_idle -> unsheathe_collapse": 0.0,
+      "unsheathe_collapse -> spirit_iai_loop": 0.0,
+      "spirit_iai_loop -> spirit_iai_loop": 0.0,
+      "spirit_iai_loop -> sheathe_bloom": 0.0,
+      "sheathe_bloom -> sheathed_spiral_idle": 0.0,
+      "unsheathe_collapse -> sheathe_bloom": 0.0
+    },
+    "max_join_error_BB": 0.0
+  },
+  "uv": {
+    "density": 4,
+    "pad": 2,
+    "positive": 2550,
+    "min_det": 4,
+    "overlaps": 0
+  },
+  "texture": {
+    "atlas": [
+      656,
+      656
+    ],
+    "strip": [
+      656,
+      7872
+    ],
+    "frames": 12,
+    "frame_order": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      3,
+      4,
+      4,
+      4,
+      5,
+      5,
+      6,
+      6,
+      7,
+      7,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      9,
+      9,
+      9,
+      8,
+      8,
+      8,
+      8,
+      9,
+      9,
+      9,
+      9,
+      10,
+      10,
+      10,
+      10,
+      11,
+      11,
+      11,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "emission_leaks": 0,
+    "checkerboards": 0,
+    "orphans": 0,
+    "channels": [
+      "albedo",
+      "normal",
+      "roughness",
+      "metallic",
+      "height",
+      "emissive"
+    ]
+  },
+  "audit": {
+    "faces": 30600,
+    "texels": 1159440,
+    "atlas": [
+      656,
+      7872
+    ],
+    "min_uv_det": 4,
+    "uv_overlaps": 0,
+    "atlas_checkers": 0,
+    "atlas_orphans": 0,
+    "dark_frames": 0,
+    "white_rims": 0,
+    "checkers": 0,
+    "orphans": 0,
+    "materials": {
+      "volcanic_obsidian": {
+        "texels": 96936,
+        "faces": 1756,
+        "luma": [
+          11.293,
+          59.533
+        ],
+        "roughness": [
+          163,
+          194
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          124,
+          132
+        ],
+        "delta_L_pct": 18.918,
+        "quiet_pct": 78.041,
+        "min_face_quiet_pct": 50.0
+      },
+      "alabaster_bone": {
+        "texels": 224152,
+        "faces": 9384,
+        "luma": [
+          145.598,
+          234.571
+        ],
+        "roughness": [
+          203,
+          229
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 34.891,
+        "quiet_pct": 86.356,
+        "min_face_quiet_pct": 50.0
+      },
+      "wylk_radiance": {
+        "texels": 34824,
+        "faces": 1224,
+        "luma": [
+          111.893,
+          229.679
+        ],
+        "roughness": [
+          92,
+          111
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          125,
+          132
+        ],
+        "delta_L_pct": 46.191
+      },
+      "black_ferrule": {
+        "texels": 7488,
+        "faces": 288,
+        "luma": [
+          17.223,
+          97.894
+        ],
+        "roughness": [
+          100,
+          129
+        ],
+        "metallic": [
+          128,
+          163
+        ],
+        "height": [
+          124,
+          132
+        ],
+        "delta_L_pct": 31.636,
+        "quiet_pct": 55.769,
+        "min_face_quiet_pct": 50.0
+      },
+      "alabaster_bone_spirit_24": {
+        "texels": 18296,
+        "faces": 552,
+        "luma": [
+          151.469,
+          234.571
+        ],
+        "roughness": [
+          208,
+          229
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 32.589
+      },
+      "alabaster_bone_spirit_55": {
+        "texels": 18296,
+        "faces": 552,
+        "luma": [
+          121.615,
+          234.571
+        ],
+        "roughness": [
+          208,
+          229
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 44.296
+      },
+      "alabaster_bone_spirit_86": {
+        "texels": 18296,
+        "faces": 552,
+        "luma": [
+          90.973,
+          239.123
+        ],
+        "roughness": [
+          208,
+          229
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 58.098
+      },
+      "alabaster_bone_spirit_100": {
+        "texels": 18296,
+        "faces": 552,
+        "luma": [
+          78.013,
+          246.047
+        ],
+        "roughness": [
+          208,
+          229
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 65.896
+      },
+      "alabaster_bone_spirit_80": {
+        "texels": 18296,
+        "faces": 552,
+        "luma": [
+          96.988,
+          236.268
+        ],
+        "roughness": [
+          208,
+          229
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 54.62
+      },
+      "alabaster_bone_spirit_52": {
+        "texels": 18296,
+        "faces": 552,
+        "luma": [
+          123.764,
+          234.571
+        ],
+        "roughness": [
+          208,
+          229
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 43.453
+      },
+      "alabaster_bone_spirit_23": {
+        "texels": 18296,
+        "faces": 552,
+        "luma": [
+          151.267,
+          234.571
+        ],
+        "roughness": [
+          208,
+          229
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 32.668
+      },
+      "pearl_edge": {
+        "texels": 17980,
+        "faces": 570,
+        "luma": [
+          229.723,
+          251.273
+        ],
+        "roughness": [
+          74,
+          90
+        ],
+        "metallic": [
+          106,
+          126
+        ],
+        "height": [
+          125,
+          133
+        ],
+        "delta_L_pct": 8.451,
+        "quiet_pct": 61.958,
+        "min_face_quiet_pct": 50.0
+      },
+      "pearl_edge_spirit_24": {
+        "texels": 3596,
+        "faces": 114,
+        "luma": [
+          195.815,
+          250.413
+        ],
+        "roughness": [
+          74,
+          90
+        ],
+        "metallic": [
+          106,
+          126
+        ],
+        "height": [
+          125,
+          133
+        ],
+        "delta_L_pct": 21.411
+      },
+      "pearl_edge_spirit_55": {
+        "texels": 3596,
+        "faces": 114,
+        "luma": [
+          152.178,
+          248.766
+        ],
+        "roughness": [
+          74,
+          90
+        ],
+        "metallic": [
+          106,
+          126
+        ],
+        "height": [
+          125,
+          133
+        ],
+        "delta_L_pct": 37.878
+      },
+      "pearl_edge_spirit_86": {
+        "texels": 3596,
+        "faces": 114,
+        "luma": [
+          107.825,
+          247.047
+        ],
+        "roughness": [
+          74,
+          90
+        ],
+        "metallic": [
+          106,
+          126
+        ],
+        "height": [
+          125,
+          133
+        ],
+        "delta_L_pct": 54.597
+      },
+      "pearl_edge_spirit_100": {
+        "texels": 3596,
+        "faces": 114,
+        "luma": [
+          88.081,
+          246.26
+        ],
+        "roughness": [
+          74,
+          90
+        ],
+        "metallic": [
+          106,
+          126
+        ],
+        "height": [
+          125,
+          133
+        ],
+        "delta_L_pct": 62.031
+      },
+      "pearl_edge_spirit_80": {
+        "texels": 3596,
+        "faces": 114,
+        "luma": [
+          116.767,
+          247.119
+        ],
+        "roughness": [
+          74,
+          90
+        ],
+        "metallic": [
+          106,
+          126
+        ],
+        "height": [
+          125,
+          133
+        ],
+        "delta_L_pct": 51.119
+      },
+      "pearl_edge_spirit_52": {
+        "texels": 3596,
+        "faces": 114,
+        "luma": [
+          156.327,
+          248.766
+        ],
+        "roughness": [
+          74,
+          90
+        ],
+        "metallic": [
+          106,
+          126
+        ],
+        "height": [
+          125,
+          133
+        ],
+        "delta_L_pct": 36.251
+      },
+      "pearl_edge_spirit_23": {
+        "texels": 3596,
+        "faces": 114,
+        "luma": [
+          197.603,
+          250.413
+        ],
+        "roughness": [
+          74,
+          90
+        ],
+        "metallic": [
+          106,
+          126
+        ],
+        "height": [
+          125,
+          133
+        ],
+        "delta_L_pct": 20.71
+      },
+      "volcanic_obsidian_bloom_22": {
+        "texels": 5184,
+        "faces": 68,
+        "luma": [
+          11.293,
+          72.503
+        ],
+        "roughness": [
+          166,
+          184
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          124,
+          132
+        ],
+        "delta_L_pct": 24.004
+      },
+      "volcanic_obsidian_bloom_47": {
+        "texels": 5184,
+        "faces": 68,
+        "luma": [
+          11.293,
+          105.118
+        ],
+        "roughness": [
+          166,
+          184
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          124,
+          132
+        ],
+        "delta_L_pct": 36.794
+      },
+      "volcanic_obsidian_bloom_74": {
+        "texels": 5184,
+        "faces": 68,
+        "luma": [
+          11.293,
+          139.662
+        ],
+        "roughness": [
+          166,
+          184
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          124,
+          132
+        ],
+        "delta_L_pct": 50.341
+      },
+      "volcanic_obsidian_bloom_100": {
+        "texels": 5184,
+        "faces": 68,
+        "luma": [
+          11.293,
+          174.205
+        ],
+        "roughness": [
+          166,
+          184
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          124,
+          132
+        ],
+        "delta_L_pct": 63.887
+      },
+      "volcanic_obsidian_bloom_87": {
+        "texels": 5184,
+        "faces": 68,
+        "luma": [
+          11.293,
+          156.933
+        ],
+        "roughness": [
+          166,
+          184
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          124,
+          132
+        ],
+        "delta_L_pct": 57.114
+      },
+      "volcanic_obsidian_bloom_62": {
+        "texels": 5184,
+        "faces": 68,
+        "luma": [
+          11.293,
+          124.603
+        ],
+        "roughness": [
+          166,
+          184
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          124,
+          132
+        ],
+        "delta_L_pct": 44.435
+      },
+      "volcanic_obsidian_bloom_28": {
+        "texels": 5184,
+        "faces": 68,
+        "luma": [
+          11.293,
+          80.281
+        ],
+        "roughness": [
+          166,
+          184
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          124,
+          132
+        ],
+        "delta_L_pct": 27.054
+      },
+      "crystal_well": {
+        "texels": 5832,
+        "faces": 144,
+        "luma": [
+          11.293,
+          229.679
+        ],
+        "roughness": [
+          82,
+          124
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          121,
+          133
+        ],
+        "delta_L_pct": 85.642
+      },
+      "carved_silk": {
+        "texels": 254088,
+        "faces": 5376,
+        "luma": [
+          160.166,
+          247.699
+        ],
+        "roughness": [
+          171,
+          197
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 34.327,
+        "quiet_pct": 81.983,
+        "min_face_quiet_pct": 55.556
+      },
+      "carved_silk_bloom_22": {
+        "texels": 46944,
+        "faces": 960,
+        "luma": [
+          154.645,
+          247.699
+        ],
+        "roughness": [
+          172,
+          197
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 36.492
+      },
+      "carved_silk_bloom_47": {
+        "texels": 46944,
+        "faces": 960,
+        "luma": [
+          148.142,
+          247.699
+        ],
+        "roughness": [
+          172,
+          197
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 39.042
+      },
+      "carved_silk_bloom_74": {
+        "texels": 46944,
+        "faces": 960,
+        "luma": [
+          141.771,
+          247.699
+        ],
+        "roughness": [
+          172,
+          197
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 41.54
+      },
+      "carved_silk_bloom_100": {
+        "texels": 46944,
+        "faces": 960,
+        "luma": [
+          135.187,
+          247.699
+        ],
+        "roughness": [
+          172,
+          197
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 44.122
+      },
+      "carved_silk_bloom_87": {
+        "texels": 46944,
+        "faces": 960,
+        "luma": [
+          138.516,
+          247.699
+        ],
+        "roughness": [
+          172,
+          197
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 42.817
+      },
+      "carved_silk_bloom_62": {
+        "texels": 46944,
+        "faces": 960,
+        "luma": [
+          144.753,
+          247.699
+        ],
+        "roughness": [
+          172,
+          197
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 40.371
+      },
+      "carved_silk_bloom_28": {
+        "texels": 46944,
+        "faces": 960,
+        "luma": [
+          153.07,
+          247.699
+        ],
+        "roughness": [
+          172,
+          197
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          123,
+          133
+        ],
+        "delta_L_pct": 37.109
+      }
+    },
+    "channel_checkers": {
+      "albedo": 0,
+      "normal": 0,
+      "roughness": 0,
+      "metallic": 0,
+      "height": 0,
+      "emissive": 0
+    },
+    "channel_orphans": {
+      "albedo": 0,
+      "normal": 0,
+      "roughness": 0,
+      "metallic": 0,
+      "height": 0,
+      "emissive": 0
+    },
+    "normal_min_blue": 250,
+    "normal_max_length_error": 0.0044346
+  }
+}

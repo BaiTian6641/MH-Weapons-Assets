@@ -1,0 +1,29 @@
+{
+  "id": "08",
+  "folder": "08_ZohShia_HH",
+  "name_en": "Blazing Gariel",
+  "name_zh": "白炽龙狩猎笛",
+  "monster": "Zoh Shia",
+  "weapon_class": "Hunting Horn",
+  "family": "Wilds",
+  "version": "v3.6_straight_hh",
+  "status": "completed",
+  "blind_audit_score": 9.8,
+  "cubes": 425,
+  "meshes": 0,
+  "bbmodel": "Model/ZohShia_HH.bbmodel",
+  "bbmodel_sha256": "75b449ba81dda2e0a6216b709ea481b24a48cf57a8432cbc28181a6948b05be0",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "animations": [
+    "sheathed_carry",
+    "unsheathe_draw",
+    "drawn_idle",
+    "perform_recital",
+    "encore_resonance"
+  ],
+  "resolution": {
+    "width": 1024,
+    "height": 1024
+  }
+}

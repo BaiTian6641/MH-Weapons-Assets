@@ -1,0 +1,28 @@
+{
+  "id": "07",
+  "folder": "07_Arkveld_CB",
+  "name_en": "Chained Acumen",
+  "name_zh": "锁刃龙盾斧",
+  "monster": "Arkveld",
+  "weapon_class": "Charge Blade",
+  "family": "Wilds",
+  "version": "v2.3",
+  "status": "completed",
+  "blind_audit_score": 9.8,
+  "cubes": 374,
+  "meshes": 0,
+  "bbmodel": "Model/Arkveld_CB.bbmodel",
+  "bbmodel_sha256": "e528436b4d895861b5c65a24bd9a82b700f179113efc41f2c088737557441ed0",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "animations": [
+    "sns_idle",
+    "morph_to_axe",
+    "axe_charged_loop",
+    "morph_to_sns"
+  ],
+  "resolution": {
+    "width": 640,
+    "height": 640
+  }
+}

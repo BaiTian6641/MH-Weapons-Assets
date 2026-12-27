@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V3 Pilot 01_Grand_Overview",
+  "source_sha256": "6826b8629c301f8d43ac5d80403d4d8830d72cff47fc0ff0cc321bd7bb829094",
+  "request": {
+    "width": 1280,
+    "height": 720,
+    "samples": 16,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "VISUAL",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "WDBPX5IMULGZNKL6TZ5LC65HLH",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "VISUAL",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 16,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "21a363c54c9d688d5606d5874313e34dc44cee0212a88949824d1ab2940763fe"
+    }
+  ]
+}

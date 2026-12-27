@@ -1,0 +1,40 @@
+{
+  "id": "17",
+  "folder": "17_Gogmazios_CB",
+  "name_en": "Promised Abyss",
+  "name_zh": "巨戟龙盾斧",
+  "monster": "Gogmazios",
+  "weapon_class": "Charge Blade",
+  "family": "Gogmazios",
+  "version": "v3.5",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 430,
+  "meshes": 0,
+  "bbmodel": "Model/Gogmazios_CB.bbmodel",
+  "bbmodel_sha256": "ca7ad6e04df20792799e3f10be3fc2de3b973238cbeff1f494fbf517f62191c5",
+  "variant_elements": [
+    "fire_blast",
+    "dragon_violet",
+    "thunder_gold",
+    "ice_cyan",
+    "poison_green"
+  ],
+  "variant_bbmodels": [
+    "Variants/Gogmazios_CB_dragon_violet.bbmodel",
+    "Variants/Gogmazios_CB_ice_cyan.bbmodel",
+    "Variants/Gogmazios_CB_poison_green.bbmodel",
+    "Variants/Gogmazios_CB_thunder_gold.bbmodel"
+  ],
+  "animations": [
+    "sheathed_coffin",
+    "sns_idle",
+    "morph_to_axe",
+    "axe_idle_charged",
+    "axe_saed_unleash"
+  ],
+  "resolution": {
+    "width": 768,
+    "height": 768
+  }
+}

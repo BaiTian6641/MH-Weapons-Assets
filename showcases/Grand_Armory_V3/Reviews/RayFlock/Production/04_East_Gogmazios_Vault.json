@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V3 04_East_Gogmazios_Vault",
+  "source_sha256": "f7febb14d49083dd9a7342d879f83d838cc4fec127f4b8c251c50367199334d5",
+  "request": {
+    "width": 3840,
+    "height": 2160,
+    "samples": 128,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "VISUAL",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "IWOCK5MCPRQJII5PGGOXONQYVR",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "VISUAL",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 128,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "1bac9a46201cbe292b312ebc8c7597ba6e44adc4cec405b86de6071a7495ef94"
+    }
+  ]
+}

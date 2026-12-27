@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V3 05_Eye_Entrance_Reveal",
+  "source_sha256": "6089addeb148b47f72e6b1c6c65c0eded2eae7a5e2d2fb037ea8baff600c76e3",
+  "request": {
+    "width": 3840,
+    "height": 2160,
+    "samples": 128,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "VISUAL",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "P3ZAX5WDFLJZDYCVTZLFBKIRBA",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "VISUAL",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 128,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "8e73768230f56e9cd8f4858b785a21d45702fbca2bff585d0c60e6a9b36f253a"
+    }
+  ]
+}

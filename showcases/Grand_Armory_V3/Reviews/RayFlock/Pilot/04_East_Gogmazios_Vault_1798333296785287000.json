@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V3 Pilot 04_East_Gogmazios_Vault",
+  "source_sha256": "a2f10e8ea3268aac2fffc9f5832834f8809fef5a7666fcb2b084334233509364",
+  "request": {
+    "width": 1280,
+    "height": 720,
+    "samples": 16,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "VISUAL",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "I353X5PT26OMEWDPWQWQMBJ3CI",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "VISUAL",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 16,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "2c7462e1a2168291037783607dad8e630aded3063467b4f2532d667b7dec8a33"
+    }
+  ]
+}

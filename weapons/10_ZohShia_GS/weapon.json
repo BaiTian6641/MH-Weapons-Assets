@@ -1,0 +1,29 @@
+{
+  "id": "10",
+  "folder": "10_ZohShia_GS",
+  "name_en": "Blazing Veiah",
+  "name_zh": "白炽龙大剑",
+  "monster": "Zoh Shia",
+  "weapon_class": "Great Sword",
+  "family": "Wilds",
+  "version": "v3.5",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 424,
+  "meshes": 0,
+  "bbmodel": "Model/ZohShia_GS.bbmodel",
+  "bbmodel_sha256": "508dd70c3fdc8eb219a4d8945adb4254cc750d79659d053e90c155590fa0d8dd",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "animations": [
+    "dormant_idle",
+    "charge_level1_to_level3",
+    "level3_charged_loop",
+    "tcs_slash_and_retract",
+    "sheathed_back"
+  ],
+  "resolution": {
+    "width": 768,
+    "height": 768
+  }
+}

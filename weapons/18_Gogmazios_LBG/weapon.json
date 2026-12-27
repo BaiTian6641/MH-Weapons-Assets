@@ -1,0 +1,40 @@
+{
+  "id": "18",
+  "folder": "18_Gogmazios_LBG",
+  "name_en": "Bethorned Agony",
+  "name_zh": "巨戟龙轻弩",
+  "monster": "Gogmazios",
+  "weapon_class": "Light Bowgun",
+  "family": "Gogmazios",
+  "version": "v3.5",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 427,
+  "meshes": 0,
+  "bbmodel": "Model/Gogmazios_LBG.bbmodel",
+  "bbmodel_sha256": "8727a7c5ae49772f5a9eb2bb307c947b946fbf600fb22d659f620d2c63646a13",
+  "variant_elements": [
+    "fire_blast",
+    "dragon_violet",
+    "thunder_gold",
+    "ice_cyan",
+    "poison_green"
+  ],
+  "variant_bbmodels": [
+    "Variants/Gogmazios_LBG_dragon_violet.bbmodel",
+    "Variants/Gogmazios_LBG_ice_cyan.bbmodel",
+    "Variants/Gogmazios_LBG_poison_green.bbmodel",
+    "Variants/Gogmazios_LBG_thunder_gold.bbmodel"
+  ],
+  "animations": [
+    "sheathed_folded",
+    "deploy_and_cock",
+    "deployed_aiming_idle",
+    "rapid_fire_recoil",
+    "drum_magazine_reload"
+  ],
+  "resolution": {
+    "width": 768,
+    "height": 768
+  }
+}

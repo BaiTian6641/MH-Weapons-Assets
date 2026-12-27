@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V3 07_Eye_ZohShia_Altar",
+  "source_sha256": "d764215dc25d2bbad05b026f4dc6e0ea24f6fc46b6ae66e16e97eb59c52910a1",
+  "request": {
+    "width": 3840,
+    "height": 2160,
+    "samples": 128,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "VISUAL",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "Y3M5376T3U66BGHJOKWXCWBRID",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "VISUAL",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 128,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "1dda455861276a4028b28946257c2d76cd2870a6b1001de5f60207661242fa26"
+    }
+  ]
+}

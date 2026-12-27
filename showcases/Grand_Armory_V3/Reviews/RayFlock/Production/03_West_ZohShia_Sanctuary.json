@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V3 03_West_ZohShia_Sanctuary",
+  "source_sha256": "c3c1ef22b717eb9609b31c53146418429ab5ba9577270ba8b2bb1b94b08ca7de",
+  "request": {
+    "width": 3840,
+    "height": 2160,
+    "samples": 128,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "VISUAL",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "DUVKJ4TTLWMSJKZLKTE5PDMS62",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "VISUAL",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 128,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "5e78e5ba3da07eb230fec014e5d66490ec0551996c18fc8dfd817b6c9a6afc50"
+    }
+  ]
+}

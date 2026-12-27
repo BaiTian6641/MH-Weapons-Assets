@@ -1,0 +1,29 @@
+{
+  "id": "04",
+  "folder": "04_Valstrax_SA",
+  "name_en": "Crimson Blade",
+  "name_zh": "天彗龙斩斧",
+  "monster": "Valstrax",
+  "weapon_class": "Switch Axe",
+  "family": "Classic",
+  "version": "v3.0",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 430,
+  "meshes": 0,
+  "bbmodel": "Model/Valstrax_SA.bbmodel",
+  "bbmodel_sha256": "f3db27d743a4ca284c93b1d529ede8f578a18dfb5535ea2913b8ae1f79ce068d",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "animations": [
+    "axe_idle_cold",
+    "morph_axe_to_sword",
+    "sword_idle_charged",
+    "zero_sum_dragon_discharge",
+    "morph_sword_to_axe"
+  ],
+  "resolution": {
+    "width": 1024,
+    "height": 1024
+  }
+}

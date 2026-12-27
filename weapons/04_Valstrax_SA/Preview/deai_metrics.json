@@ -1,0 +1,370 @@
+{
+  "geometry": {
+    "cubes": 430,
+    "meshes": 0,
+    "groups": 28,
+    "min_dimension_bb": 0.304,
+    "w1_cube_records_unchanged": true,
+    "w1_original_group_records_unchanged": true,
+    "identical_release_files": true,
+    "embedded_disk_maps_verified": 8
+  },
+  "textures": {
+    "faces": 2580,
+    "texels": 207824,
+    "atlas": [
+      1024,
+      1024
+    ],
+    "min_uv_det": 4,
+    "uv_overlaps": 0,
+    "atlas_checkers": 0,
+    "atlas_orphans": 0,
+    "dark_frames": 0,
+    "white_rims": 0,
+    "checkers": 0,
+    "orphans": 0,
+    "materials": {
+      "dragon_plasma": {
+        "texels": 3890,
+        "faces": 10,
+        "luma": [
+          31.284,
+          164.029
+        ],
+        "roughness": [
+          136,
+          136
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          126,
+          126
+        ],
+        "delta_L_pct": 52.057
+      },
+      "carbon_obsidian": {
+        "texels": 73424,
+        "faces": 716,
+        "luma": [
+          11.868,
+          51.599
+        ],
+        "roughness": [
+          195,
+          212
+        ],
+        "metallic": [
+          20,
+          33
+        ],
+        "height": [
+          125,
+          130
+        ],
+        "delta_L_pct": 15.581,
+        "quiet_pct": 85.147,
+        "min_face_quiet_pct": 56.25
+      },
+      "scarlet_lacquer": {
+        "texels": 17876,
+        "faces": 300,
+        "luma": [
+          34.573,
+          98.099
+        ],
+        "roughness": [
+          108,
+          132
+        ],
+        "metallic": [
+          68,
+          93
+        ],
+        "height": [
+          125,
+          131
+        ],
+        "delta_L_pct": 24.912,
+        "quiet_pct": 76.561,
+        "min_face_quiet_pct": 50.0
+      },
+      "garnet_laminate": {
+        "texels": 17014,
+        "faces": 168,
+        "luma": [
+          20.877,
+          55.461
+        ],
+        "roughness": [
+          160,
+          181
+        ],
+        "metallic": [
+          39,
+          54
+        ],
+        "height": [
+          123,
+          128
+        ],
+        "delta_L_pct": 13.563,
+        "quiet_pct": 79.129,
+        "min_face_quiet_pct": 50.0
+      },
+      "slate_alloy": {
+        "texels": 35350,
+        "faces": 390,
+        "luma": [
+          25.16,
+          103.259
+        ],
+        "roughness": [
+          109,
+          131
+        ],
+        "metallic": [
+          156,
+          181
+        ],
+        "height": [
+          125,
+          130
+        ],
+        "delta_L_pct": 30.627,
+        "quiet_pct": 83.488,
+        "min_face_quiet_pct": 59.091
+      },
+      "wrapped_hide": {
+        "texels": 2848,
+        "faces": 24,
+        "luma": [
+          30.215,
+          46.713
+        ],
+        "roughness": [
+          214,
+          225
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          125,
+          129
+        ],
+        "delta_L_pct": 6.47,
+        "quiet_pct": 88.483,
+        "min_face_quiet_pct": 84.385
+      },
+      "pearl_titanium": {
+        "texels": 48906,
+        "faces": 762,
+        "luma": [
+          135.76,
+          246.222
+        ],
+        "roughness": [
+          91,
+          110
+        ],
+        "metallic": [
+          187,
+          209
+        ],
+        "height": [
+          125,
+          131
+        ],
+        "delta_L_pct": 43.318,
+        "quiet_pct": 91.987,
+        "min_face_quiet_pct": 70.0
+      },
+      "polished_edge": {
+        "texels": 7398,
+        "faces": 132,
+        "luma": [
+          108.973,
+          249.787
+        ],
+        "roughness": [
+          63,
+          89
+        ],
+        "metallic": [
+          207,
+          231
+        ],
+        "height": [
+          125,
+          132
+        ],
+        "delta_L_pct": 55.221,
+        "quiet_pct": 65.734,
+        "min_face_quiet_pct": 50.0
+      },
+      "silk_braid": {
+        "texels": 1118,
+        "faces": 78,
+        "luma": [
+          43.927,
+          66.372
+        ],
+        "roughness": [
+          195,
+          209
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          125,
+          129
+        ],
+        "delta_L_pct": 8.802,
+        "quiet_pct": 81.574,
+        "min_face_quiet_pct": 66.667
+      }
+    },
+    "channel_checkers": {
+      "albedo": 0,
+      "normal": 0,
+      "roughness": 0,
+      "metallic": 0,
+      "height": 0,
+      "emissive": 0
+    },
+    "channel_orphans": {
+      "albedo": 0,
+      "normal": 0,
+      "roughness": 0,
+      "metallic": 0,
+      "height": 0,
+      "emissive": 0
+    },
+    "normal_min_blue": 254,
+    "normal_max_length_error": 0.0030034,
+    "quiet_pct": 84.568,
+    "min_face_quiet_pct": 50.0,
+    "uv_padding": 2,
+    "padded_overlaps": 0,
+    "exact_unpadded_orphans": 0,
+    "exact_unpadded_checkers": 0,
+    "emission_leaks": 0,
+    "emission_faces": {
+      "fissure": 4,
+      "exhaust": 2,
+      "phial": 4
+    },
+    "flipbook": {
+      "frame_size": [
+        192,
+        192
+      ],
+      "frames": 8,
+      "fps": 10,
+      "unique": 8,
+      "atlas_phase": 4,
+      "palette": [
+        "#8B0018",
+        "#AF0522",
+        "#DE0F2C",
+        "#FF1E38",
+        "#FF3854",
+        "#FF5D72",
+        "#FF8A9A"
+      ]
+    }
+  },
+  "animations": {
+    "fps": 24,
+    "end_frames": {
+      "axe_idle_cold": 96,
+      "morph_axe_to_sword": 48,
+      "sword_idle_charged": 96,
+      "zero_sum_dragon_discharge": 96,
+      "morph_sword_to_axe": 48
+    },
+    "join_errors_bb": {
+      "axe_idle_cold -> axe_idle_cold": 0.0,
+      "axe_idle_cold -> morph_axe_to_sword": 0.0,
+      "morph_axe_to_sword -> sword_idle_charged": 0.0,
+      "morph_axe_to_sword -> zero_sum_dragon_discharge": 0.0,
+      "morph_axe_to_sword -> morph_sword_to_axe": 0.0,
+      "sword_idle_charged -> sword_idle_charged": 0.0,
+      "sword_idle_charged -> zero_sum_dragon_discharge": 0.0,
+      "sword_idle_charged -> morph_sword_to_axe": 0.0,
+      "zero_sum_dragon_discharge -> sword_idle_charged": 0.0,
+      "zero_sum_dragon_discharge -> zero_sum_dragon_discharge": 0.0,
+      "zero_sum_dragon_discharge -> morph_sword_to_axe": 0.0,
+      "morph_sword_to_axe -> axe_idle_cold": 0.0,
+      "morph_sword_to_axe -> morph_axe_to_sword": 0.0
+    },
+    "max_join_error_bb": 0.0,
+    "corners_per_pose": 3440
+  },
+  "emission": {
+    "views": 10,
+    "resolution": [
+      640,
+      392
+    ],
+    "cold_visible_emission_pixels": 0,
+    "visible_emitting_pixels_by_zone": {
+      "axe_idle_cold": {
+        "phial": 0,
+        "exhaust": 0,
+        "fissure": 0
+      },
+      "sword_idle_charged": {
+        "phial": 320,
+        "exhaust": 0,
+        "fissure": 1588
+      },
+      "zero_sum_dragon_discharge": {
+        "phial": 1125,
+        "exhaust": 1482,
+        "fissure": 3405
+      },
+      "morph_sword_to_axe": {
+        "phial": 0,
+        "exhaust": 0,
+        "fissure": 0
+      }
+    }
+  },
+  "clearance": {
+    "samples": {
+      "axe_idle_cold": 97,
+      "morph_axe_to_sword": 385,
+      "sword_idle_charged": 97,
+      "zero_sum_dragon_discharge": 193,
+      "morph_sword_to_axe": 385
+    },
+    "total_samples": 1157,
+    "substeps": {
+      "axe_idle_cold": 1,
+      "morph_axe_to_sword": 8,
+      "sword_idle_charged": 1,
+      "zero_sum_dragon_discharge": 2,
+      "morph_sword_to_axe": 8
+    },
+    "moving_pairs": 71570,
+    "penetrations": 0,
+    "volume_tolerance_bb3": 1e-06,
+    "min_blade_to_cowl_bb": 0.129574828,
+    "closest_pair": [
+      "thruster_port_insulator",
+      "dorsal_flets_rib_2_port"
+    ],
+    "seat_count": 11,
+    "max_seat_lift_bb": 0.0,
+    "exposed_cold_insert_volume_bb3": 0.0,
+    "method": "Manifold intersection volumes and surface gaps in grip space. Seated light inserts travel with their carrier assemblies."
+  }
+}

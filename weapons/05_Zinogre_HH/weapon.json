@@ -1,0 +1,29 @@
+{
+  "id": "05",
+  "folder": "05_Zinogre_HH",
+  "name_en": "Usurper's Growl",
+  "name_zh": "雷狼龙狩猎笛",
+  "monster": "Zinogre",
+  "weapon_class": "Hunting Horn",
+  "family": "Classic",
+  "version": "v3.1_straight_hh",
+  "status": "completed",
+  "blind_audit_score": 9.8,
+  "cubes": 426,
+  "meshes": 0,
+  "bbmodel": "Model/Zinogre_HH.bbmodel",
+  "bbmodel_sha256": "fca21f3aa925d76ec21567e9483266d37ee8e119494d91760e954001a7bf480a",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "animations": [
+    "idle_sheathed_carry",
+    "draw_unsheathe",
+    "combat_idle",
+    "recital_thunder_shred",
+    "sheathe_stow"
+  ],
+  "resolution": {
+    "width": 1024,
+    "height": 1024
+  }
+}

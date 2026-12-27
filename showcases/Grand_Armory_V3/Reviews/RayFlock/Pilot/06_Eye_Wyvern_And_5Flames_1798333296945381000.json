@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V3 Pilot 06_Eye_Wyvern_And_5Flames",
+  "source_sha256": "72cfd67a488b515c9f50baae99aaaeebed6c9f76a4eead49a04a2808d6558f05",
+  "request": {
+    "width": 1280,
+    "height": 720,
+    "samples": 16,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "VISUAL",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "VV6JA7OMYEM4OLE6D3Y4LE3SMN",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "VISUAL",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 16,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "995d384a9007d23eb7a2d0415aa7b582547cb1d290ef9a1ab362712415bd1301"
+    }
+  ]
+}

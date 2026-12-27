@@ -1,0 +1,41 @@
+{
+  "id": "19",
+  "folder": "19_Gogmazios_Bow",
+  "name_en": "Calamitous Angel",
+  "name_zh": "巨戟龙弓",
+  "monster": "Gogmazios",
+  "weapon_class": "Bow",
+  "family": "Gogmazios",
+  "version": "v3.5",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 415,
+  "meshes": 0,
+  "bbmodel": "Model/Gogmazios_Bow.bbmodel",
+  "bbmodel_sha256": "f2cf6d07e099d6c9f76f39b91a5d5b945aab51360b117d7aedaba3d27b98f090",
+  "variant_elements": [
+    "fire_blast",
+    "dragon_violet",
+    "thunder_gold",
+    "ice_cyan",
+    "poison_green"
+  ],
+  "variant_bbmodels": [
+    "Variants/Gogmazios_Bow_dragon_violet.bbmodel",
+    "Variants/Gogmazios_Bow_fire_blast.bbmodel",
+    "Variants/Gogmazios_Bow_ice_cyan.bbmodel",
+    "Variants/Gogmazios_Bow_poison_green.bbmodel",
+    "Variants/Gogmazios_Bow_thunder_gold.bbmodel"
+  ],
+  "animations": [
+    "sheathed_folded",
+    "unfold_and_nock",
+    "drawn_idle",
+    "full_draw_and_release",
+    "full_draw_charge_loop"
+  ],
+  "resolution": {
+    "width": 768,
+    "height": 768
+  }
+}

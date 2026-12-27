@@ -1,0 +1,29 @@
+{
+  "id": "06B",
+  "folder": "06B_Safijiiva_Hammer",
+  "name_en": "Safi's Shattercrusher",
+  "name_zh": "冥赤龙大锤",
+  "monster": "Safi'jiiva",
+  "weapon_class": "Hammer",
+  "family": "Classic",
+  "version": "v3.0",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 423,
+  "meshes": 0,
+  "bbmodel": "Model/Safijiiva_Hammer.bbmodel",
+  "bbmodel_sha256": "66d1142f2154e67d4fea05e1cea1cd8ecba80f2dd3f84fe91e3a682c9c7697df",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "animations": [
+    "dormant_idle",
+    "awaken_charge",
+    "awakened_idle_blink",
+    "big_bang_impact_surge",
+    "seal_dormant"
+  ],
+  "resolution": {
+    "width": 1024,
+    "height": 1024
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V3 Pilot 05_Eye_Entrance_Reveal",
+  "source_sha256": "999d16c929498fb93ad389dfc170d2d93b114ac8f41377caa07f59aa7b4bf3bd",
+  "request": {
+    "width": 1280,
+    "height": 720,
+    "samples": 16,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "VISUAL",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "42CUKYJ576FYWGBTGZDUX2MVA4",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "VISUAL",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 16,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "ee1c2bebe4a85369eb4cd8ed5637f4987d83d739dadd46492b8a54bb059b5973"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "13",
+  "folder": "13_Gogmazios_HH",
+  "name_en": "Onyx Choros",
+  "name_zh": "巨戟龙狩猎笛",
+  "monster": "Gogmazios",
+  "weapon_class": "Hunting Horn",
+  "family": "Gogmazios",
+  "version": "v3.6_straight_hh",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 430,
+  "meshes": 0,
+  "bbmodel": "Model/Gogmazios_HH.bbmodel",
+  "bbmodel_sha256": "8b7c53bfe61baf2f4bf5ad34042e7f66ad6dd0f31b827cf75a07d6c46e0fa131",
+  "variant_elements": [
+    "fire_blast",
+    "dragon_violet",
+    "thunder_gold",
+    "ice_cyan",
+    "poison_green"
+  ],
+  "variant_bbmodels": [],
+  "animations": [
+    "sheathed_carry",
+    "unsheathe_draw",
+    "drawn_idle",
+    "perform_clamshell_split",
+    "encore_resonance_loop"
+  ],
+  "resolution": {
+    "width": 1024,
+    "height": 1024
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "06",
+  "folder": "06_Safijiiva_GS",
+  "name_en": "Safi's Shatterblade",
+  "name_zh": "冥赤龙大剑",
+  "monster": "Safi'jiiva",
+  "weapon_class": "Great Sword",
+  "family": "Classic",
+  "version": "v3.0",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 421,
+  "meshes": 0,
+  "bbmodel": "Model/Safijiiva_GS.bbmodel",
+  "bbmodel_sha256": "4006112e380be391a51c5a54f284469bceb86fe3f8f100d84cb6b320044c29d4",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "animations": [
+    "dormant_idle",
+    "awaken_unseal",
+    "awakened_idle_blink",
+    "tcs_supercritical_surge",
+    "seal_dormant"
+  ],
+  "resolution": {
+    "width": 1024,
+    "height": 1024
+  }
+}

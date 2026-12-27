@@ -1,0 +1,69 @@
+{
+  "label": "Grand Armory V3 Pilot Walkthrough_24fps",
+  "source_sha256": "995ad48432b56ef4a4942014ecd09105bfc3e38641a6988ff3de2757eff58052",
+  "request": {
+    "width": 960,
+    "height": 540,
+    "samples": 12,
+    "mode": "ANIMATION_POOL",
+    "fidelity": "STRICT",
+    "frame_start": 1,
+    "frame_end": 240,
+    "frame_step": 24,
+    "seed": 173,
+    "finalizer": "NATIVE",
+    "denoise": "PRESERVE_SCENE"
+  },
+  "job": {
+    "job_id": "UXT2XRBTP5A2DVXYMWCH3MJTL6",
+    "state": "COMPLETED",
+    "mode": "ANIMATION_POOL",
+    "fidelity_tier": "STRICT",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 12,
+    "completed_frames": 10
+  },
+  "outputs": [
+    {
+      "frame": 217,
+      "sha256": "7ff4f493236adb7b2caff1aef43415080bb8604c5cc2f78269a82e108bfcba9e"
+    },
+    {
+      "frame": 193,
+      "sha256": "891bcd16fe194cf7bd198816bea8a43f8744fae8a7536c3411fac08bf95be8b9"
+    },
+    {
+      "frame": 169,
+      "sha256": "0ddd6e1714862960c0fa75c242bce92dcb19d6b699c5ae10c012ab2f03add98c"
+    },
+    {
+      "frame": 145,
+      "sha256": "c6fc3eee16e9d8d7ddefa5ce188c096150ae1b931da1dd7fe28ef60e47ddf8b5"
+    },
+    {
+      "frame": 121,
+      "sha256": "e4cba842534f0ab0e3308a0a4681dde5c0a9e6fd9b821754d6b8bcf0b0076f68"
+    },
+    {
+      "frame": 97,
+      "sha256": "3b197ad7a8a170f23abdaac7e2435da2594c9fc7dabdc278934b2ace0e4452d4"
+    },
+    {
+      "frame": 73,
+      "sha256": "3f2ebf4307c67b88835927deace86a4c417c56daaef1ec055386e2a9510aff2f"
+    },
+    {
+      "frame": 49,
+      "sha256": "5e14ca8d38ebff24da8b27ed773b9b6567487dad8002e3c07b3733193d5363e1"
+    },
+    {
+      "frame": 25,
+      "sha256": "9967817d99fe58b173e561950a2a978641ccfa0669115b7324c1894aeacb602e"
+    },
+    {
+      "frame": 1,
+      "sha256": "4320e9d30ad15bfa9f48edb882857f1181afba1a10caf23a2de1539405f9b10c"
+    }
+  ]
+}

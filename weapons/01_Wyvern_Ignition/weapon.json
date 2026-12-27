@@ -1,0 +1,41 @@
+{
+  "id": "01",
+  "folder": "01_Wyvern_Ignition",
+  "name_en": "Wyvern Ignition \"Impact\"",
+  "name_zh": "喷气大剑",
+  "monster": "Wyvern Ignition",
+  "weapon_class": "Great Sword",
+  "family": "Classic",
+  "version": "v3.5",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 401,
+  "meshes": 0,
+  "bbmodel": "Model/Wyvern_Ignition.bbmodel",
+  "bbmodel_sha256": "6f2242ce51a74cdd56fb8d03e42d083d17de0d26d91f0e568a2ec54bd335c5a0",
+  "variant_elements": [
+    "impact_violet",
+    "fire_blast",
+    "dragon_abyss",
+    "thunder_arc",
+    "ice_cryo"
+  ],
+  "variant_bbmodels": [
+    "Variants/Wyvern_Ignition_dragon_abyss.bbmodel",
+    "Variants/Wyvern_Ignition_fire_blast.bbmodel",
+    "Variants/Wyvern_Ignition_ice_cryo.bbmodel",
+    "Variants/Wyvern_Ignition_impact_violet.bbmodel",
+    "Variants/Wyvern_Ignition_thunder_arc.bbmodel"
+  ],
+  "animations": [
+    "idle_cold",
+    "charge_lvl1_vents_open",
+    "charge_lvl2_furnace_heat",
+    "tcs_level3_afterburner",
+    "cooldown_close"
+  ],
+  "resolution": {
+    "width": 768,
+    "height": 768
+  }
+}

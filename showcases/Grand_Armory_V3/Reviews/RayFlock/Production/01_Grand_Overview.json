@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V3 01_Grand_Overview",
+  "source_sha256": "f25abca6f2f3350ce160c88bc1dc0e34249c828fb9c28ccd1da70bb4bb90fc37",
+  "request": {
+    "width": 3840,
+    "height": 2160,
+    "samples": 128,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "VISUAL",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "IQ2BKT7USZOHEJLFRHTSMDK7XC",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "VISUAL",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 128,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "01ee4441652d94fe12184e2c532251ccefde847faceb00eca53f77e81a3db888"
+    }
+  ]
+}

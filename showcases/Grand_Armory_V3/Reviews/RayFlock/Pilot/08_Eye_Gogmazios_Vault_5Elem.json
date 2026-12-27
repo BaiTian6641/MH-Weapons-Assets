@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V3 Pilot 08_Eye_Gogmazios_Vault_5Elem",
+  "source_sha256": "1c8a9c1683b90f559780b3942bffbf1701c58544da835e2229d1e6c3202b5138",
+  "request": {
+    "width": 1280,
+    "height": 720,
+    "samples": 16,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "VISUAL",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "6LACX7HCIEYKLLLTQXARDN6TBX",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "VISUAL",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 16,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "846ee32e215015e4128715064379fa94197f5c6e70041864b10c88ae056535c5"
+    }
+  ]
+}

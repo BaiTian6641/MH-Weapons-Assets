@@ -1,0 +1,352 @@
+{
+  "faces": 2400,
+  "texels": 151854,
+  "atlas": [
+    704,
+    704
+  ],
+  "min_uv_det": 1,
+  "uv_overlaps": 0,
+  "atlas_checkers": 0,
+  "atlas_orphans": 0,
+  "dark_frames": 0,
+  "white_rims": 0,
+  "checkers": 0,
+  "orphans": 0,
+  "materials": {
+    "oiled_iron": {
+      "texels": 98148,
+      "faces": 1614,
+      "luma": [
+        29.012,
+        119.105
+      ],
+      "roughness": [
+        99,
+        134
+      ],
+      "metallic": [
+        171,
+        206
+      ],
+      "height": [
+        124,
+        134
+      ],
+      "delta_L_pct": 35.331,
+      "quiet_pct": 88.374,
+      "min_face_quiet_pct": 50.0
+    },
+    "charred_leather": {
+      "texels": 2980,
+      "faces": 108,
+      "luma": [
+        30.143,
+        78.282
+      ],
+      "roughness": [
+        212,
+        234
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        123,
+        132
+      ],
+      "delta_L_pct": 18.878,
+      "quiet_pct": 91.275,
+      "min_face_quiet_pct": 50.0
+    },
+    "tarnished_gold": {
+      "texels": 3000,
+      "faces": 174,
+      "luma": [
+        48.527,
+        173.803
+      ],
+      "roughness": [
+        85,
+        116
+      ],
+      "metallic": [
+        194,
+        225
+      ],
+      "height": [
+        125,
+        134
+      ],
+      "delta_L_pct": 49.128,
+      "quiet_pct": 79.733,
+      "min_face_quiet_pct": 50.0
+    },
+    "abyss_indigo": {
+      "texels": 39696,
+      "faces": 484,
+      "luma": [
+        16.092,
+        80.157
+      ],
+      "roughness": [
+        132,
+        167
+      ],
+      "metallic": [
+        30,
+        65
+      ],
+      "height": [
+        124,
+        134
+      ],
+      "delta_L_pct": 25.124,
+      "quiet_pct": 81.925,
+      "min_face_quiet_pct": 50.0
+    },
+    "recessed_pitch": {
+      "texels": 4686,
+      "faces": 18,
+      "luma": [
+        19.221,
+        29.012
+      ],
+      "roughness": [
+        110,
+        120
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        119,
+        125
+      ],
+      "delta_L_pct": 3.84
+    },
+    "incised_tablet": {
+      "texels": 3344,
+      "faces": 2,
+      "luma": [
+        16.092,
+        141.878
+      ],
+      "roughness": [
+        117,
+        155
+      ],
+      "metallic": [
+        36,
+        198
+      ],
+      "height": [
+        118,
+        129
+      ],
+      "delta_L_pct": 49.328
+    }
+  },
+  "channel_checkers": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "channel_orphans": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "normal_min_blue": 250,
+  "normal_max_length_error": 0.0044959,
+  "version": "3.5",
+  "primary": "fire_blast",
+  "variants": {
+    "fire_blast": {
+      "unlit_chassis_diffs": 0,
+      "emission_leaks": 0,
+      "geometry_diffs": 0,
+      "embedded_textures": 12,
+      "strip_checkers": 0,
+      "strip_orphans": 0,
+      "ramp": [
+        "#8c180f",
+        "#d94f1c",
+        "#f2a33a",
+        "#fff1c8"
+      ],
+      "faces": 2400,
+      "uv_overlaps": 0,
+      "checkers": 0,
+      "orphans": 0,
+      "atlas_checkers": 0,
+      "atlas_orphans": 0
+    },
+    "dragon_violet": {
+      "unlit_chassis_diffs": 0,
+      "emission_leaks": 0,
+      "geometry_diffs": 0,
+      "embedded_textures": 12,
+      "strip_checkers": 0,
+      "strip_orphans": 0,
+      "ramp": [
+        "#4c1248",
+        "#a81e4a",
+        "#c44dff",
+        "#f0c4ff"
+      ],
+      "faces": 2400,
+      "uv_overlaps": 0,
+      "checkers": 0,
+      "orphans": 0,
+      "atlas_checkers": 0,
+      "atlas_orphans": 0
+    },
+    "thunder_gold": {
+      "unlit_chassis_diffs": 0,
+      "emission_leaks": 0,
+      "geometry_diffs": 0,
+      "embedded_textures": 12,
+      "strip_checkers": 0,
+      "strip_orphans": 0,
+      "ramp": [
+        "#7a4c10",
+        "#dca026",
+        "#ffe15a",
+        "#fff9d6"
+      ],
+      "faces": 2400,
+      "uv_overlaps": 0,
+      "checkers": 0,
+      "orphans": 0,
+      "atlas_checkers": 0,
+      "atlas_orphans": 0
+    },
+    "ice_cyan": {
+      "unlit_chassis_diffs": 0,
+      "emission_leaks": 0,
+      "geometry_diffs": 0,
+      "embedded_textures": 12,
+      "strip_checkers": 0,
+      "strip_orphans": 0,
+      "ramp": [
+        "#14486b",
+        "#2ca9d4",
+        "#8ee8ff",
+        "#e8fbff"
+      ],
+      "faces": 2400,
+      "uv_overlaps": 0,
+      "checkers": 0,
+      "orphans": 0,
+      "atlas_checkers": 0,
+      "atlas_orphans": 0
+    },
+    "poison_green": {
+      "unlit_chassis_diffs": 0,
+      "emission_leaks": 0,
+      "geometry_diffs": 0,
+      "embedded_textures": 12,
+      "strip_checkers": 0,
+      "strip_orphans": 0,
+      "ramp": [
+        "#1b4d2e",
+        "#45a86b",
+        "#95e8b2",
+        "#dcffea"
+      ],
+      "faces": 2400,
+      "uv_overlaps": 0,
+      "checkers": 0,
+      "orphans": 0,
+      "atlas_checkers": 0,
+      "atlas_orphans": 0
+    }
+  },
+  "padding_px": 2,
+  "px_per_BB": 4,
+  "emission_leaks": 0,
+  "strip_frames": 8,
+  "strip_fps": 10,
+  "unlit_chassis_diffs": 0,
+  "sheathed_mer_emission_pixels": 0,
+  "idle_tablet_emission_pixels": 0,
+  "cubes": 400,
+  "meshes": 0,
+  "groups": 35,
+  "by_blade": {
+    "B": 243,
+    "A": 157
+  },
+  "min_dimension_BB": 0.3,
+  "crown_spikes": 4,
+  "min_tip_BB": 0.3,
+  "tablet_BB": [
+    5.5,
+    19
+  ],
+  "tablet_pixels": [
+    22,
+    76
+  ],
+  "chain_A": "pommel",
+  "chain_B": "guard",
+  "fps": 24,
+  "end_frames": {
+    "sheathed_back": 48,
+    "unsheathe_split": 36,
+    "dual_wield_idle": 48,
+    "demon_mode_ignite": 36,
+    "demon_flurry_loop": 96
+  },
+  "join_error": {
+    "sheathed_back -> sheathed_back": 0.0,
+    "sheathed_back -> unsheathe_split": 0.0,
+    "unsheathe_split -> dual_wield_idle": 0.0,
+    "dual_wield_idle -> dual_wield_idle": 0.0,
+    "dual_wield_idle -> demon_mode_ignite": 0.0,
+    "demon_mode_ignite -> demon_flurry_loop": 0.0,
+    "demon_flurry_loop -> demon_flurry_loop": 0.0
+  },
+  "animated_channels": 14,
+  "drape_degrees": {
+    "sheathed_back": {
+      "B": [
+        9.556,
+        10.581
+      ],
+      "A": [
+        9.525,
+        10.547
+      ]
+    },
+    "dual_wield_idle": {
+      "B": [
+        8.937,
+        11.372
+      ],
+      "A": [
+        8.881,
+        11.408
+      ]
+    },
+    "hero_frame_0": {
+      "B": [
+        10.113,
+        10.113
+      ],
+      "A": [
+        10.076,
+        10.076
+      ]
+    }
+  }
+}

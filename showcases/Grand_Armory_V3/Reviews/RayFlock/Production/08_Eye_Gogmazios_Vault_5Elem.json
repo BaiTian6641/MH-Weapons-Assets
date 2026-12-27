@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V3 08_Eye_Gogmazios_Vault_5Elem",
+  "source_sha256": "1c8a9c1683b90f559780b3942bffbf1701c58544da835e2229d1e6c3202b5138",
+  "request": {
+    "width": 3840,
+    "height": 2160,
+    "samples": 128,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "VISUAL",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "3KFKGTREW3UCRQP23U2IJHZ5VB",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "VISUAL",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 128,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "5ca656260254ab0fd733d18e268841211094d35c611ab12c5aadc0ac250ff8f3"
+    }
+  ]
+}

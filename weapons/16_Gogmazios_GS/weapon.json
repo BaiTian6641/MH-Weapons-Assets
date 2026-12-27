@@ -1,0 +1,41 @@
+{
+  "id": "16",
+  "folder": "16_Gogmazios_GS",
+  "name_en": "Ostrak Oblivion",
+  "name_zh": "巨戟龙大剑",
+  "monster": "Gogmazios",
+  "weapon_class": "Great Sword",
+  "family": "Gogmazios",
+  "version": "v3.5",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 405,
+  "meshes": 0,
+  "bbmodel": "Model/Gogmazios_GS.bbmodel",
+  "bbmodel_sha256": "86ea45597288ff47c4dab45b02262a4ff0d75c38b61ba0b44408060c473ab5fd",
+  "variant_elements": [
+    "fire_blast",
+    "dragon_violet",
+    "thunder_gold",
+    "ice_cyan",
+    "poison_green"
+  ],
+  "variant_bbmodels": [
+    "Variants/Gogmazios_GS_dragon_violet.bbmodel",
+    "Variants/Gogmazios_GS_fire_blast.bbmodel",
+    "Variants/Gogmazios_GS_ice_cyan.bbmodel",
+    "Variants/Gogmazios_GS_poison_green.bbmodel",
+    "Variants/Gogmazios_GS_thunder_gold.bbmodel"
+  ],
+  "animations": [
+    "sheathed_back",
+    "dormant_idle",
+    "charge_unseal_l1_to_l3",
+    "tcs_monolith_slam",
+    "level3_unsealed_loop"
+  ],
+  "resolution": {
+    "width": 1024,
+    "height": 1024
+  }
+}

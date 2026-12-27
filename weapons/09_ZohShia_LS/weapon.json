@@ -1,0 +1,28 @@
+{
+  "id": "09",
+  "folder": "09_ZohShia_LS",
+  "name_en": "Blazing Rafel",
+  "name_zh": "白炽龙太刀",
+  "monster": "Zoh Shia",
+  "weapon_class": "Long Sword",
+  "family": "Wilds",
+  "version": "v4.5",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 425,
+  "meshes": 0,
+  "bbmodel": "Model/ZohShia_LS.bbmodel",
+  "bbmodel_sha256": "7ee2f8a1e874d514831c97fe6e747e3a300bc3709f6e5acdb9860d4184a7b11a",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "animations": [
+    "sheathed_spiral_idle",
+    "unsheathe_collapse",
+    "spirit_iai_loop",
+    "sheathe_bloom"
+  ],
+  "resolution": {
+    "width": 656,
+    "height": 656
+  }
+}

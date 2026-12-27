@@ -1,0 +1,1415 @@
+{
+  "faces": 2430,
+  "texels": 385076,
+  "atlas": [
+    1024,
+    1024
+  ],
+  "min_uv_det": 2,
+  "uv_overlaps": 0,
+  "atlas_checkers": 0,
+  "atlas_orphans": 0,
+  "dark_frames": 0,
+  "white_rims": 0,
+  "checkers": 0,
+  "orphans": 0,
+  "materials": {
+    "abyss_indigo": {
+      "texels": 28466,
+      "faces": 28,
+      "luma": [
+        24.245,
+        47.631
+      ],
+      "roughness": [
+        149,
+        164
+      ],
+      "metallic": [
+        34,
+        47
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 9.171,
+      "quiet_pct": 98.83,
+      "min_face_quiet_pct": 66.667
+    },
+    "abyss_indigo_fire_blast": {
+      "texels": 118976,
+      "faces": 2,
+      "luma": [
+        16.092,
+        241.016
+      ],
+      "roughness": [
+        116,
+        167
+      ],
+      "metallic": [
+        30,
+        206
+      ],
+      "height": [
+        120,
+        129
+      ],
+      "delta_L_pct": 88.205
+    },
+    "oiled_iron": {
+      "texels": 213044,
+      "faces": 2320,
+      "luma": [
+        19.221,
+        94.105
+      ],
+      "roughness": [
+        106,
+        145
+      ],
+      "metallic": [
+        160,
+        199
+      ],
+      "height": [
+        121,
+        132
+      ],
+      "delta_L_pct": 29.367,
+      "quiet_pct": 93.646,
+      "min_face_quiet_pct": 50.0
+    },
+    "tarnished_gold": {
+      "texels": 642,
+      "faces": 18,
+      "luma": [
+        67.366,
+        113.681
+      ],
+      "roughness": [
+        96,
+        116
+      ],
+      "metallic": [
+        194,
+        214
+      ],
+      "height": [
+        125,
+        131
+      ],
+      "delta_L_pct": 18.163,
+      "quiet_pct": 85.358,
+      "min_face_quiet_pct": 66.667
+    },
+    "charred_leather": {
+      "texels": 3078,
+      "faces": 54,
+      "luma": [
+        30.143,
+        51.785
+      ],
+      "roughness": [
+        217,
+        232
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        124,
+        130
+      ],
+      "delta_L_pct": 8.487,
+      "quiet_pct": 100.0,
+      "min_face_quiet_pct": 100.0
+    },
+    "oiled_iron_fire_blast": {
+      "texels": 20870,
+      "faces": 8,
+      "luma": [
+        19.221,
+        241.016
+      ],
+      "roughness": [
+        116,
+        134
+      ],
+      "metallic": [
+        171,
+        206
+      ],
+      "height": [
+        120,
+        128
+      ],
+      "delta_L_pct": 86.979
+    }
+  },
+  "channel_checkers": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "channel_orphans": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "normal_min_blue": 250,
+  "normal_max_length_error": 0.0044959,
+  "chassis_diffs": 0,
+  "unauthorized_emission": 0,
+  "groove_texels": 8098,
+  "emission_islands": {
+    "(0, 'south')": 3106,
+    "(0, 'north')": 3106,
+    "(357, 'south')": 289,
+    "(357, 'north')": 289,
+    "(370, 'south')": 285,
+    "(370, 'north')": 285,
+    "(383, 'south')": 187,
+    "(383, 'north')": 187,
+    "(396, 'south')": 182,
+    "(396, 'north')": 182
+  },
+  "ramp": [
+    "#8c180f",
+    "#d94f1c",
+    "#f2a33a",
+    "#fff1c8"
+  ],
+  "flipbook_frames": 8,
+  "flipbook_fps": 10,
+  "primary": "fire_blast",
+  "dormant": {
+    "faces": 2430,
+    "texels": 385076,
+    "atlas": [
+      1024,
+      1024
+    ],
+    "min_uv_det": 2,
+    "uv_overlaps": 0,
+    "atlas_checkers": 0,
+    "atlas_orphans": 0,
+    "dark_frames": 0,
+    "white_rims": 0,
+    "checkers": 0,
+    "orphans": 0,
+    "materials": {
+      "abyss_indigo": {
+        "texels": 28466,
+        "faces": 28,
+        "luma": [
+          24.245,
+          47.631
+        ],
+        "roughness": [
+          149,
+          164
+        ],
+        "metallic": [
+          34,
+          47
+        ],
+        "height": [
+          125,
+          129
+        ],
+        "delta_L_pct": 9.171,
+        "quiet_pct": 98.83,
+        "min_face_quiet_pct": 66.667
+      },
+      "abyss_indigo_dormant": {
+        "texels": 118976,
+        "faces": 2,
+        "luma": [
+          16.092,
+          173.803
+        ],
+        "roughness": [
+          116,
+          167
+        ],
+        "metallic": [
+          30,
+          206
+        ],
+        "height": [
+          120,
+          129
+        ],
+        "delta_L_pct": 61.847,
+        "quiet_pct": 90.147,
+        "min_face_quiet_pct": 90.146
+      },
+      "oiled_iron": {
+        "texels": 213044,
+        "faces": 2320,
+        "luma": [
+          19.221,
+          94.105
+        ],
+        "roughness": [
+          106,
+          145
+        ],
+        "metallic": [
+          160,
+          199
+        ],
+        "height": [
+          121,
+          132
+        ],
+        "delta_L_pct": 29.367,
+        "quiet_pct": 93.646,
+        "min_face_quiet_pct": 50.0
+      },
+      "tarnished_gold": {
+        "texels": 642,
+        "faces": 18,
+        "luma": [
+          67.366,
+          113.681
+        ],
+        "roughness": [
+          96,
+          116
+        ],
+        "metallic": [
+          194,
+          214
+        ],
+        "height": [
+          125,
+          131
+        ],
+        "delta_L_pct": 18.163,
+        "quiet_pct": 85.358,
+        "min_face_quiet_pct": 66.667
+      },
+      "charred_leather": {
+        "texels": 3078,
+        "faces": 54,
+        "luma": [
+          30.143,
+          51.785
+        ],
+        "roughness": [
+          217,
+          232
+        ],
+        "metallic": [
+          0,
+          0
+        ],
+        "height": [
+          124,
+          130
+        ],
+        "delta_L_pct": 8.487,
+        "quiet_pct": 100.0,
+        "min_face_quiet_pct": 100.0
+      },
+      "oiled_iron_dormant": {
+        "texels": 20870,
+        "faces": 8,
+        "luma": [
+          19.221,
+          173.803
+        ],
+        "roughness": [
+          116,
+          134
+        ],
+        "metallic": [
+          171,
+          206
+        ],
+        "height": [
+          120,
+          128
+        ],
+        "delta_L_pct": 60.621,
+        "quiet_pct": 87.762,
+        "min_face_quiet_pct": 87.457
+      }
+    },
+    "channel_checkers": {
+      "albedo": 0,
+      "normal": 0,
+      "roughness": 0,
+      "metallic": 0,
+      "height": 0,
+      "emissive": 0
+    },
+    "channel_orphans": {
+      "albedo": 0,
+      "normal": 0,
+      "roughness": 0,
+      "metallic": 0,
+      "height": 0,
+      "emissive": 0
+    },
+    "normal_min_blue": 250,
+    "normal_max_length_error": 0.0044959
+  },
+  "variants": {
+    "fire_blast": {
+      "faces": 2430,
+      "texels": 385076,
+      "atlas": [
+        1024,
+        1024
+      ],
+      "min_uv_det": 2,
+      "uv_overlaps": 0,
+      "atlas_checkers": 0,
+      "atlas_orphans": 0,
+      "dark_frames": 0,
+      "white_rims": 0,
+      "checkers": 0,
+      "orphans": 0,
+      "materials": {
+        "abyss_indigo": {
+          "texels": 28466,
+          "faces": 28,
+          "luma": [
+            24.245,
+            47.631
+          ],
+          "roughness": [
+            149,
+            164
+          ],
+          "metallic": [
+            34,
+            47
+          ],
+          "height": [
+            125,
+            129
+          ],
+          "delta_L_pct": 9.171,
+          "quiet_pct": 98.83,
+          "min_face_quiet_pct": 66.667
+        },
+        "abyss_indigo_fire_blast": {
+          "texels": 118976,
+          "faces": 2,
+          "luma": [
+            16.092,
+            241.016
+          ],
+          "roughness": [
+            116,
+            167
+          ],
+          "metallic": [
+            30,
+            206
+          ],
+          "height": [
+            120,
+            129
+          ],
+          "delta_L_pct": 88.205
+        },
+        "oiled_iron": {
+          "texels": 213044,
+          "faces": 2320,
+          "luma": [
+            19.221,
+            94.105
+          ],
+          "roughness": [
+            106,
+            145
+          ],
+          "metallic": [
+            160,
+            199
+          ],
+          "height": [
+            121,
+            132
+          ],
+          "delta_L_pct": 29.367,
+          "quiet_pct": 93.646,
+          "min_face_quiet_pct": 50.0
+        },
+        "tarnished_gold": {
+          "texels": 642,
+          "faces": 18,
+          "luma": [
+            67.366,
+            113.681
+          ],
+          "roughness": [
+            96,
+            116
+          ],
+          "metallic": [
+            194,
+            214
+          ],
+          "height": [
+            125,
+            131
+          ],
+          "delta_L_pct": 18.163,
+          "quiet_pct": 85.358,
+          "min_face_quiet_pct": 66.667
+        },
+        "charred_leather": {
+          "texels": 3078,
+          "faces": 54,
+          "luma": [
+            30.143,
+            51.785
+          ],
+          "roughness": [
+            217,
+            232
+          ],
+          "metallic": [
+            0,
+            0
+          ],
+          "height": [
+            124,
+            130
+          ],
+          "delta_L_pct": 8.487,
+          "quiet_pct": 100.0,
+          "min_face_quiet_pct": 100.0
+        },
+        "oiled_iron_fire_blast": {
+          "texels": 20870,
+          "faces": 8,
+          "luma": [
+            19.221,
+            241.016
+          ],
+          "roughness": [
+            116,
+            134
+          ],
+          "metallic": [
+            171,
+            206
+          ],
+          "height": [
+            120,
+            128
+          ],
+          "delta_L_pct": 86.979
+        }
+      },
+      "channel_checkers": {
+        "albedo": 0,
+        "normal": 0,
+        "roughness": 0,
+        "metallic": 0,
+        "height": 0,
+        "emissive": 0
+      },
+      "channel_orphans": {
+        "albedo": 0,
+        "normal": 0,
+        "roughness": 0,
+        "metallic": 0,
+        "height": 0,
+        "emissive": 0
+      },
+      "normal_min_blue": 250,
+      "normal_max_length_error": 0.0044959,
+      "chassis_diffs": 0,
+      "unauthorized_emission": 0,
+      "groove_texels": 8098,
+      "emission_islands": {
+        "(0, 'south')": 3106,
+        "(0, 'north')": 3106,
+        "(357, 'south')": 289,
+        "(357, 'north')": 289,
+        "(370, 'south')": 285,
+        "(370, 'north')": 285,
+        "(383, 'south')": 187,
+        "(383, 'north')": 187,
+        "(396, 'south')": 182,
+        "(396, 'north')": 182
+      },
+      "ramp": [
+        "#8c180f",
+        "#d94f1c",
+        "#f2a33a",
+        "#fff1c8"
+      ],
+      "flipbook_frames": 8,
+      "flipbook_fps": 10,
+      "lit_groove_texels": {
+        "0": 0,
+        "28": 2962,
+        "57": 6280,
+        "96": 8098
+      }
+    },
+    "dragon_violet": {
+      "faces": 2430,
+      "texels": 385076,
+      "atlas": [
+        1024,
+        1024
+      ],
+      "min_uv_det": 2,
+      "uv_overlaps": 0,
+      "atlas_checkers": 0,
+      "atlas_orphans": 0,
+      "dark_frames": 0,
+      "white_rims": 0,
+      "checkers": 0,
+      "orphans": 0,
+      "materials": {
+        "abyss_indigo": {
+          "texels": 28466,
+          "faces": 28,
+          "luma": [
+            24.245,
+            47.631
+          ],
+          "roughness": [
+            149,
+            164
+          ],
+          "metallic": [
+            34,
+            47
+          ],
+          "height": [
+            125,
+            129
+          ],
+          "delta_L_pct": 9.171,
+          "quiet_pct": 98.83,
+          "min_face_quiet_pct": 66.667
+        },
+        "abyss_indigo_dragon_violet": {
+          "texels": 118976,
+          "faces": 2,
+          "luma": [
+            16.092,
+            209.614
+          ],
+          "roughness": [
+            116,
+            167
+          ],
+          "metallic": [
+            30,
+            206
+          ],
+          "height": [
+            120,
+            129
+          ],
+          "delta_L_pct": 75.891
+        },
+        "oiled_iron": {
+          "texels": 213044,
+          "faces": 2320,
+          "luma": [
+            19.221,
+            94.105
+          ],
+          "roughness": [
+            106,
+            145
+          ],
+          "metallic": [
+            160,
+            199
+          ],
+          "height": [
+            121,
+            132
+          ],
+          "delta_L_pct": 29.367,
+          "quiet_pct": 93.646,
+          "min_face_quiet_pct": 50.0
+        },
+        "tarnished_gold": {
+          "texels": 642,
+          "faces": 18,
+          "luma": [
+            67.366,
+            113.681
+          ],
+          "roughness": [
+            96,
+            116
+          ],
+          "metallic": [
+            194,
+            214
+          ],
+          "height": [
+            125,
+            131
+          ],
+          "delta_L_pct": 18.163,
+          "quiet_pct": 85.358,
+          "min_face_quiet_pct": 66.667
+        },
+        "charred_leather": {
+          "texels": 3078,
+          "faces": 54,
+          "luma": [
+            30.143,
+            51.785
+          ],
+          "roughness": [
+            217,
+            232
+          ],
+          "metallic": [
+            0,
+            0
+          ],
+          "height": [
+            124,
+            130
+          ],
+          "delta_L_pct": 8.487,
+          "quiet_pct": 100.0,
+          "min_face_quiet_pct": 100.0
+        },
+        "oiled_iron_dragon_violet": {
+          "texels": 20870,
+          "faces": 8,
+          "luma": [
+            19.221,
+            209.614
+          ],
+          "roughness": [
+            116,
+            134
+          ],
+          "metallic": [
+            171,
+            206
+          ],
+          "height": [
+            120,
+            128
+          ],
+          "delta_L_pct": 74.664
+        }
+      },
+      "channel_checkers": {
+        "albedo": 0,
+        "normal": 0,
+        "roughness": 0,
+        "metallic": 0,
+        "height": 0,
+        "emissive": 0
+      },
+      "channel_orphans": {
+        "albedo": 0,
+        "normal": 0,
+        "roughness": 0,
+        "metallic": 0,
+        "height": 0,
+        "emissive": 0
+      },
+      "normal_min_blue": 250,
+      "normal_max_length_error": 0.0044959,
+      "chassis_diffs": 0,
+      "unauthorized_emission": 0,
+      "groove_texels": 8098,
+      "emission_islands": {
+        "(0, 'south')": 3106,
+        "(0, 'north')": 3106,
+        "(357, 'south')": 289,
+        "(357, 'north')": 289,
+        "(370, 'south')": 285,
+        "(370, 'north')": 285,
+        "(383, 'south')": 187,
+        "(383, 'north')": 187,
+        "(396, 'south')": 182,
+        "(396, 'north')": 182
+      },
+      "ramp": [
+        "#4c1248",
+        "#a81e4a",
+        "#c44dff",
+        "#f0c4ff"
+      ],
+      "flipbook_frames": 8,
+      "flipbook_fps": 10,
+      "lit_groove_texels": {
+        "0": 0,
+        "28": 2962,
+        "57": 6280,
+        "96": 8098
+      }
+    },
+    "thunder_gold": {
+      "faces": 2430,
+      "texels": 385076,
+      "atlas": [
+        1024,
+        1024
+      ],
+      "min_uv_det": 2,
+      "uv_overlaps": 0,
+      "atlas_checkers": 0,
+      "atlas_orphans": 0,
+      "dark_frames": 0,
+      "white_rims": 0,
+      "checkers": 0,
+      "orphans": 0,
+      "materials": {
+        "abyss_indigo": {
+          "texels": 28466,
+          "faces": 28,
+          "luma": [
+            24.245,
+            47.631
+          ],
+          "roughness": [
+            149,
+            164
+          ],
+          "metallic": [
+            34,
+            47
+          ],
+          "height": [
+            125,
+            129
+          ],
+          "delta_L_pct": 9.171,
+          "quiet_pct": 98.83,
+          "min_face_quiet_pct": 66.667
+        },
+        "abyss_indigo_thunder_gold": {
+          "texels": 118976,
+          "faces": 2,
+          "luma": [
+            16.092,
+            247.749
+          ],
+          "roughness": [
+            116,
+            167
+          ],
+          "metallic": [
+            30,
+            206
+          ],
+          "height": [
+            120,
+            129
+          ],
+          "delta_L_pct": 90.846
+        },
+        "oiled_iron": {
+          "texels": 213044,
+          "faces": 2320,
+          "luma": [
+            19.221,
+            94.105
+          ],
+          "roughness": [
+            106,
+            145
+          ],
+          "metallic": [
+            160,
+            199
+          ],
+          "height": [
+            121,
+            132
+          ],
+          "delta_L_pct": 29.367,
+          "quiet_pct": 93.646,
+          "min_face_quiet_pct": 50.0
+        },
+        "tarnished_gold": {
+          "texels": 642,
+          "faces": 18,
+          "luma": [
+            67.366,
+            113.681
+          ],
+          "roughness": [
+            96,
+            116
+          ],
+          "metallic": [
+            194,
+            214
+          ],
+          "height": [
+            125,
+            131
+          ],
+          "delta_L_pct": 18.163,
+          "quiet_pct": 85.358,
+          "min_face_quiet_pct": 66.667
+        },
+        "charred_leather": {
+          "texels": 3078,
+          "faces": 54,
+          "luma": [
+            30.143,
+            51.785
+          ],
+          "roughness": [
+            217,
+            232
+          ],
+          "metallic": [
+            0,
+            0
+          ],
+          "height": [
+            124,
+            130
+          ],
+          "delta_L_pct": 8.487,
+          "quiet_pct": 100.0,
+          "min_face_quiet_pct": 100.0
+        },
+        "oiled_iron_thunder_gold": {
+          "texels": 20870,
+          "faces": 8,
+          "luma": [
+            19.221,
+            247.749
+          ],
+          "roughness": [
+            116,
+            134
+          ],
+          "metallic": [
+            171,
+            206
+          ],
+          "height": [
+            120,
+            128
+          ],
+          "delta_L_pct": 89.619
+        }
+      },
+      "channel_checkers": {
+        "albedo": 0,
+        "normal": 0,
+        "roughness": 0,
+        "metallic": 0,
+        "height": 0,
+        "emissive": 0
+      },
+      "channel_orphans": {
+        "albedo": 0,
+        "normal": 0,
+        "roughness": 0,
+        "metallic": 0,
+        "height": 0,
+        "emissive": 0
+      },
+      "normal_min_blue": 250,
+      "normal_max_length_error": 0.0044959,
+      "chassis_diffs": 0,
+      "unauthorized_emission": 0,
+      "groove_texels": 8098,
+      "emission_islands": {
+        "(0, 'south')": 3106,
+        "(0, 'north')": 3106,
+        "(357, 'south')": 289,
+        "(357, 'north')": 289,
+        "(370, 'south')": 285,
+        "(370, 'north')": 285,
+        "(383, 'south')": 187,
+        "(383, 'north')": 187,
+        "(396, 'south')": 182,
+        "(396, 'north')": 182
+      },
+      "ramp": [
+        "#7a4c10",
+        "#dca026",
+        "#ffe15a",
+        "#fff9d6"
+      ],
+      "flipbook_frames": 8,
+      "flipbook_fps": 10,
+      "lit_groove_texels": {
+        "0": 0,
+        "28": 2962,
+        "57": 6280,
+        "96": 8098
+      }
+    },
+    "ice_cyan": {
+      "faces": 2430,
+      "texels": 385076,
+      "atlas": [
+        1024,
+        1024
+      ],
+      "min_uv_det": 2,
+      "uv_overlaps": 0,
+      "atlas_checkers": 0,
+      "atlas_orphans": 0,
+      "dark_frames": 0,
+      "white_rims": 0,
+      "checkers": 0,
+      "orphans": 0,
+      "materials": {
+        "abyss_indigo": {
+          "texels": 28466,
+          "faces": 28,
+          "luma": [
+            24.245,
+            47.631
+          ],
+          "roughness": [
+            149,
+            164
+          ],
+          "metallic": [
+            34,
+            47
+          ],
+          "height": [
+            125,
+            129
+          ],
+          "delta_L_pct": 9.171,
+          "quiet_pct": 98.83,
+          "min_face_quiet_pct": 66.667
+        },
+        "abyss_indigo_ice_cyan": {
+          "texels": 118976,
+          "faces": 2,
+          "luma": [
+            16.092,
+            247.249
+          ],
+          "roughness": [
+            116,
+            167
+          ],
+          "metallic": [
+            30,
+            206
+          ],
+          "height": [
+            120,
+            129
+          ],
+          "delta_L_pct": 90.65
+        },
+        "oiled_iron": {
+          "texels": 213044,
+          "faces": 2320,
+          "luma": [
+            19.221,
+            94.105
+          ],
+          "roughness": [
+            106,
+            145
+          ],
+          "metallic": [
+            160,
+            199
+          ],
+          "height": [
+            121,
+            132
+          ],
+          "delta_L_pct": 29.367,
+          "quiet_pct": 93.646,
+          "min_face_quiet_pct": 50.0
+        },
+        "tarnished_gold": {
+          "texels": 642,
+          "faces": 18,
+          "luma": [
+            67.366,
+            113.681
+          ],
+          "roughness": [
+            96,
+            116
+          ],
+          "metallic": [
+            194,
+            214
+          ],
+          "height": [
+            125,
+            131
+          ],
+          "delta_L_pct": 18.163,
+          "quiet_pct": 85.358,
+          "min_face_quiet_pct": 66.667
+        },
+        "charred_leather": {
+          "texels": 3078,
+          "faces": 54,
+          "luma": [
+            30.143,
+            51.785
+          ],
+          "roughness": [
+            217,
+            232
+          ],
+          "metallic": [
+            0,
+            0
+          ],
+          "height": [
+            124,
+            130
+          ],
+          "delta_L_pct": 8.487,
+          "quiet_pct": 100.0,
+          "min_face_quiet_pct": 100.0
+        },
+        "oiled_iron_ice_cyan": {
+          "texels": 20870,
+          "faces": 8,
+          "luma": [
+            19.221,
+            247.249
+          ],
+          "roughness": [
+            116,
+            134
+          ],
+          "metallic": [
+            171,
+            206
+          ],
+          "height": [
+            120,
+            128
+          ],
+          "delta_L_pct": 89.423
+        }
+      },
+      "channel_checkers": {
+        "albedo": 0,
+        "normal": 0,
+        "roughness": 0,
+        "metallic": 0,
+        "height": 0,
+        "emissive": 0
+      },
+      "channel_orphans": {
+        "albedo": 0,
+        "normal": 0,
+        "roughness": 0,
+        "metallic": 0,
+        "height": 0,
+        "emissive": 0
+      },
+      "normal_min_blue": 250,
+      "normal_max_length_error": 0.0044959,
+      "chassis_diffs": 0,
+      "unauthorized_emission": 0,
+      "groove_texels": 8098,
+      "emission_islands": {
+        "(0, 'south')": 3106,
+        "(0, 'north')": 3106,
+        "(357, 'south')": 289,
+        "(357, 'north')": 289,
+        "(370, 'south')": 285,
+        "(370, 'north')": 285,
+        "(383, 'south')": 187,
+        "(383, 'north')": 187,
+        "(396, 'south')": 182,
+        "(396, 'north')": 182
+      },
+      "ramp": [
+        "#14486b",
+        "#2ca9d4",
+        "#8ee8ff",
+        "#e8fbff"
+      ],
+      "flipbook_frames": 8,
+      "flipbook_fps": 10,
+      "lit_groove_texels": {
+        "0": 0,
+        "28": 2962,
+        "57": 6280,
+        "96": 8098
+      }
+    },
+    "poison_green": {
+      "faces": 2430,
+      "texels": 385076,
+      "atlas": [
+        1024,
+        1024
+      ],
+      "min_uv_det": 2,
+      "uv_overlaps": 0,
+      "atlas_checkers": 0,
+      "atlas_orphans": 0,
+      "dark_frames": 0,
+      "white_rims": 0,
+      "checkers": 0,
+      "orphans": 0,
+      "materials": {
+        "abyss_indigo": {
+          "texels": 28466,
+          "faces": 28,
+          "luma": [
+            24.245,
+            47.631
+          ],
+          "roughness": [
+            149,
+            164
+          ],
+          "metallic": [
+            34,
+            47
+          ],
+          "height": [
+            125,
+            129
+          ],
+          "delta_L_pct": 9.171,
+          "quiet_pct": 98.83,
+          "min_face_quiet_pct": 66.667
+        },
+        "abyss_indigo_poison_green": {
+          "texels": 118976,
+          "faces": 2,
+          "luma": [
+            16.092,
+            246.043
+          ],
+          "roughness": [
+            116,
+            167
+          ],
+          "metallic": [
+            30,
+            206
+          ],
+          "height": [
+            120,
+            129
+          ],
+          "delta_L_pct": 90.177
+        },
+        "oiled_iron": {
+          "texels": 213044,
+          "faces": 2320,
+          "luma": [
+            19.221,
+            94.105
+          ],
+          "roughness": [
+            106,
+            145
+          ],
+          "metallic": [
+            160,
+            199
+          ],
+          "height": [
+            121,
+            132
+          ],
+          "delta_L_pct": 29.367,
+          "quiet_pct": 93.646,
+          "min_face_quiet_pct": 50.0
+        },
+        "tarnished_gold": {
+          "texels": 642,
+          "faces": 18,
+          "luma": [
+            67.366,
+            113.681
+          ],
+          "roughness": [
+            96,
+            116
+          ],
+          "metallic": [
+            194,
+            214
+          ],
+          "height": [
+            125,
+            131
+          ],
+          "delta_L_pct": 18.163,
+          "quiet_pct": 85.358,
+          "min_face_quiet_pct": 66.667
+        },
+        "charred_leather": {
+          "texels": 3078,
+          "faces": 54,
+          "luma": [
+            30.143,
+            51.785
+          ],
+          "roughness": [
+            217,
+            232
+          ],
+          "metallic": [
+            0,
+            0
+          ],
+          "height": [
+            124,
+            130
+          ],
+          "delta_L_pct": 8.487,
+          "quiet_pct": 100.0,
+          "min_face_quiet_pct": 100.0
+        },
+        "oiled_iron_poison_green": {
+          "texels": 20870,
+          "faces": 8,
+          "luma": [
+            19.221,
+            246.043
+          ],
+          "roughness": [
+            116,
+            134
+          ],
+          "metallic": [
+            171,
+            206
+          ],
+          "height": [
+            120,
+            128
+          ],
+          "delta_L_pct": 88.95
+        }
+      },
+      "channel_checkers": {
+        "albedo": 0,
+        "normal": 0,
+        "roughness": 0,
+        "metallic": 0,
+        "height": 0,
+        "emissive": 0
+      },
+      "channel_orphans": {
+        "albedo": 0,
+        "normal": 0,
+        "roughness": 0,
+        "metallic": 0,
+        "height": 0,
+        "emissive": 0
+      },
+      "normal_min_blue": 250,
+      "normal_max_length_error": 0.0044959,
+      "chassis_diffs": 0,
+      "unauthorized_emission": 0,
+      "groove_texels": 8098,
+      "emission_islands": {
+        "(0, 'south')": 3106,
+        "(0, 'north')": 3106,
+        "(357, 'south')": 289,
+        "(357, 'north')": 289,
+        "(370, 'south')": 285,
+        "(370, 'north')": 285,
+        "(383, 'south')": 187,
+        "(383, 'north')": 187,
+        "(396, 'south')": 182,
+        "(396, 'north')": 182
+      },
+      "ramp": [
+        "#1b4d2e",
+        "#45a86b",
+        "#95e8b2",
+        "#dcffea"
+      ],
+      "flipbook_frames": 8,
+      "flipbook_fps": 10,
+      "lit_groove_texels": {
+        "0": 0,
+        "28": 2962,
+        "57": 6280,
+        "96": 8098
+      }
+    }
+  },
+  "pad": 2,
+  "cubes": 405,
+  "meshes": 0,
+  "unchanged_cubes": 353,
+  "min_cube_BB": 0.31,
+  "medallions": 4,
+  "engraved_medallion_faces": 8,
+  "medallion_spans_BB": {
+    "heel": 4.08,
+    "cross": 4.0,
+    "west": 3.22,
+    "east": 3.22
+  },
+  "blade_aspect": 3.62222,
+  "blade_width_BB": 14.361842148954542,
+  "blade_length_BB": 52.021680708481156,
+  "crown_studs": 5,
+  "crown_emission": 0,
+  "dormant_emission": 0,
+  "emission_leaks": 0,
+  "clips": [
+    "sheathed_back",
+    "dormant_idle",
+    "charge_unseal_l1_to_l3",
+    "tcs_monolith_slam",
+    "level3_unsealed_loop"
+  ],
+  "fps": 24,
+  "joins": {
+    "sheathed_back -> sheathed_back": 0.0,
+    "dormant_idle -> dormant_idle": 0.0,
+    "dormant_idle -> charge_unseal_l1_to_l3": 0.0,
+    "charge_unseal_l1_to_l3 -> level3_unsealed_loop": 0.0,
+    "level3_unsealed_loop -> level3_unsealed_loop": 0.0,
+    "level3_unsealed_loop -> tcs_monolith_slam": 0.0,
+    "charge_unseal_l1_to_l3 -> tcs_monolith_slam": 0.0,
+    "tcs_monolith_slam -> dormant_idle": 0.0
+  },
+  "max_boundary_error": 0.0,
+  "dormant_chassis_diffs": 0,
+  "primary_matches_fire_variant": true,
+  "density_px_per_BB": {
+    "body": 4,
+    "rail_grain": 8,
+    "stone_grain": 8,
+    "tablet": 16,
+    "medallion": 20,
+    "cuff": 12
+  },
+  "variant_count": 5
+}

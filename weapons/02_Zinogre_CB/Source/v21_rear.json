@@ -1,0 +1,1169 @@
+{
+  "groups": [
+    {
+      "name": "shield_grip_hinge",
+      "uuid": "b10e9820-57cc-59c7-97b1-1f98eaec9eaa",
+      "origin": [
+        -4.4,
+        13.25,
+        -0.48
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "isOpen": false
+    },
+    {
+      "name": "shield_cuff_hinge",
+      "uuid": "b971439a-40fe-52f4-8dc5-7de8668e0139",
+      "origin": [
+        -4.4,
+        19.59,
+        -0.69
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "isOpen": false
+    }
+  ],
+  "elements": [
+    {
+      "name": "rear_channel_bed",
+      "uuid": "38806702-458d-5c52-9c8b-5f85adeea43b",
+      "from": [
+        -1.51,
+        12.0,
+        1.17
+      ],
+      "to": [
+        1.51,
+        23.7,
+        1.52
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_keel",
+      "uuid": "62f6b204-0119-5419-8bf9-4c1a0363dde7",
+      "from": [
+        -0.28,
+        11.5,
+        1.52
+      ],
+      "to": [
+        0.28,
+        22.0,
+        3.85
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_stop",
+      "uuid": "65714225-61b3-5b45-bfb8-08504bde2968",
+      "from": [
+        -1.32,
+        22.88,
+        1.52
+      ],
+      "to": [
+        1.32,
+        25.52,
+        2.03
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ]
+    },
+    {
+      "name": "rear_channel_left_rail",
+      "uuid": "ca85a75d-13f0-54dd-989d-e22d7fc75b81",
+      "from": [
+        -3.77,
+        11.7,
+        1.52
+      ],
+      "to": [
+        -0.67,
+        22.04,
+        2.03
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_left_guide",
+      "uuid": "9c51fd68-332d-56fa-b3f8-7b8a3ec3a7f0",
+      "from": [
+        -3.675,
+        11.755,
+        2.03
+      ],
+      "to": [
+        -1.605,
+        22.205,
+        2.25
+      ],
+      "rotation": [
+        0,
+        0,
+        -7
+      ]
+    },
+    {
+      "name": "rear_channel_left_cheek",
+      "uuid": "2225afd9-9eb0-54b4-9026-f6752b8db289",
+      "from": [
+        -2.97,
+        12.5,
+        0.16
+      ],
+      "to": [
+        -2.55,
+        21.1,
+        1.52
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_left_funnel",
+      "uuid": "03a768e1-98d9-5049-8649-664a464c422c",
+      "from": [
+        -3.565,
+        10.915,
+        0.87
+      ],
+      "to": [
+        -2.875,
+        12.405,
+        1.52
+      ],
+      "rotation": [
+        0,
+        0,
+        -27
+      ]
+    },
+    {
+      "name": "rear_channel_left_bevel",
+      "uuid": "cb5b0da2-e5ce-584d-9588-3dc92f1b92ca",
+      "from": [
+        -2.28,
+        21.205,
+        0.79
+      ],
+      "to": [
+        -1.4,
+        24.755,
+        1.17
+      ],
+      "rotation": [
+        0,
+        0,
+        -32
+      ]
+    },
+    {
+      "name": "rear_channel_left_latch",
+      "uuid": "56e6e9be-4c4d-54b2-9ff6-a43dc219a363",
+      "from": [
+        -2.97,
+        13.075,
+        -0.03
+      ],
+      "to": [
+        -2.55,
+        20.525,
+        0.16
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_right_rail",
+      "uuid": "5de2dfbd-1647-5a92-85a8-3a575dec3a3f",
+      "from": [
+        0.67,
+        11.7,
+        1.52
+      ],
+      "to": [
+        3.77,
+        22.04,
+        2.03
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_right_guide",
+      "uuid": "90e62760-5b0e-544c-940d-7662d636ae8b",
+      "from": [
+        1.605,
+        11.755,
+        2.03
+      ],
+      "to": [
+        3.675,
+        22.205,
+        2.25
+      ],
+      "rotation": [
+        0,
+        0,
+        7
+      ]
+    },
+    {
+      "name": "rear_channel_right_cheek",
+      "uuid": "60faf02d-9268-5297-8c7a-3c8d453acb8d",
+      "from": [
+        2.55,
+        12.5,
+        0.16
+      ],
+      "to": [
+        2.97,
+        21.1,
+        1.52
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_right_funnel",
+      "uuid": "1300bf80-f286-5b4c-aea7-8d5ea05f65ed",
+      "from": [
+        2.875,
+        10.915,
+        0.87
+      ],
+      "to": [
+        3.565,
+        12.405,
+        1.52
+      ],
+      "rotation": [
+        0,
+        0,
+        27
+      ]
+    },
+    {
+      "name": "rear_channel_right_bevel",
+      "uuid": "2f727d42-82c5-5d7f-be1d-699fbb221f9d",
+      "from": [
+        1.4,
+        21.205,
+        0.79
+      ],
+      "to": [
+        2.28,
+        24.755,
+        1.17
+      ],
+      "rotation": [
+        0,
+        0,
+        32
+      ]
+    },
+    {
+      "name": "rear_channel_right_latch",
+      "uuid": "b3e581b0-2487-5371-8a73-44d7eaed8de3",
+      "from": [
+        2.55,
+        13.075,
+        -0.03
+      ],
+      "to": [
+        2.97,
+        20.525,
+        0.16
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_rack",
+      "uuid": "1c3e1c55-b752-5a09-8e0b-bc14bfffb2cd",
+      "from": [
+        2.97,
+        12.5,
+        0.58
+      ],
+      "to": [
+        4.45,
+        21.1,
+        1.52
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_rim",
+      "uuid": "288f2010-c6a5-5512-8918-531c18599605",
+      "from": [
+        4.19,
+        12.5,
+        0.06
+      ],
+      "to": [
+        4.45,
+        21.1,
+        0.58
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_rib0",
+      "uuid": "cfb6ee32-3368-5874-955d-ec9a9a7cdd6f",
+      "from": [
+        2.97,
+        12.5,
+        0.06
+      ],
+      "to": [
+        4.19,
+        12.8,
+        0.58
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_rib1",
+      "uuid": "1e573bdb-ee32-5d9d-a461-2377d8e2fde3",
+      "from": [
+        2.97,
+        14.16,
+        0.06
+      ],
+      "to": [
+        4.19,
+        14.46,
+        0.58
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_rib2",
+      "uuid": "d33df3f5-5375-56b6-9780-0290880e529c",
+      "from": [
+        2.97,
+        15.82,
+        0.06
+      ],
+      "to": [
+        4.19,
+        16.12,
+        0.58
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_rib3",
+      "uuid": "3003f60a-8d36-5e60-b2a8-c12d77975c73",
+      "from": [
+        2.97,
+        17.48,
+        0.06
+      ],
+      "to": [
+        4.19,
+        17.78,
+        0.58
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_rib4",
+      "uuid": "1c17f948-b225-51fc-b56a-9f869e848e36",
+      "from": [
+        2.97,
+        19.14,
+        0.06
+      ],
+      "to": [
+        4.19,
+        19.44,
+        0.58
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_rib5",
+      "uuid": "6e89bd0c-b8a2-55e6-93b6-9ec8e312b3f8",
+      "from": [
+        2.97,
+        20.8,
+        0.06
+      ],
+      "to": [
+        4.19,
+        21.1,
+        0.58
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_socket1",
+      "uuid": "3e9ef043-2633-5489-a99e-983d97520e2e",
+      "from": [
+        3.31,
+        13.05,
+        0.39
+      ],
+      "to": [
+        3.85,
+        13.91,
+        0.58
+      ],
+      "rotation": [
+        0,
+        0,
+        -20
+      ]
+    },
+    {
+      "name": "rear_channel_socket2",
+      "uuid": "337d7ebc-2fd6-528e-99a1-ecbe945f8c2f",
+      "from": [
+        3.31,
+        14.71,
+        0.39
+      ],
+      "to": [
+        3.85,
+        15.57,
+        0.58
+      ],
+      "rotation": [
+        0,
+        0,
+        -20
+      ]
+    },
+    {
+      "name": "rear_channel_socket3",
+      "uuid": "dfa02581-d71f-558c-ad63-0601284b8ed4",
+      "from": [
+        3.31,
+        16.37,
+        0.39
+      ],
+      "to": [
+        3.85,
+        17.23,
+        0.58
+      ],
+      "rotation": [
+        0,
+        0,
+        -20
+      ]
+    },
+    {
+      "name": "rear_channel_socket4",
+      "uuid": "5f757f7a-1bb2-5ec5-999b-80dec9840613",
+      "from": [
+        3.31,
+        18.03,
+        0.39
+      ],
+      "to": [
+        3.85,
+        18.89,
+        0.58
+      ],
+      "rotation": [
+        0,
+        0,
+        -20
+      ]
+    },
+    {
+      "name": "rear_channel_socket5",
+      "uuid": "e41aea52-27e5-5a21-a5d8-c291111ea75b",
+      "from": [
+        3.31,
+        19.69,
+        0.39
+      ],
+      "to": [
+        3.85,
+        20.55,
+        0.58
+      ],
+      "rotation": [
+        0,
+        0,
+        -20
+      ]
+    },
+    {
+      "name": "rear_channel_bracer",
+      "uuid": "b996d79c-02ab-5b62-b637-0a541784a0cf",
+      "from": [
+        -4.09,
+        12.5,
+        1.01
+      ],
+      "to": [
+        -2.97,
+        21.1,
+        1.52
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rear_channel_cuff_mount",
+      "uuid": "681edd9a-a23d-520c-9af8-016a1ffde465",
+      "from": [
+        -4.69,
+        18.435,
+        1.01
+      ],
+      "to": [
+        -4.09,
+        20.745,
+        1.52
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_backplate",
+      "uuid": "702100be-415e-5970-9287-4715392e97e9",
+      "from": [
+        -5.82,
+        12.58,
+        -0.03
+      ],
+      "to": [
+        -2.97,
+        20.86,
+        1.01
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_grip_left_lug",
+      "uuid": "9ceefcbb-7f3a-5e64-bd43-470267c039bb",
+      "from": [
+        -5.96,
+        12.73,
+        -0.99
+      ],
+      "to": [
+        -5.72,
+        13.77,
+        -0.03
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_grip_left_rivet",
+      "uuid": "c06d073a-72b2-5455-98d2-7249f8b81a90",
+      "from": [
+        -5.96,
+        13.03,
+        -1.11
+      ],
+      "to": [
+        -5.72,
+        13.47,
+        -0.99
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_grip_left_stanchion",
+      "uuid": "8517ef33-75bc-5775-b9ec-4c1296459481",
+      "from": [
+        -6.22,
+        12.95,
+        -0.81
+      ],
+      "to": [
+        -5.96,
+        14.8,
+        -0.15
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_grip_left_ferrule",
+      "uuid": "ee0a7fc1-c028-56f5-9a9a-59daa2ed612f",
+      "from": [
+        -6.22,
+        14.8,
+        -0.93
+      ],
+      "to": [
+        -5.82,
+        15.7,
+        -0.03
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_grip_left_stud",
+      "uuid": "069dc871-3439-5285-b906-174a3f9108c5",
+      "from": [
+        -6.18,
+        15.7,
+        -0.71
+      ],
+      "to": [
+        -5.86,
+        15.82,
+        -0.25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_grip_right_lug",
+      "uuid": "90f79783-2915-5d97-a037-05a54bb286bb",
+      "from": [
+        -3.08,
+        12.73,
+        -0.99
+      ],
+      "to": [
+        -2.84,
+        13.77,
+        -0.03
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_grip_right_rivet",
+      "uuid": "454b6928-40f1-56d9-9748-ff9115ebd60d",
+      "from": [
+        -3.08,
+        13.03,
+        -1.11
+      ],
+      "to": [
+        -2.84,
+        13.47,
+        -0.99
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_grip_right_stanchion",
+      "uuid": "3b67fe9d-f942-50d1-b5be-09e8b4183db2",
+      "from": [
+        -2.84,
+        12.95,
+        -0.81
+      ],
+      "to": [
+        -2.58,
+        14.8,
+        -0.15
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_grip_right_ferrule",
+      "uuid": "f31a9abc-2875-5004-b63c-de3a9c4763b6",
+      "from": [
+        -2.98,
+        14.8,
+        -0.93
+      ],
+      "to": [
+        -2.58,
+        15.7,
+        -0.03
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_grip_right_stud",
+      "uuid": "326f1ece-7165-559c-a0de-19dc2ca60f9a",
+      "from": [
+        -2.94,
+        15.7,
+        -0.71
+      ],
+      "to": [
+        -2.62,
+        15.82,
+        -0.25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_grip_wrap",
+      "uuid": "c2b9b996-4006-5573-9d1c-8c13f233a80b",
+      "from": [
+        -5.82,
+        14.8,
+        -0.93
+      ],
+      "to": [
+        -2.98,
+        15.7,
+        -0.03
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_left_lug",
+      "uuid": "cd9de027-d8fd-5ef5-9d82-2e0dc5122a8d",
+      "from": [
+        -5.96,
+        19.07,
+        -0.99
+      ],
+      "to": [
+        -5.72,
+        20.11,
+        -0.03
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_left_rivet",
+      "uuid": "c84c03bb-98a3-58c5-8c26-a4959a147652",
+      "from": [
+        -5.96,
+        19.37,
+        -1.11
+      ],
+      "to": [
+        -5.72,
+        19.81,
+        -0.99
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_left_stanchion",
+      "uuid": "dd250f0f-b2e8-5ff9-8567-6ef55384cd60",
+      "from": [
+        -6.22,
+        18.34,
+        -1.16
+      ],
+      "to": [
+        -5.96,
+        19.9,
+        -0.22
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_left_keeper",
+      "uuid": "c2f874a0-760c-57eb-b679-a41453a933c6",
+      "from": [
+        -6.22,
+        18.08,
+        -1.27
+      ],
+      "to": [
+        -5.78,
+        18.34,
+        -0.11
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_left_strap",
+      "uuid": "faa9a4cb-9612-5f09-8897-0f3ee3c07d16",
+      "from": [
+        -6.22,
+        17.06,
+        -1.26
+      ],
+      "to": [
+        -5.82,
+        18.08,
+        -0.12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_left_turn",
+      "uuid": "8a81dd64-3509-571e-8c42-7fc06cce5f34",
+      "from": [
+        -6.22,
+        16.69,
+        -1.33
+      ],
+      "to": [
+        -5.74,
+        17.06,
+        -0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_right_lug",
+      "uuid": "8db94776-bd4f-578b-83f2-b6a6d19b073e",
+      "from": [
+        -3.08,
+        19.07,
+        -0.99
+      ],
+      "to": [
+        -2.84,
+        20.11,
+        -0.03
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_right_rivet",
+      "uuid": "4ded4147-ec03-5895-a89d-9acdc7d506f1",
+      "from": [
+        -3.08,
+        19.37,
+        -1.11
+      ],
+      "to": [
+        -2.84,
+        19.81,
+        -0.99
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_right_stanchion",
+      "uuid": "3095c80e-2948-5df4-abc5-ed67356b6794",
+      "from": [
+        -2.84,
+        18.34,
+        -1.16
+      ],
+      "to": [
+        -2.58,
+        19.9,
+        -0.22
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_right_keeper",
+      "uuid": "4dc20e5e-12ff-5405-b7b0-8d702547c39e",
+      "from": [
+        -3.02,
+        18.08,
+        -1.27
+      ],
+      "to": [
+        -2.58,
+        18.34,
+        -0.11
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_right_strap",
+      "uuid": "3b5391b5-3286-5abf-95a8-e3fb5784a4b3",
+      "from": [
+        -2.98,
+        17.06,
+        -1.26
+      ],
+      "to": [
+        -2.58,
+        18.08,
+        -0.12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_right_turn",
+      "uuid": "d316a026-3cb0-5ecc-9510-a359b6b9fcf6",
+      "from": [
+        -3.06,
+        16.69,
+        -1.33
+      ],
+      "to": [
+        -2.58,
+        17.06,
+        -0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_arch",
+      "uuid": "8ca62f16-6cf1-5be2-8b55-d1afbf1a6b81",
+      "from": [
+        -5.96,
+        16.25,
+        -1.35
+      ],
+      "to": [
+        -2.84,
+        16.69,
+        -0.03
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_buckle",
+      "uuid": "78c5b2c6-ad6b-5a3a-b936-88faca3a34ec",
+      "from": [
+        -4.86,
+        16.07,
+        -1.15
+      ],
+      "to": [
+        -3.94,
+        16.25,
+        -0.23
+      ],
+      "rotation": [
+        0,
+        45,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_inset",
+      "uuid": "49547999-9ed5-550c-924f-ec318d3aa429",
+      "from": [
+        -4.7,
+        15.95,
+        -0.99
+      ],
+      "to": [
+        -4.1,
+        16.07,
+        -0.39
+      ],
+      "rotation": [
+        0,
+        45,
+        0
+      ]
+    },
+    {
+      "name": "harness_cuff_stud",
+      "uuid": "34072137-ec89-5c40-9a28-f2381e116097",
+      "from": [
+        -4.555,
+        15.83,
+        -0.845
+      ],
+      "to": [
+        -4.245,
+        15.95,
+        -0.535
+      ],
+      "rotation": [
+        0,
+        45,
+        0
+      ]
+    }
+  ],
+  "outliner": [
+    {
+      "uuid": "b10e9820-57cc-59c7-97b1-1f98eaec9eaa",
+      "children": [
+        "8517ef33-75bc-5775-b9ec-4c1296459481",
+        "ee0a7fc1-c028-56f5-9a9a-59daa2ed612f",
+        "069dc871-3439-5285-b906-174a3f9108c5",
+        "3b67fe9d-f942-50d1-b5be-09e8b4183db2",
+        "f31a9abc-2875-5004-b63c-de3a9c4763b6",
+        "326f1ece-7165-559c-a0de-19dc2ca60f9a",
+        "c2b9b996-4006-5573-9d1c-8c13f233a80b"
+      ]
+    },
+    {
+      "uuid": "b971439a-40fe-52f4-8dc5-7de8668e0139",
+      "children": [
+        "dd250f0f-b2e8-5ff9-8567-6ef55384cd60",
+        "c2f874a0-760c-57eb-b679-a41453a933c6",
+        "faa9a4cb-9612-5f09-8897-0f3ee3c07d16",
+        "8a81dd64-3509-571e-8c42-7fc06cce5f34",
+        "3095c80e-2948-5df4-abc5-ed67356b6794",
+        "4dc20e5e-12ff-5405-b7b0-8d702547c39e",
+        "3b5391b5-3286-5abf-95a8-e3fb5784a4b3",
+        "d316a026-3cb0-5ecc-9510-a359b6b9fcf6",
+        "8ca62f16-6cf1-5be2-8b55-d1afbf1a6b81",
+        "78c5b2c6-ad6b-5a3a-b936-88faca3a34ec",
+        "49547999-9ed5-550c-924f-ec318d3aa429",
+        "34072137-ec89-5c40-9a28-f2381e116097"
+      ]
+    }
+  ]
+}

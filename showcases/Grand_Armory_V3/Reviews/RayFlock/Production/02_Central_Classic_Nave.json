@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V3 02_Central_Classic_Nave",
+  "source_sha256": "9ea3cae255f1fa559d3e15a41760460ff06b6b19ad3a11e8c8c854360ec87666",
+  "request": {
+    "width": 3840,
+    "height": 2160,
+    "samples": 128,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "VISUAL",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "ODFVCE7DHWRHSBQETF5P5EVMEI",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "VISUAL",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 128,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "0c72a4446c4bf94ff8a982ba0dcec885d3cac8929ebbd67b8595db4417a32cbf"
+    }
+  ]
+}

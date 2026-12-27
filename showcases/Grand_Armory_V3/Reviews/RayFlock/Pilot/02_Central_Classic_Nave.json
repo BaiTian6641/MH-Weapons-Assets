@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V3 Pilot 02_Central_Classic_Nave",
+  "source_sha256": "9ea3cae255f1fa559d3e15a41760460ff06b6b19ad3a11e8c8c854360ec87666",
+  "request": {
+    "width": 1280,
+    "height": 720,
+    "samples": 16,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "VISUAL",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "WHZTAV4VBBFJ322VY2WAGISOGU",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "VISUAL",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 16,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "f1fbd49ac5fde0cc503f18bfcdb85417e0b9493ac332a3dad298a0c3d17b3b24"
+    }
+  ]
+}

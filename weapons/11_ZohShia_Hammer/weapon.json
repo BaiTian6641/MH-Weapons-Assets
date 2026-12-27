@@ -1,0 +1,28 @@
+{
+  "id": "11",
+  "folder": "11_ZohShia_Hammer",
+  "name_en": "Blazing Uria",
+  "name_zh": "白炽龙大锤",
+  "monster": "Zoh Shia",
+  "weapon_class": "Hammer",
+  "family": "Wilds",
+  "version": "v3.5",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 425,
+  "meshes": 0,
+  "bbmodel": "Model/ZohShia_Hammer.bbmodel",
+  "bbmodel_sha256": "deeca06eb392479c574d5bb2cf68fc7d3ce8227dd04eecd8002d82b313412483",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "animations": [
+    "dormant_idle",
+    "charge_retract_shell",
+    "charged_core_loop",
+    "charge_slam_settle"
+  ],
+  "resolution": {
+    "width": 1024,
+    "height": 1024
+  }
+}

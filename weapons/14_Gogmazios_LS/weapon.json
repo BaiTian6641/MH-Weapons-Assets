@@ -1,0 +1,41 @@
+{
+  "id": "14",
+  "folder": "14_Gogmazios_LS",
+  "name_en": "Headsman's Hamus",
+  "name_zh": "巨戟龙太刀",
+  "monster": "Gogmazios",
+  "weapon_class": "Long Sword",
+  "family": "Gogmazios",
+  "version": "v3.5",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 412,
+  "meshes": 0,
+  "bbmodel": "Model/Gogmazios_LS.bbmodel",
+  "bbmodel_sha256": "6d4943a66468659a97b47b2ec7baaeb72f74e605d77371ae933c76a39384a606",
+  "variant_elements": [
+    "fire_blast",
+    "dragon_violet",
+    "thunder_gold",
+    "ice_cyan",
+    "poison_green"
+  ],
+  "variant_bbmodels": [
+    "Variants/Gogmazios_LS_dragon_violet.bbmodel",
+    "Variants/Gogmazios_LS_fire_blast.bbmodel",
+    "Variants/Gogmazios_LS_ice_cyan.bbmodel",
+    "Variants/Gogmazios_LS_poison_green.bbmodel",
+    "Variants/Gogmazios_LS_thunder_gold.bbmodel"
+  ],
+  "animations": [
+    "sheathed_back",
+    "unsheathe_draw",
+    "drawn_idle",
+    "spirit_reckoning_cleave",
+    "spirit_red_loop"
+  ],
+  "resolution": {
+    "width": 1024,
+    "height": 1024
+  }
+}

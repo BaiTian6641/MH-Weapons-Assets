@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V3 Pilot 07_Eye_ZohShia_Altar",
+  "source_sha256": "d764215dc25d2bbad05b026f4dc6e0ea24f6fc46b6ae66e16e97eb59c52910a1",
+  "request": {
+    "width": 1280,
+    "height": 720,
+    "samples": 16,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "VISUAL",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "ARSWGAXD6E7IDV72LKCDNDQ77X",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "VISUAL",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 16,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "dd614aa64ceaab4058d7a92841174b0a15aa176611aee33f9c97d8b0203e4ff0"
+    }
+  ]
+}

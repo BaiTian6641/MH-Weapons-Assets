@@ -1,0 +1,29 @@
+{
+  "id": "02",
+  "folder": "02_Zinogre_CB",
+  "name_en": "Despot's Thundergale",
+  "name_zh": "雷狼龙盾斧",
+  "monster": "Zinogre",
+  "weapon_class": "Charge Blade",
+  "family": "Classic",
+  "version": "v3.0",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 430,
+  "meshes": 0,
+  "bbmodel": "Model/Zinogre_CB.bbmodel",
+  "bbmodel_sha256": "c449ea9940d84ba6438752f12658fef38ef6e0474a70572c07391a9e50b4829b",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "animations": [
+    "sns_idle_uncharged",
+    "sword_dock_phial_charge",
+    "morph_sns_to_axe",
+    "axe_saed_overload",
+    "morph_axe_to_sns"
+  ],
+  "resolution": {
+    "width": 1024,
+    "height": 1024
+  }
+}

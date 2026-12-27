@@ -1,0 +1,29 @@
+{
+  "id": "03",
+  "folder": "03_Rathalos_LS",
+  "name_en": "Wyvern Blade \"Fall\"",
+  "name_zh": "雄火龙太刀",
+  "monster": "Rathalos",
+  "weapon_class": "Long Sword",
+  "family": "Classic",
+  "version": "v3.0",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "cubes": 430,
+  "meshes": 0,
+  "bbmodel": "Model/Rathalos_LS.bbmodel",
+  "bbmodel_sha256": "c41c925d04b47d73c87b7d07824ed085554ced1f52657ec1c146860cc3e36c96",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "animations": [
+    "idle_sheathed",
+    "iai_draw_slash",
+    "combat_idle",
+    "spirit_red_ignition",
+    "sheathe_return"
+  ],
+  "resolution": {
+    "width": 1024,
+    "height": 1024
+  }
+}
