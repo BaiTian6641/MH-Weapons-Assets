@@ -37,5 +37,6 @@
   "resolution": {
     "width": 704,
     "height": 704
-  }
+  },
+  "live_blockbench_validated": true
 }

@@ -1,0 +1,68 @@
+{
+  "id": "21",
+  "folder": "21_Gogmazios_Hammer",
+  "name_en": "Bound Admonition",
+  "name_zh": "巨戟龙大锤",
+  "monster": "Gogmazios",
+  "weapon_class": "Hammer",
+  "family": "Wave_A_Gogmazios",
+  "version": "v3",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "w1_blind_audit_score": 9.6,
+  "cubes": 420,
+  "bones": 26,
+  "meshes": 0,
+  "bbmodel": "Model/Gogmazios_Hammer.bbmodel",
+  "bbmodel_sha256": "1987e2187b9b0c7bb938bd62b5e58ead2481ddf1e64ce4edff5378d62736b5ea",
+  "primary_element": "fire_blast",
+  "variant_elements": [
+    "fire_blast",
+    "dragon_violet",
+    "thunder_gold",
+    "ice_cyan",
+    "poison_green"
+  ],
+  "variant_bbmodels": [
+    "Variants/Gogmazios_Hammer_fire_blast.bbmodel",
+    "Variants/Gogmazios_Hammer_dragon_violet.bbmodel",
+    "Variants/Gogmazios_Hammer_thunder_gold.bbmodel",
+    "Variants/Gogmazios_Hammer_ice_cyan.bbmodel",
+    "Variants/Gogmazios_Hammer_poison_green.bbmodel"
+  ],
+  "animations": [
+    "idle_dormant",
+    "charge_lv1_to_lv3",
+    "power_charge_loop",
+    "crushing_slam_release",
+    "cooldown_retract"
+  ],
+  "fps": 24,
+  "resolution": {
+    "width": 800,
+    "height": 800
+  },
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "packed_texture": "Textures/mer.png",
+  "flipbook": {
+    "path": "Textures/emissive_anim.png",
+    "frames": 8,
+    "fps": 10
+  },
+  "audit": "Preview/deai_metrics.json",
+  "previews": [
+    "Preview/pbr_hero.png",
+    "Preview/showcase_sheet.png",
+    "Preview/morph_strip.png",
+    "Preview/pbr_channels_sheet.png",
+    "Preview/element_variants_sheet.png"
+  ],
+  "live_blockbench_validated": true
+}

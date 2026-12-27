@@ -1,0 +1,73 @@
+{
+  "id": "26",
+  "folder": "26_Gogmazios_HBG",
+  "name_en": "Trembling Hels",
+  "name_zh": "巨戟龙重弩",
+  "monster": "Gogmazios",
+  "weapon_class": "Heavy Bowgun",
+  "family": "Wave_A_Gogmazios",
+  "version": "v3",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "w1_blind_audit_score": 9.7,
+  "cubes": 428,
+  "bones": 31,
+  "meshes": 0,
+  "bbmodel": "Model/Gogmazios_HBG.bbmodel",
+  "bbmodel_sha256": "1cf184420a66746602329734ee29d7a74d8317da55a263e808ec9b4bcfed11dc",
+  "primary_element": "fire_blast",
+  "variant_elements": [
+    "fire_blast",
+    "dragon_violet",
+    "thunder_gold",
+    "ice_cyan",
+    "poison_green"
+  ],
+  "variant_bbmodels": [
+    "Variants/Gogmazios_HBG_fire_blast.bbmodel",
+    "Variants/Gogmazios_HBG_dragon_violet.bbmodel",
+    "Variants/Gogmazios_HBG_thunder_gold.bbmodel",
+    "Variants/Gogmazios_HBG_ice_cyan.bbmodel",
+    "Variants/Gogmazios_HBG_poison_green.bbmodel"
+  ],
+  "animations": [
+    "sheathed_folded",
+    "unsheathe_unfold",
+    "aiming_idle",
+    "heavy_recoil_fire",
+    "drum_reload"
+  ],
+  "fps": 24,
+  "resolution": {
+    "width": 768,
+    "height": 768
+  },
+  "dimensions_bb": {
+    "sheathed_folded": [
+      23.011787,
+      22.20460111,
+      56.09926152
+    ],
+    "aiming_idle": [
+      29.88259813,
+      22.20460111,
+      73.61828992
+    ]
+  },
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "packed_texture": "Textures/mer.png",
+  "flipbook": {
+    "path": "Textures/emissive_anim.png",
+    "frames": 8,
+    "fps": 10
+  },
+  "audit": "Preview/deai_metrics.json",
+  "live_blockbench_validated": true
+}

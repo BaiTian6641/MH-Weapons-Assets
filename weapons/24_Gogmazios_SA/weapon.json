@@ -1,0 +1,86 @@
+{
+  "id": "24",
+  "folder": "24_Gogmazios_SA",
+  "name_en": "Wicked Regnum",
+  "name_zh": "巨戟龙斩斧",
+  "monster": "Gogmazios",
+  "weapon_class": "Switch Axe",
+  "family": "Wave_A_Gogmazios",
+  "version": "v3",
+  "status": "completed",
+  "stage": "W2",
+  "w1_blind_audit_score": 9.7,
+  "blind_audit_score": 9.9,
+  "cubes": 410,
+  "bones": 21,
+  "meshes": 0,
+  "bbmodel": "Model/Gogmazios_SA.bbmodel",
+  "primary_element": "fire_blast",
+  "variant_elements": [
+    "fire_blast",
+    "dragon_violet",
+    "thunder_gold",
+    "ice_cyan",
+    "poison_green"
+  ],
+  "variant_bbmodels": [
+    "Variants/Gogmazios_SA_fire_blast.bbmodel",
+    "Variants/Gogmazios_SA_dragon_violet.bbmodel",
+    "Variants/Gogmazios_SA_thunder_gold.bbmodel",
+    "Variants/Gogmazios_SA_ice_cyan.bbmodel",
+    "Variants/Gogmazios_SA_poison_green.bbmodel"
+  ],
+  "variant_texture_dirs": [
+    "Textures/Variants/fire_blast",
+    "Textures/Variants/dragon_violet",
+    "Textures/Variants/thunder_gold",
+    "Textures/Variants/ice_cyan",
+    "Textures/Variants/poison_green"
+  ],
+  "animations": [
+    "sheathed_folded",
+    "unsheathe_axe",
+    "morph_axe_to_sword",
+    "sword_amped_surge",
+    "morph_sword_to_axe"
+  ],
+  "fps": 24,
+  "animation_end_frames": {
+    "sheathed_folded": 96,
+    "unsheathe_axe": 48,
+    "morph_axe_to_sword": 48,
+    "sword_amped_surge": 96,
+    "morph_sword_to_axe": 48
+  },
+  "resolution": {
+    "width": 896,
+    "height": 896
+  },
+  "px_per_bb": 4,
+  "pad_px": 2,
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "packed_texture": "Textures/mer.png",
+  "flipbook": {
+    "path": "Textures/emissive_anim.png",
+    "frames": 8,
+    "fps": 10
+  },
+  "audit": "Preview/deai_metrics.json",
+  "previews": [
+    "Preview/pbr_hero.png",
+    "Preview/showcase_sheet.png",
+    "Preview/morph_strip.png",
+    "Preview/pbr_channels_sheet.png",
+    "Preview/element_variants_sheet.png"
+  ],
+  "source": "Source/build_gogmazios_sa_v3.py",
+  "max_non_emissive_pixel_diff": 0,
+  "live_blockbench_validated": true
+}

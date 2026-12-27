@@ -1,0 +1,4 @@
+# 25_Gogmazios_IG — Limbo Llor (MH Wilds TU4 Gogma Artian)
+- **Glaive**: Long slender dark shaft enclosing a glowing central energy rod running through the weapon, visible inside helical dark-blue ribbon bands spiraling tightly around both the head neck and the tail butt-spike (mark nozzle). Front head splits into two long straight tapered twin blades in dark oiled-iron/abyss-indigo with swept-back crescent wing barbs near base.
+- **Independent Kinsect (`kinsect_root`)**: Broad armored scarab/stag beetle with dark abyss-indigo/iridescent carapace wing-case (animated flapping wings!), twin curved dark mandibles at front, and glowing segmented underside vents! Perched on arm-anchor in idle, launches/hovers in kinsect-flight animation.
+- **Gogma Artian 5-Element Rule**: Primary = `fire_blast`. Zero chassis diff across all 5 variants.

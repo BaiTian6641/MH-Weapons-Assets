@@ -1,0 +1,331 @@
+{
+  "faces": 2520,
+  "texels": 210862,
+  "atlas": [
+    800,
+    800
+  ],
+  "min_uv_det": 1,
+  "uv_overlaps": 0,
+  "atlas_checkers": 0,
+  "atlas_orphans": 0,
+  "dark_frames": 0,
+  "white_rims": 0,
+  "checkers": 0,
+  "orphans": 0,
+  "materials": {
+    "oiled_iron": {
+      "texels": 87380,
+      "faces": 960,
+      "luma": [
+        29.012,
+        73.386
+      ],
+      "roughness": [
+        123,
+        143
+      ],
+      "metallic": [
+        164,
+        206
+      ],
+      "height": [
+        122,
+        134
+      ],
+      "delta_L_pct": 17.402,
+      "quiet_pct": 90.488,
+      "min_face_quiet_pct": 55.556
+    },
+    "charred_leather": {
+      "texels": 3456,
+      "faces": 48,
+      "luma": [
+        30.143,
+        63.998
+      ],
+      "roughness": [
+        210,
+        239
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        120,
+        133
+      ],
+      "delta_L_pct": 13.276,
+      "quiet_pct": 96.238,
+      "min_face_quiet_pct": 81.481
+    },
+    "tarnished_gold": {
+      "texels": 2122,
+      "faces": 222,
+      "luma": [
+        52.228,
+        141.878
+      ],
+      "roughness": [
+        85,
+        127
+      ],
+      "metallic": [
+        183,
+        225
+      ],
+      "height": [
+        122,
+        134
+      ],
+      "delta_L_pct": 35.157,
+      "quiet_pct": 82.045,
+      "min_face_quiet_pct": 57.143
+    },
+    "oil_slate_hide": {
+      "texels": 17504,
+      "faces": 180,
+      "luma": [
+        39.736,
+        87.606
+      ],
+      "roughness": [
+        158,
+        197
+      ],
+      "metallic": [
+        5,
+        21
+      ],
+      "height": [
+        121,
+        133
+      ],
+      "delta_L_pct": 18.773,
+      "quiet_pct": 80.924,
+      "min_face_quiet_pct": 55.0
+    },
+    "abyss_indigo": {
+      "texels": 90116,
+      "faces": 702,
+      "luma": [
+        24.245,
+        80.157
+      ],
+      "roughness": [
+        128,
+        178
+      ],
+      "metallic": [
+        20,
+        68
+      ],
+      "height": [
+        121,
+        135
+      ],
+      "delta_L_pct": 21.927,
+      "quiet_pct": 85.434,
+      "min_face_quiet_pct": 58.333
+    },
+    "fire_blast": {
+      "texels": 10284,
+      "faces": 408,
+      "luma": [
+        42.828,
+        242.295
+      ],
+      "roughness": [
+        105,
+        124
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        123,
+        130
+      ],
+      "delta_L_pct": 78.223
+    }
+  },
+  "channel_checkers": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "channel_orphans": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "normal_min_blue": 247,
+  "normal_max_length_error": 0.0044346,
+  "cubes": 420,
+  "meshes": 0,
+  "bones": 26,
+  "px_per_bb": 4,
+  "pad_px": 2,
+  "gap_px": 2,
+  "quiet_pixels": 175290,
+  "quiet_pct": 87.392,
+  "min_face_quiet_pct": 55.0,
+  "non_emissive_chassis_pixel_diff": 0,
+  "emission_leaks": 0,
+  "variants": {
+    "fire_blast": {
+      "chassis_pixel_diff": 0,
+      "by_map": {
+        "albedo": 0,
+        "normal": 0,
+        "roughness": 0,
+        "metallic": 0,
+        "height": 0,
+        "emissive": 0,
+        "mer": 0,
+        "emissive_anim": 0
+      },
+      "emission_leaks": 0,
+      "changed_lit_pixels": 0,
+      "checkers": 0,
+      "orphans": 0,
+      "uv_overlaps": 0
+    },
+    "dragon_violet": {
+      "chassis_pixel_diff": 0,
+      "by_map": {
+        "albedo": 0,
+        "normal": 0,
+        "roughness": 0,
+        "metallic": 0,
+        "height": 0,
+        "emissive": 0,
+        "mer": 0,
+        "emissive_anim": 0
+      },
+      "emission_leaks": 0,
+      "changed_lit_pixels": 35148,
+      "checkers": 0,
+      "orphans": 0,
+      "uv_overlaps": 0
+    },
+    "thunder_gold": {
+      "chassis_pixel_diff": 0,
+      "by_map": {
+        "albedo": 0,
+        "normal": 0,
+        "roughness": 0,
+        "metallic": 0,
+        "height": 0,
+        "emissive": 0,
+        "mer": 0,
+        "emissive_anim": 0
+      },
+      "emission_leaks": 0,
+      "changed_lit_pixels": 35148,
+      "checkers": 0,
+      "orphans": 0,
+      "uv_overlaps": 0
+    },
+    "ice_cyan": {
+      "chassis_pixel_diff": 0,
+      "by_map": {
+        "albedo": 0,
+        "normal": 0,
+        "roughness": 0,
+        "metallic": 0,
+        "height": 0,
+        "emissive": 0,
+        "mer": 0,
+        "emissive_anim": 0
+      },
+      "emission_leaks": 0,
+      "changed_lit_pixels": 35148,
+      "checkers": 0,
+      "orphans": 0,
+      "uv_overlaps": 0
+    },
+    "poison_green": {
+      "chassis_pixel_diff": 0,
+      "by_map": {
+        "albedo": 0,
+        "normal": 0,
+        "roughness": 0,
+        "metallic": 0,
+        "height": 0,
+        "emissive": 0,
+        "mer": 0,
+        "emissive_anim": 0
+      },
+      "emission_leaks": 0,
+      "changed_lit_pixels": 35148,
+      "checkers": 0,
+      "orphans": 0,
+      "uv_overlaps": 0
+    }
+  },
+  "animation": {
+    "fps": 24,
+    "clip_frames": {
+      "idle_dormant": 96,
+      "charge_lv1_to_lv3": 84,
+      "power_charge_loop": 48,
+      "crushing_slam_release": 44,
+      "cooldown_retract": 40
+    },
+    "joins_bb": {
+      "idle_dormant -> idle_dormant": 0.0,
+      "idle_dormant -> charge_lv1_to_lv3": 0.0,
+      "charge_lv1_to_lv3 -> power_charge_loop": 0.0,
+      "power_charge_loop -> power_charge_loop": 0.0,
+      "charge_lv1_to_lv3 -> crushing_slam_release": 0.0,
+      "power_charge_loop -> crushing_slam_release": 0.0,
+      "crushing_slam_release -> cooldown_retract": 0.0,
+      "cooldown_retract -> idle_dormant": 0.0,
+      "cooldown_retract -> charge_lv1_to_lv3": 0.0
+    },
+    "max_join_bb": 0.0,
+    "impact_contact_y_bb": [
+      5.214591958235815e-07,
+      6.016133653474753e-07,
+      2.1088775170596818e-07
+    ],
+    "piston_charge": {
+      "1": {
+        "extension_bb": 1.13,
+        "peak_frame": 19
+      },
+      "2": {
+        "extension_bb": 1.13,
+        "peak_frame": 43
+      },
+      "3": {
+        "extension_bb": 1.13,
+        "peak_frame": 68
+      }
+    },
+    "active_fissure_cubes": {
+      "frame_0": 0,
+      "frame_21": 28,
+      "frame_44": 56,
+      "frame_84": 68
+    }
+  },
+  "flipbook": {
+    "frames": 8,
+    "fps": 10,
+    "frame_size": [
+      800,
+      800
+    ]
+  },
+  "primary_element": "fire_blast"
+}

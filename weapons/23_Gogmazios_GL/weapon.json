@@ -1,0 +1,83 @@
+{
+  "id": "23",
+  "folder": "23_Gogmazios_GL",
+  "name_en": "Auguring Omen",
+  "name_zh": "巨戟龙铳枪",
+  "monster": "Gogmazios",
+  "weapon_class": "Gunlance",
+  "family": "Wave_A_Gogmazios",
+  "version": "v3",
+  "status": "completed",
+  "w1_blind_audit_score": 9.6,
+  "w1_mechanics_score": 9.7,
+  "blind_audit_score": 9.9,
+  "cubes": 421,
+  "bones": 32,
+  "meshes": 0,
+  "bbmodel": "Model/Gogmazios_GL.bbmodel",
+  "bbmodel_sha256": "361db483ba03f9e4ac90f7f1fabb911b8c9e1904acf8b0e9333e7a6364076160",
+  "primary_element": "fire_blast",
+  "variant_elements": [
+    "fire_blast",
+    "dragon_violet",
+    "thunder_gold",
+    "ice_cyan",
+    "poison_green"
+  ],
+  "variant_bbmodels": [
+    "Variants/Gogmazios_GL_fire_blast.bbmodel",
+    "Variants/Gogmazios_GL_dragon_violet.bbmodel",
+    "Variants/Gogmazios_GL_thunder_gold.bbmodel",
+    "Variants/Gogmazios_GL_ice_cyan.bbmodel",
+    "Variants/Gogmazios_GL_poison_green.bbmodel"
+  ],
+  "variant_texture_dirs": [
+    "Textures/Variants/fire_blast",
+    "Textures/Variants/dragon_violet",
+    "Textures/Variants/thunder_gold",
+    "Textures/Variants/ice_cyan",
+    "Textures/Variants/poison_green"
+  ],
+  "animations": [
+    "idle_guard",
+    "break_action_reload",
+    "wyrmstake_thrust",
+    "wyverns_fire",
+    "sheathed_carry"
+  ],
+  "fps": 24,
+  "animation_end_frames": {
+    "idle_guard": 96,
+    "break_action_reload": 64,
+    "wyrmstake_thrust": 52,
+    "wyverns_fire": 96,
+    "sheathed_carry": 192
+  },
+  "resolution": {
+    "width": 960,
+    "height": 960
+  },
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "packed_texture": "Textures/mer.png",
+  "flipbook": {
+    "path": "Textures/emissive_anim.png",
+    "frames": 8,
+    "fps": 10
+  },
+  "audit": "Preview/deai_metrics.json",
+  "previews": [
+    "Preview/pbr_hero.png",
+    "Preview/showcase_sheet.png",
+    "Preview/morph_strip.png",
+    "Preview/pbr_channels_sheet.png",
+    "Preview/element_variants_sheet.png"
+  ],
+  "live_blockbench_validated": true
+}

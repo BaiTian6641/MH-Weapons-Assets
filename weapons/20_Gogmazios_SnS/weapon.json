@@ -1,0 +1,61 @@
+{
+  "id": "20",
+  "folder": "20_Gogmazios_SnS",
+  "name_en": "Kyrie Verd",
+  "name_zh": "巨戟龙片手剑",
+  "monster": "Gogmazios",
+  "weapon_class": "Sword & Shield",
+  "family": "Wave_A_Gogmazios",
+  "version": "v3",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "w1_blind_audit_score": 9.6,
+  "cubes": 379,
+  "bones": 20,
+  "meshes": 0,
+  "bbmodel": "Model/Gogmazios_SnS.bbmodel",
+  "bbmodel_sha256": "2df5288d9fa29a2a8dd6ee5ddbb6775e456b9baeeff25030e14a0a6c65b1cef0",
+  "primary_element": "fire_blast",
+  "variant_elements": [
+    "fire_blast",
+    "dragon_violet",
+    "thunder_gold",
+    "ice_cyan",
+    "poison_green"
+  ],
+  "variant_bbmodels": [
+    "Variants/Gogmazios_SnS_fire_blast.bbmodel",
+    "Variants/Gogmazios_SnS_dragon_violet.bbmodel",
+    "Variants/Gogmazios_SnS_thunder_gold.bbmodel",
+    "Variants/Gogmazios_SnS_ice_cyan.bbmodel",
+    "Variants/Gogmazios_SnS_poison_green.bbmodel"
+  ],
+  "animations": [
+    "sheathed_carry",
+    "unsheathe_draw",
+    "combat_idle",
+    "guard_shield_bash",
+    "scimitar_cleave"
+  ],
+  "fps": 24,
+  "resolution": {
+    "width": 576,
+    "height": 576
+  },
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "packed_texture": "Textures/mer.png",
+  "flipbook": {
+    "path": "Textures/emissive_anim.png",
+    "frames": 8,
+    "fps": 10
+  },
+  "audit": "Preview/deai_metrics.json",
+  "live_blockbench_validated": true
+}

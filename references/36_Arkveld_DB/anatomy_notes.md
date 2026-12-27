@@ -1,0 +1,6 @@
+# 36_Arkveld_DB — Inspired Ywain (Arkveld Chain Dual Blades, MH Wilds)
+- **Silhouette (CRITICAL)**: **Twin symmetrical curved crescent bone-tonfa / winged knuckle-scythes** (NOT straight daggers!).
+  - Each blade is a sweeping **~125-deg boomerang/V-crescent wing-blade** tapering smoothly to two razor-sharp curved tips (longer sweeping upper scythe tip + shorter curved lower reverse tip).
+  - Inside the concave V-elbow sits an **L-shaped sculpted dark-iron gothic bracket/knuckle guard** with riveted corner plate, spanned diagonally across the open inner triangle by a **slender cylindrical iron grip bar** (closed triangular katar/tonfa hold).
+- **Demon Mode Gimmick**: Normal mode stays compact crisp crescent bone-tonfa; Demon Mode cracks open outer wing-armor plates along seams & whips out glowing dragon-violet chain-blade energy / segmented chain-edge extensions matching `07_Arkveld_CB` aesthetic!
+- **Palette**: Glacial ice-white / frost-grey cracked Arkveld bone (`alabaster_bone` cool-shifted) darkening smoothly to charred slate-violet (`obsidian_horn` / `volcanic_obsidian`) at both needle tips + dark weathered forged iron (`oiled_iron`) bracket/grip + restrained dragon-violet glow strictly inside inner fracture cracks during Demon Mode.

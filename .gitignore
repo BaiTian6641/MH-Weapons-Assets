@@ -1,6 +1,7 @@
 # Local heavy renders, Blender batch packs & raw animation frames
 renders/
 **/Work/
+**/_inputs/
 *.blend
 *.blend1
 *.mp4

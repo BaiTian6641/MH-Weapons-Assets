@@ -1,0 +1,4 @@
+# 23_Gogmazios_GL — Auguring Omen (MH Wilds TU4 Gogma Artian)
+- **Shield**: Heavy circular domed shield with thick rough oiled-iron outer rim and marbled abyss-indigo inner face; studded asymmetrically on one side with 6–7 thick raised circular puck/drum bosses bearing glowing runes. MUST include real -Z rear transverse grip + forearm cuff!
+- **Gunlance**: Enormous blunt-ended cylindrical cannon barrel in dark abyss-indigo crisscrossed by thin glowing geometric/constellation lines & rune clusters. Heavy iron chains run lengthwise down the barrel anchored at brass-rimmed circular rivets along muzzle & mid-body; narrower neck beneath cannon has vertical glowing slit vents. MUST include break-action reload hinge, shell drum/wyrmstake, and Wyvern Fire radiator vents!
+- **Gogma Artian 5-Element Rule**: Primary = `fire_blast`. Zero chassis diff across all 5 variants.

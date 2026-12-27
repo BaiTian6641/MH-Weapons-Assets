@@ -1,0 +1,103 @@
+{
+  "id": "25",
+  "folder": "25_Gogmazios_IG",
+  "name_en": "Limbo Llor",
+  "name_zh": "巨戟龙操虫棍",
+  "monster": "Gogmazios",
+  "weapon_class": "Insect Glaive",
+  "family": "Wave_A_Gogmazios",
+  "version": "v3.1_straight_ig",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "v3_blind_audit_score": 9.9,
+  "straight_shaft": {
+    "frames_checked": 448,
+    "clips": {
+      "sheathed_straight_idle": {
+        "frames": 97,
+        "max_bend_deg": 0.0,
+        "min_len": 60.0,
+        "max_len": 60.0
+      },
+      "unsheathe_draw": {
+        "frames": 40,
+        "max_bend_deg": 0.0,
+        "min_len": 60.0,
+        "max_len": 60.0
+      },
+      "combat_twirl_and_mark": {
+        "frames": 78,
+        "max_bend_deg": 0.0,
+        "min_len": 60.0,
+        "max_len": 60.0
+      },
+      "kinsect_launch_harvest": {
+        "frames": 136,
+        "max_bend_deg": 0.0,
+        "min_len": 60.0,
+        "max_len": 60.0
+      },
+      "perched_idle": {
+        "frames": 97,
+        "max_bend_deg": 0.0,
+        "min_len": 60.0,
+        "max_len": 60.0
+      }
+    },
+    "max_bend_deg": 0.0,
+    "max_length_change_bb": 0.0,
+    "drawn_len": 60.0,
+    "sheathed_len": 60.0
+  },
+  "w1_blind_audit_score": 9.7,
+  "w1_kinsect_cuff_score": 9.8,
+  "cubes": 409,
+  "bones": 45,
+  "meshes": 0,
+  "bbmodel": "Model/Gogmazios_IG.bbmodel",
+  "bbmodel_sha256": "0fc3cd01baa7661d6f4abda01f9c855a02b11e4c172faa988666626232e8d15d",
+  "primary_element": "fire_blast",
+  "variant_elements": [
+    "fire_blast",
+    "dragon_violet",
+    "thunder_gold",
+    "ice_cyan",
+    "poison_green"
+  ],
+  "variant_bbmodels": [
+    "Variants/Gogmazios_IG_fire_blast.bbmodel",
+    "Variants/Gogmazios_IG_dragon_violet.bbmodel",
+    "Variants/Gogmazios_IG_thunder_gold.bbmodel",
+    "Variants/Gogmazios_IG_ice_cyan.bbmodel",
+    "Variants/Gogmazios_IG_poison_green.bbmodel"
+  ],
+  "animations": [
+    "sheathed_straight_idle",
+    "unsheathe_draw",
+    "combat_twirl_and_mark",
+    "kinsect_launch_harvest",
+    "perched_idle"
+  ],
+  "fps": 24,
+  "resolution": {
+    "width": 640,
+    "height": 640
+  },
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "packed_texture": "Textures/mer.png",
+  "flipbook": {
+    "path": "Textures/emissive_anim.png",
+    "frames": 8,
+    "fps": 10
+  },
+  "audit": "Preview/deai_metrics.json",
+  "live_blockbench_validated": true,
+  "rigid_straight_pole_verified": true
+}

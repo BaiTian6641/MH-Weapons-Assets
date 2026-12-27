@@ -1,0 +1,4 @@
+# 22_Gogmazios_Lance — Aether Pike (MH Wilds TU4 Gogma Artian)
+- **Shield**: Tall elongated kite/tower shield of layered overlapping dark abyss-indigo carapace plates along a central spine. Rows of sharp glowing spikes jut from the flank; circular dark medallions stamped with glowing runes run down right face plates. MUST include real -Z rear transverse grip + double forearm cuff + top/side lance rest!
+- **Lance**: Twin long parallel straight blades (tuning-fork/pincer head) extending forward from a circular split-ring guard/collar (abyss-indigo outer curve, inner small spikes, rune-stamped round discs at ring tips). Below guard: spherical iron cage wrapped tightly in heavy iron chains + taut lower shaft chain to pointed butt-cap. Concentric telescoping shaft retract for sheathed pose (no scale stretch!).
+- **Gogma Artian 5-Element Rule**: Primary = `fire_blast`. Zero chassis diff across all 5 variants.

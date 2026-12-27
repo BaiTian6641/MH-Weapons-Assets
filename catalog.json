@@ -1,12 +1,12 @@
 {
   "repository": "MH-Weapons-MC-Armory",
-  "version": "1.0.0",
+  "version": "1.1.0-wave-a",
   "target_total_weapons": 38,
-  "completed_weapons": 20,
-  "completed_cubes": 8362,
-  "completed_avg_score": 9.885,
+  "completed_weapons": 27,
+  "completed_cubes": 11259,
+  "completed_avg_score": 9.8889,
   "weapon_classes_target": 14,
-  "gogmazios_family_completed": 7,
+  "gogmazios_family_completed": 14,
   "gogmazios_family_target": 14,
   "showcases": {
     "Grand_Armory_V3": {
@@ -429,7 +429,13 @@
         "ice_cyan",
         "poison_green"
       ],
-      "variant_bbmodels": [],
+      "variant_bbmodels": [
+        "Variants/Gogmazios_HH_fire_blast.bbmodel",
+        "Variants/Gogmazios_HH_dragon_violet.bbmodel",
+        "Variants/Gogmazios_HH_thunder_gold.bbmodel",
+        "Variants/Gogmazios_HH_ice_cyan.bbmodel",
+        "Variants/Gogmazios_HH_poison_green.bbmodel"
+      ],
       "animations": [
         "sheathed_carry",
         "unsheathe_draw",
@@ -465,11 +471,11 @@
         "poison_green"
       ],
       "variant_bbmodels": [
-        "Variants/Gogmazios_LS_dragon_violet.bbmodel",
         "Variants/Gogmazios_LS_fire_blast.bbmodel",
+        "Variants/Gogmazios_LS_dragon_violet.bbmodel",
+        "Variants/Gogmazios_LS_thunder_gold.bbmodel",
         "Variants/Gogmazios_LS_ice_cyan.bbmodel",
-        "Variants/Gogmazios_LS_poison_green.bbmodel",
-        "Variants/Gogmazios_LS_thunder_gold.bbmodel"
+        "Variants/Gogmazios_LS_poison_green.bbmodel"
       ],
       "animations": [
         "sheathed_back",
@@ -506,11 +512,11 @@
         "poison_green"
       ],
       "variant_bbmodels": [
-        "Variants/Gogmazios_DB_dragon_violet.bbmodel",
         "Variants/Gogmazios_DB_fire_blast.bbmodel",
+        "Variants/Gogmazios_DB_dragon_violet.bbmodel",
+        "Variants/Gogmazios_DB_thunder_gold.bbmodel",
         "Variants/Gogmazios_DB_ice_cyan.bbmodel",
-        "Variants/Gogmazios_DB_poison_green.bbmodel",
-        "Variants/Gogmazios_DB_thunder_gold.bbmodel"
+        "Variants/Gogmazios_DB_poison_green.bbmodel"
       ],
       "animations": [
         "sheathed_back",
@@ -547,11 +553,11 @@
         "poison_green"
       ],
       "variant_bbmodels": [
-        "Variants/Gogmazios_GS_dragon_violet.bbmodel",
         "Variants/Gogmazios_GS_fire_blast.bbmodel",
+        "Variants/Gogmazios_GS_dragon_violet.bbmodel",
+        "Variants/Gogmazios_GS_thunder_gold.bbmodel",
         "Variants/Gogmazios_GS_ice_cyan.bbmodel",
-        "Variants/Gogmazios_GS_poison_green.bbmodel",
-        "Variants/Gogmazios_GS_thunder_gold.bbmodel"
+        "Variants/Gogmazios_GS_poison_green.bbmodel"
       ],
       "animations": [
         "sheathed_back",
@@ -588,10 +594,11 @@
         "poison_green"
       ],
       "variant_bbmodels": [
+        "Variants/Gogmazios_CB_fire_blast.bbmodel",
         "Variants/Gogmazios_CB_dragon_violet.bbmodel",
+        "Variants/Gogmazios_CB_thunder_gold.bbmodel",
         "Variants/Gogmazios_CB_ice_cyan.bbmodel",
-        "Variants/Gogmazios_CB_poison_green.bbmodel",
-        "Variants/Gogmazios_CB_thunder_gold.bbmodel"
+        "Variants/Gogmazios_CB_poison_green.bbmodel"
       ],
       "animations": [
         "sheathed_coffin",
@@ -628,10 +635,11 @@
         "poison_green"
       ],
       "variant_bbmodels": [
+        "Variants/Gogmazios_LBG_fire_blast.bbmodel",
         "Variants/Gogmazios_LBG_dragon_violet.bbmodel",
+        "Variants/Gogmazios_LBG_thunder_gold.bbmodel",
         "Variants/Gogmazios_LBG_ice_cyan.bbmodel",
-        "Variants/Gogmazios_LBG_poison_green.bbmodel",
-        "Variants/Gogmazios_LBG_thunder_gold.bbmodel"
+        "Variants/Gogmazios_LBG_poison_green.bbmodel"
       ],
       "animations": [
         "sheathed_folded",
@@ -668,11 +676,11 @@
         "poison_green"
       ],
       "variant_bbmodels": [
-        "Variants/Gogmazios_Bow_dragon_violet.bbmodel",
         "Variants/Gogmazios_Bow_fire_blast.bbmodel",
+        "Variants/Gogmazios_Bow_dragon_violet.bbmodel",
+        "Variants/Gogmazios_Bow_thunder_gold.bbmodel",
         "Variants/Gogmazios_Bow_ice_cyan.bbmodel",
-        "Variants/Gogmazios_Bow_poison_green.bbmodel",
-        "Variants/Gogmazios_Bow_thunder_gold.bbmodel"
+        "Variants/Gogmazios_Bow_poison_green.bbmodel"
       ],
       "animations": [
         "sheathed_folded",
@@ -689,18 +697,18 @@
     {
       "id": "20",
       "folder": "20_Gogmazios_SnS",
-      "name_en": "Gogmazios Sword & Shield",
+      "name_en": "Kyrie Verd (Gogmazios SnS)",
       "name_zh": "巨戟龙片手剑",
       "monster": "Gogmazios",
       "weapon_class": "Sword & Shield",
       "family": "Wave_A_Gogmazios",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 379,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/Gogmazios_SnS.bbmodel",
+      "bbmodel_sha256": "2df5288d9fa29a2a8dd6ee5ddbb6775e456b9baeeff25030e14a0a6c65b1cef0",
       "variant_elements": [
         "fire_blast",
         "dragon_violet",
@@ -708,24 +716,40 @@
         "ice_cyan",
         "poison_green"
       ],
-      "variant_bbmodels": [],
-      "animations": []
+      "variant_bbmodels": [
+        "Variants/Gogmazios_SnS_fire_blast.bbmodel",
+        "Variants/Gogmazios_SnS_dragon_violet.bbmodel",
+        "Variants/Gogmazios_SnS_thunder_gold.bbmodel",
+        "Variants/Gogmazios_SnS_ice_cyan.bbmodel",
+        "Variants/Gogmazios_SnS_poison_green.bbmodel"
+      ],
+      "animations": [
+        "sheathed_carry",
+        "unsheathe_draw",
+        "combat_idle",
+        "guard_shield_bash",
+        "scimitar_cleave"
+      ],
+      "resolution": {
+        "width": 576,
+        "height": 576
+      }
     },
     {
       "id": "21",
       "folder": "21_Gogmazios_Hammer",
-      "name_en": "Gogmazios Hammer",
+      "name_en": "Bound Admonition (Gogmazios Hammer)",
       "name_zh": "巨戟龙大锤",
       "monster": "Gogmazios",
       "weapon_class": "Hammer",
       "family": "Wave_A_Gogmazios",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 420,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/Gogmazios_Hammer.bbmodel",
+      "bbmodel_sha256": "1987e2187b9b0c7bb938bd62b5e58ead2481ddf1e64ce4edff5378d62736b5ea",
       "variant_elements": [
         "fire_blast",
         "dragon_violet",
@@ -733,24 +757,40 @@
         "ice_cyan",
         "poison_green"
       ],
-      "variant_bbmodels": [],
-      "animations": []
+      "variant_bbmodels": [
+        "Variants/Gogmazios_Hammer_fire_blast.bbmodel",
+        "Variants/Gogmazios_Hammer_dragon_violet.bbmodel",
+        "Variants/Gogmazios_Hammer_thunder_gold.bbmodel",
+        "Variants/Gogmazios_Hammer_ice_cyan.bbmodel",
+        "Variants/Gogmazios_Hammer_poison_green.bbmodel"
+      ],
+      "animations": [
+        "idle_dormant",
+        "charge_lv1_to_lv3",
+        "power_charge_loop",
+        "crushing_slam_release",
+        "cooldown_retract"
+      ],
+      "resolution": {
+        "width": 800,
+        "height": 800
+      }
     },
     {
       "id": "22",
       "folder": "22_Gogmazios_Lance",
-      "name_en": "Gogmazios Lance",
+      "name_en": "Aether Pike (Gogmazios Lance)",
       "name_zh": "巨戟龙长枪",
       "monster": "Gogmazios",
       "weapon_class": "Lance",
       "family": "Wave_A_Gogmazios",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 430,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/Gogmazios_Lance.bbmodel",
+      "bbmodel_sha256": "287fb66b7fb1f5ff3e241517dbb7d23b26a1b0c29c4a1a89a8903eb30f9ebf5d",
       "variant_elements": [
         "fire_blast",
         "dragon_violet",
@@ -758,24 +798,40 @@
         "ice_cyan",
         "poison_green"
       ],
-      "variant_bbmodels": [],
-      "animations": []
+      "variant_bbmodels": [
+        "Variants/Gogmazios_Lance_fire_blast.bbmodel",
+        "Variants/Gogmazios_Lance_dragon_violet.bbmodel",
+        "Variants/Gogmazios_Lance_thunder_gold.bbmodel",
+        "Variants/Gogmazios_Lance_ice_cyan.bbmodel",
+        "Variants/Gogmazios_Lance_poison_green.bbmodel"
+      ],
+      "animations": [
+        "sheathed_back",
+        "unsheathe_extend",
+        "power_guard",
+        "triple_counter_thrust",
+        "sheathe_retract"
+      ],
+      "resolution": {
+        "width": 704,
+        "height": 704
+      }
     },
     {
       "id": "23",
       "folder": "23_Gogmazios_GL",
-      "name_en": "Gogmazios Gunlance",
+      "name_en": "Auguring Omen (Gogmazios Gunlance)",
       "name_zh": "巨戟龙铳枪",
       "monster": "Gogmazios",
       "weapon_class": "Gunlance",
       "family": "Wave_A_Gogmazios",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 421,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/Gogmazios_GL.bbmodel",
+      "bbmodel_sha256": "361db483ba03f9e4ac90f7f1fabb911b8c9e1904acf8b0e9333e7a6364076160",
       "variant_elements": [
         "fire_blast",
         "dragon_violet",
@@ -783,24 +839,40 @@
         "ice_cyan",
         "poison_green"
       ],
-      "variant_bbmodels": [],
-      "animations": []
+      "variant_bbmodels": [
+        "Variants/Gogmazios_GL_fire_blast.bbmodel",
+        "Variants/Gogmazios_GL_dragon_violet.bbmodel",
+        "Variants/Gogmazios_GL_thunder_gold.bbmodel",
+        "Variants/Gogmazios_GL_ice_cyan.bbmodel",
+        "Variants/Gogmazios_GL_poison_green.bbmodel"
+      ],
+      "animations": [
+        "idle_guard",
+        "break_action_reload",
+        "wyrmstake_thrust",
+        "wyverns_fire",
+        "sheathed_carry"
+      ],
+      "resolution": {
+        "width": 960,
+        "height": 960
+      }
     },
     {
       "id": "24",
       "folder": "24_Gogmazios_SA",
-      "name_en": "Gogmazios Switch Axe",
+      "name_en": "Wicked Regnum (Gogmazios Switch Axe)",
       "name_zh": "巨戟龙斩斧",
       "monster": "Gogmazios",
       "weapon_class": "Switch Axe",
       "family": "Wave_A_Gogmazios",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 410,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/Gogmazios_SA.bbmodel",
+      "bbmodel_sha256": "142ef40e3843880787257a963c59ac6c487d7d71f8888ce982e8bd4be8c34b61",
       "variant_elements": [
         "fire_blast",
         "dragon_violet",
@@ -808,24 +880,40 @@
         "ice_cyan",
         "poison_green"
       ],
-      "variant_bbmodels": [],
-      "animations": []
+      "variant_bbmodels": [
+        "Variants/Gogmazios_SA_fire_blast.bbmodel",
+        "Variants/Gogmazios_SA_dragon_violet.bbmodel",
+        "Variants/Gogmazios_SA_thunder_gold.bbmodel",
+        "Variants/Gogmazios_SA_ice_cyan.bbmodel",
+        "Variants/Gogmazios_SA_poison_green.bbmodel"
+      ],
+      "animations": [
+        "sheathed_folded",
+        "unsheathe_axe",
+        "morph_axe_to_sword",
+        "sword_amped_surge",
+        "morph_sword_to_axe"
+      ],
+      "resolution": {
+        "width": 896,
+        "height": 896
+      }
     },
     {
       "id": "25",
       "folder": "25_Gogmazios_IG",
-      "name_en": "Gogmazios Insect Glaive",
+      "name_en": "Limbo Llor (Gogmazios Insect Glaive)",
       "name_zh": "巨戟龙操虫棍",
       "monster": "Gogmazios",
       "weapon_class": "Insect Glaive",
       "family": "Wave_A_Gogmazios",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.1_straight_ig",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 409,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/Gogmazios_IG.bbmodel",
+      "bbmodel_sha256": "0fc3cd01baa7661d6f4abda01f9c855a02b11e4c172faa988666626232e8d15d",
       "variant_elements": [
         "fire_blast",
         "dragon_violet",
@@ -833,24 +921,40 @@
         "ice_cyan",
         "poison_green"
       ],
-      "variant_bbmodels": [],
-      "animations": []
+      "variant_bbmodels": [
+        "Variants/Gogmazios_IG_fire_blast.bbmodel",
+        "Variants/Gogmazios_IG_dragon_violet.bbmodel",
+        "Variants/Gogmazios_IG_thunder_gold.bbmodel",
+        "Variants/Gogmazios_IG_ice_cyan.bbmodel",
+        "Variants/Gogmazios_IG_poison_green.bbmodel"
+      ],
+      "animations": [
+        "sheathed_straight_idle",
+        "unsheathe_draw",
+        "combat_twirl_and_mark",
+        "kinsect_launch_harvest",
+        "perched_idle"
+      ],
+      "resolution": {
+        "width": 640,
+        "height": 640
+      }
     },
     {
       "id": "26",
       "folder": "26_Gogmazios_HBG",
-      "name_en": "Gogmazios Heavy Bowgun",
+      "name_en": "Trembling Hels (Gogmazios Heavy Bowgun)",
       "name_zh": "巨戟龙重弩",
       "monster": "Gogmazios",
       "weapon_class": "Heavy Bowgun",
       "family": "Wave_A_Gogmazios",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 428,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/Gogmazios_HBG.bbmodel",
+      "bbmodel_sha256": "1cf184420a66746602329734ee29d7a74d8317da55a263e808ec9b4bcfed11dc",
       "variant_elements": [
         "fire_blast",
         "dragon_violet",
@@ -858,8 +962,24 @@
         "ice_cyan",
         "poison_green"
       ],
-      "variant_bbmodels": [],
-      "animations": []
+      "variant_bbmodels": [
+        "Variants/Gogmazios_HBG_fire_blast.bbmodel",
+        "Variants/Gogmazios_HBG_dragon_violet.bbmodel",
+        "Variants/Gogmazios_HBG_thunder_gold.bbmodel",
+        "Variants/Gogmazios_HBG_ice_cyan.bbmodel",
+        "Variants/Gogmazios_HBG_poison_green.bbmodel"
+      ],
+      "animations": [
+        "sheathed_folded",
+        "unsheathe_unfold",
+        "aiming_idle",
+        "heavy_recoil_fire",
+        "drum_reload"
+      ],
+      "resolution": {
+        "width": 768,
+        "height": 768
+      }
     },
     {
       "id": "27",
@@ -883,7 +1003,7 @@
     {
       "id": "28",
       "folder": "28_Malzeno_Lance",
-      "name_en": "Duke's Piercer (Malzeno Lance)",
+      "name_en": "Duke's Impaler / Mastlayer (Malzeno Lance)",
       "name_zh": "爵银龙长枪",
       "monster": "Malzeno",
       "weapon_class": "Lance",
@@ -978,7 +1098,7 @@
     {
       "id": "33",
       "folder": "33_Velkhana_IG",
-      "name_en": "Velkhana Insect Glaive",
+      "name_en": "Wise Fylos / Icescepter (Velkhana IG)",
       "name_zh": "冰呪龙操虫棍",
       "monster": "Velkhana",
       "weapon_class": "Insect Glaive",
@@ -997,7 +1117,7 @@
     {
       "id": "34",
       "folder": "34_JinDahaad_SnS",
-      "name_en": "Jin Dahaad Flail SnS",
+      "name_en": "Precipice Mateptro (Jin Dahaad Flail SnS)",
       "name_zh": "冻峰龙连枷片手剑",
       "monster": "Jin Dahaad",
       "weapon_class": "Sword & Shield",
@@ -1016,7 +1136,7 @@
     {
       "id": "35",
       "folder": "35_ReyDau_LBG",
-      "name_en": "Rey Dau Railgun LBG",
+      "name_en": "Szelatya Clairgun (Rey Dau Railgun LBG)",
       "name_zh": "煌雷龙电磁轨道轻弩",
       "monster": "Rey Dau",
       "weapon_class": "Light Bowgun",
@@ -1035,7 +1155,7 @@
     {
       "id": "36",
       "folder": "36_Arkveld_DB",
-      "name_en": "Arkveld Chain Dual Blades",
+      "name_en": "Inspired Ywain (Arkveld Chain Dual Blades)",
       "name_zh": "锁刃龙双剑",
       "monster": "Arkveld",
       "weapon_class": "Dual Blades",
@@ -1054,7 +1174,7 @@
     {
       "id": "37",
       "folder": "37_Shatterseal_GS",
-      "name_en": "Shatterseal Greatsword",
+      "name_en": "Shatterseal (Nolan Lu Design Contest Winner GS)",
       "name_zh": "破碎封镜之剑（玻璃大剑）",
       "monster": "Design Contest Winner",
       "weapon_class": "Great Sword",

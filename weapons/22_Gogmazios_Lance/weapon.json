@@ -1,0 +1,83 @@
+{
+  "id": "22",
+  "folder": "22_Gogmazios_Lance",
+  "name_en": "Aether Pike",
+  "name_zh": "巨戟龙长枪",
+  "monster": "Gogmazios",
+  "weapon_class": "Lance",
+  "family": "Wave_A_Gogmazios",
+  "version": "v3",
+  "status": "completed",
+  "w1_blind_audit_score": 9.7,
+  "blind_audit_score": 9.9,
+  "cubes": 430,
+  "bones": 20,
+  "meshes": 0,
+  "bbmodel": "Model/Gogmazios_Lance.bbmodel",
+  "bbmodel_sha256": "287fb66b7fb1f5ff3e241517dbb7d23b26a1b0c29c4a1a89a8903eb30f9ebf5d",
+  "primary_element": "fire_blast",
+  "variant_elements": [
+    "fire_blast",
+    "dragon_violet",
+    "thunder_gold",
+    "ice_cyan",
+    "poison_green"
+  ],
+  "variant_bbmodels": [
+    "Variants/Gogmazios_Lance_fire_blast.bbmodel",
+    "Variants/Gogmazios_Lance_dragon_violet.bbmodel",
+    "Variants/Gogmazios_Lance_thunder_gold.bbmodel",
+    "Variants/Gogmazios_Lance_ice_cyan.bbmodel",
+    "Variants/Gogmazios_Lance_poison_green.bbmodel"
+  ],
+  "variant_texture_dirs": [
+    "Textures/Variants/fire_blast",
+    "Textures/Variants/dragon_violet",
+    "Textures/Variants/thunder_gold",
+    "Textures/Variants/ice_cyan",
+    "Textures/Variants/poison_green"
+  ],
+  "animations": [
+    "sheathed_back",
+    "unsheathe_extend",
+    "power_guard",
+    "triple_counter_thrust",
+    "sheathe_retract"
+  ],
+  "fps": 24,
+  "animation_end_frames": {
+    "sheathed_back": 72,
+    "unsheathe_extend": 60,
+    "power_guard": 48,
+    "triple_counter_thrust": 72,
+    "sheathe_retract": 54
+  },
+  "shaft_travel_bb": 12,
+  "resolution": {
+    "width": 704,
+    "height": 704
+  },
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "packed_texture": "Textures/mer.png",
+  "flipbook": {
+    "path": "Textures/emissive_anim.png",
+    "frames": 8,
+    "fps": 10
+  },
+  "audit": "Preview/deai_metrics.json",
+  "previews": [
+    "Preview/pbr_hero.png",
+    "Preview/showcase_sheet.png",
+    "Preview/morph_strip.png",
+    "Preview/pbr_channels_sheet.png",
+    "Preview/element_variants_sheet.png"
+  ],
+  "live_blockbench_validated": true
+}
