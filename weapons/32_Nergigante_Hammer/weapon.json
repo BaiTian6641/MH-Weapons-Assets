@@ -1,0 +1,138 @@
+{
+  "id": "32",
+  "folder": "32_Nergigante_Hammer",
+  "name_en": "Obliteration's Footfall",
+  "name_zh": "灭尽龙大锤",
+  "monster": "Nergigante",
+  "game": "Monster Hunter World: Iceborne",
+  "weapon_class": "Hammer",
+  "family": "Wave_B_Legends",
+  "version": "v3",
+  "status": "w2_ready_for_review",
+  "w1_blind_audit_score": 9.8,
+  "cubes": 430,
+  "bones": 49,
+  "meshes": 0,
+  "source": "Source/build_nergigante_hammer_v3.py",
+  "studio_source": "Source/footfall_studio.cpp",
+  "bbmodel": "Model/Nergigante_Hammer.bbmodel",
+  "w1_bbmodel": "Model/Nergigante_Hammer_W1.bbmodel",
+  "dimensions_bb": [
+    25.569816,
+    52.418546,
+    14.787903
+  ],
+  "posed_dimensions_bb": {
+    "bind": [
+      25.569816,
+      52.418546,
+      14.787903
+    ],
+    "parked": [
+      24.397643,
+      52.418546,
+      14.787903
+    ],
+    "lv3": [
+      31.813147,
+      52.418546,
+      20.178784
+    ]
+  },
+  "primary_element": "physical",
+  "spike_clusters": 36,
+  "impact_clusters": 24,
+  "crown_clusters": 12,
+  "spike_travel_bb": [
+    3.9099997,
+    6.460000189
+  ],
+  "parked_to_lv3_bb": [
+    4.249999639,
+    8.470000045
+  ],
+  "spike_motion": "translation",
+  "shaft_bend_deg": 0,
+  "emissive": 0,
+  "fps": 24,
+  "animations": [
+    "idle_drawn",
+    "power_charge_eruption",
+    "big_bang_slam",
+    "sheathed_back"
+  ],
+  "animation_end_frames": {
+    "idle_drawn": 72,
+    "power_charge_eruption": 48,
+    "big_bang_slam": 64,
+    "sheathed_back": 48
+  },
+  "loops": [
+    "idle_drawn",
+    "sheathed_back"
+  ],
+  "animation_markers": {
+    "power_charge_eruption": {
+      "Core": 7,
+      "Outer rows": 15,
+      "Crown": 20,
+      "Power Charge Lv3": 36
+    },
+    "big_bang_slam": {
+      "Apex": 14,
+      "Impact": 21,
+      "Recoil": 25,
+      "Release": 36,
+      "Catch": 56
+    }
+  },
+  "marker_unit": "frames",
+  "max_boundary_error_bb": 0.0,
+  "resolution": {
+    "width": 768,
+    "height": 768
+  },
+  "pixels_per_bb": 4,
+  "padding_px": 2,
+  "materials": [
+    "nergigante_black_keratin",
+    "dried_crimson_hide",
+    "oiled_iron",
+    "charred_leather",
+    "nergigante_spike_root",
+    "nergigante_spike_ivory"
+  ],
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "texture_paths": {
+    "albedo": "Textures/albedo.png",
+    "normal": "Textures/normal.png",
+    "roughness": "Textures/roughness.png",
+    "metallic": "Textures/metallic.png",
+    "height": "Textures/height.png",
+    "emissive": "Textures/emissive.png"
+  },
+  "normal_convention": "OpenGL +Y",
+  "packed_texture": "Textures/mer.png",
+  "packed_channels": [
+    "metallic",
+    "emissive",
+    "roughness"
+  ],
+  "audit": "Preview/deai_metrics.json",
+  "previews": [
+    "Preview/pbr_hero.png",
+    "Preview/showcase_sheet.png",
+    "Preview/morph_strip.png",
+    "Preview/pbr_channels_sheet.png"
+  ],
+  "action_preview": "Preview/charge_slam.webp",
+  "live_blockbench_validated": false,
+  "blind_audit_score": 9.9
+}

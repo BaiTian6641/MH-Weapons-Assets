@@ -1,0 +1,88 @@
+{
+  "id": "28",
+  "folder": "28_Malzeno_Lance",
+  "name_en": "Duke's Impaler / Mastlayer (Malzeno Lance)",
+  "name_zh": "爵银龙长枪",
+  "monster": "Malzeno",
+  "game": "Monster Hunter Rise: Sunbreak",
+  "weapon_class": "Lance",
+  "family": "Wave_B_Legends",
+  "version": "v3",
+  "status": "w2_ready_for_review",
+  "w1_blind_audit_score": 9.4,
+  "blind_audit_score": 9.9,
+  "cubes": 427,
+  "bones": 19,
+  "meshes": 0,
+  "dimensions_bb": {
+    "lance_root": [
+      11.299431,
+      60.0,
+      5.334696
+    ],
+    "shield_root": [
+      17.269751,
+      28.165,
+      10.439441
+    ]
+  },
+  "bbmodel": "Model/Malzeno_Lance.bbmodel",
+  "source": "Source/build_malzeno_lance_v3.py",
+  "animations": [
+    "sheathed_back",
+    "unsheathe_extend",
+    "noble_guard",
+    "blood_thrust_counter",
+    "sheathe_retract"
+  ],
+  "fps": 24,
+  "animation_end_frames": {
+    "sheathed_back": 96,
+    "unsheathe_extend": 58,
+    "noble_guard": 96,
+    "blood_thrust_counter": 40,
+    "sheathe_retract": 58
+  },
+  "shaft_travel_bb": 12.0,
+  "retracted_length_bb": 48,
+  "extended_length_bb": 60,
+  "resolution": {
+    "width": 736,
+    "height": 736
+  },
+  "pixels_per_bb": 4,
+  "padding_px": 2,
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "texture_paths": {
+    "albedo": "Textures/albedo.png",
+    "normal": "Textures/normal.png",
+    "roughness": "Textures/roughness.png",
+    "metallic": "Textures/metallic.png",
+    "height": "Textures/height.png",
+    "emissive": "Textures/emissive.png"
+  },
+  "packed_texture": "Textures/mer.png",
+  "normal_convention": "OpenGL +Y",
+  "flipbook": {
+    "path": "Textures/emissive_anim.png",
+    "frames": 8,
+    "fps": 10,
+    "peak_index": 4,
+    "counter_frame": 10
+  },
+  "audit": "Preview/deai_metrics.json",
+  "previews": [
+    "Preview/pbr_hero.png",
+    "Preview/showcase_sheet.png",
+    "Preview/morph_strip.png",
+    "Preview/pbr_channels_sheet.png"
+  ],
+  "live_blockbench_validated": true
+}

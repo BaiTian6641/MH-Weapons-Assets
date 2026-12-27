@@ -1,0 +1,207 @@
+{
+  "id": "33",
+  "folder": "33_Velkhana_IG",
+  "name_en": "Wise Fylos / Icescepter",
+  "name_zh": "冰呪龙操虫棍",
+  "monster": "Velkhana",
+  "game": "Monster Hunter World: Iceborne",
+  "weapon_class": "Insect Glaive",
+  "family": "Wave_B_Legends",
+  "primary_element": "ice",
+  "kinsect": "Frost Butterfly",
+  "version": "v3",
+  "status": "w2_ready_for_review",
+  "w1_blind_audit_score": 9.6,
+  "blind_audit_score": 9.9,
+  "source": "Source/build_velkhana_ig_v3.py",
+  "studio_source": "Source/ice_studio.cpp",
+  "bbmodel": "Model/Velkhana_IG.bbmodel",
+  "w1_bbmodel": "Model/Velkhana_IG_W1.bbmodel",
+  "cubes": 429,
+  "bones": 24,
+  "meshes": 0,
+  "roots": [
+    "glaive_root",
+    "kinsect_root",
+    "left_wrist_cuff"
+  ],
+  "wing_pivots": [
+    "wing_fl",
+    "wing_fr",
+    "wing_hl",
+    "wing_hr"
+  ],
+  "straight_shaft": {
+    "clips": {
+      "sheathed_straight_idle": {
+        "frames": 97,
+        "min_len": 63.0,
+        "max_len": 63.0,
+        "max_bend_deg": 0.0,
+        "max_length_change_bb": 0.0,
+        "raw_max_bend_deg": 3.005137334736952e-14,
+        "raw_max_length_change_bb": 7.105427357601002e-15,
+        "max_corner_drift_bb": 8.881784197001252e-15,
+        "perched_offset_error_bb": 0.0
+      },
+      "unsheathe_draw": {
+        "frames": 37,
+        "min_len": 63.0,
+        "max_len": 63.0,
+        "max_bend_deg": 0.0,
+        "max_length_change_bb": 0.0,
+        "raw_max_bend_deg": 3.68628645492263e-14,
+        "raw_max_length_change_bb": 1.4210854715202004e-14,
+        "max_corner_drift_bb": 1.4779218524326485e-14,
+        "perched_offset_error_bb": 0.0
+      },
+      "combat_twirl_and_mark": {
+        "frames": 73,
+        "min_len": 63.0,
+        "max_len": 63.0,
+        "max_bend_deg": 0.0,
+        "max_length_change_bb": 0.0,
+        "raw_max_bend_deg": 3.3246891044401296e-14,
+        "raw_max_length_change_bb": 1.4210854715202004e-14,
+        "max_corner_drift_bb": 1.7774060372510218e-14,
+        "perched_offset_error_bb": 0.0
+      },
+      "kinsect_flight_harvest": {
+        "frames": 121,
+        "min_len": 63.0,
+        "max_len": 63.0,
+        "max_bend_deg": 0.0,
+        "max_length_change_bb": 0.0,
+        "raw_max_bend_deg": 2.2666438721946387e-17,
+        "raw_max_length_change_bb": 0.0,
+        "max_corner_drift_bb": 0.0,
+        "perched_offset_error_bb": 0.0
+      }
+    },
+    "frames_checked": 328,
+    "bind_span_bb": 63.000000936773006,
+    "drawn_len": 63.0,
+    "sheathed_len": 63.0,
+    "carry_deg": 51,
+    "max_bend_deg": 0.0,
+    "max_length_change_bb": 0.0,
+    "boundaries": {
+      "sheathed_straight_idle → sheathed_straight_idle": {
+        "corner_bb": 0.0,
+        "channel_error": 0.0
+      },
+      "sheathed_straight_idle → unsheathe_draw": {
+        "corner_bb": 0.0,
+        "channel_error": 0.0
+      },
+      "unsheathe_draw → combat_twirl_and_mark": {
+        "corner_bb": 0.0,
+        "channel_error": 0.0
+      },
+      "unsheathe_draw → kinsect_flight_harvest": {
+        "corner_bb": 0.0,
+        "channel_error": 0.0
+      },
+      "combat_twirl_and_mark → combat_twirl_and_mark": {
+        "corner_bb": 0.0,
+        "channel_error": 0.0
+      },
+      "combat_twirl_and_mark → kinsect_flight_harvest": {
+        "corner_bb": 0.0,
+        "channel_error": 0.0
+      },
+      "kinsect_flight_harvest → combat_twirl_and_mark": {
+        "corner_bb": 0.0,
+        "channel_error": 0.0
+      },
+      "kinsect_flight_harvest → kinsect_flight_harvest": {
+        "corner_bb": 0.0,
+        "channel_error": 0.0
+      }
+    },
+    "max_boundary_error_bb": 0.0
+  },
+  "rigid_straight_pole_verified": true,
+  "shaft_bend_deg": 0.0,
+  "max_length_change_bb": 0.0,
+  "max_boundary_error_bb": 0.0,
+  "fps": 24,
+  "animations": [
+    "sheathed_straight_idle",
+    "unsheathe_draw",
+    "combat_twirl_and_mark",
+    "kinsect_flight_harvest"
+  ],
+  "animation_end_frames": {
+    "sheathed_straight_idle": 96,
+    "unsheathe_draw": 36,
+    "combat_twirl_and_mark": 72,
+    "kinsect_flight_harvest": 120
+  },
+  "loops": [
+    "sheathed_straight_idle"
+  ],
+  "animation_markers": {
+    "combat_twirl_and_mark": {
+      "mark": 57
+    },
+    "kinsect_flight_harvest": {
+      "release": 8,
+      "orbit_start": 32,
+      "orbit_end": 80,
+      "touchdown": 111,
+      "closed": 117
+    }
+  },
+  "marker_unit": "frames",
+  "resolution": {
+    "width": 544,
+    "height": 544
+  },
+  "pixels_per_bb": 4,
+  "padding_px": 2,
+  "materials": [
+    "velkhana_deep_frost",
+    "velkhana_silver_filigree",
+    "velkhana_ice_glaze",
+    "aurora_violet",
+    "wing_venation",
+    "moon_silver",
+    "glacier_scale",
+    "pale_electrum",
+    "midnight_leather"
+  ],
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "textures": {
+    "albedo": "Textures/albedo.png",
+    "normal": "Textures/normal.png",
+    "roughness": "Textures/roughness.png",
+    "metallic": "Textures/metallic.png",
+    "height": "Textures/height.png",
+    "emissive": "Textures/emissive.png"
+  },
+  "packed_texture": "Textures/mer.png",
+  "transmission": "Textures/transmission.png",
+  "flipbook": {
+    "path": "Textures/emissive_anim.png",
+    "frames": 8,
+    "fps": 10,
+    "bone": "heart_crystal"
+  },
+  "previews": [
+    "Preview/pbr_hero.png",
+    "Preview/showcase_sheet.png",
+    "Preview/morph_strip.png",
+    "Preview/pbr_channels_sheet.png",
+    "Preview/motion.webp"
+  ],
+  "audit": "Preview/deai_metrics.json",
+  "live_blockbench_validated": false
+}

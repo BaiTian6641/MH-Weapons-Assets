@@ -1,0 +1,75 @@
+{
+  "id": "27",
+  "folder": "27_Mizutsune_SnS",
+  "name_en": "Kurenawi Ougi (Mizutsune SnS)",
+  "name_zh": "泡狐龙片手剑",
+  "monster": "Mizutsune",
+  "weapon_class": "Sword & Shield",
+  "family": "Wave_B_Legends",
+  "version": "v3",
+  "status": "completed",
+  "w1_blind_audit_score": 9.7,
+  "blind_audit_score": 9.9,
+  "cubes": 418,
+  "bones": 66,
+  "meshes": 0,
+  "bbmodel": "Model/Mizutsune_SnS.bbmodel",
+  "primary_element": "water",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "animations": [
+    "folded_slash_idle",
+    "fan_unfold_flourish",
+    "ceremonial_fan_dance",
+    "guard_bracelet_ward",
+    "fan_fold_sheathe"
+  ],
+  "fps": 24,
+  "animation_frames": {
+    "folded_slash_idle": 96,
+    "fan_unfold_flourish": 56,
+    "ceremonial_fan_dance": 144,
+    "guard_bracelet_ward": 64,
+    "fan_fold_sheathe": 56
+  },
+  "resolution": {
+    "width": 640,
+    "height": 640
+  },
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "packed_texture": "Textures/mer.png",
+  "flipbook": {
+    "path": "Textures/emissive_anim.png",
+    "frames": 8,
+    "fps": 24,
+    "clip": "fan_unfold_flourish",
+    "start_frame": 34,
+    "peak_frame": 38,
+    "end_frame": 41,
+    "loop": false,
+    "layout": "vertical",
+    "mode": "additive",
+    "outside_cue": "black",
+    "targets": [
+      "kaname",
+      "sakura_medallion"
+    ]
+  },
+  "audit": "Preview/deai_metrics.json",
+  "live_blockbench_validated": false,
+  "source": "Source/build_mizutsune_sns_v3.py",
+  "previews": [
+    "Preview/pbr_hero.png",
+    "Preview/showcase_sheet.png",
+    "Preview/morph_strip.png",
+    "Preview/pbr_channels_sheet.png",
+    "Preview/ceremony.webp"
+  ]
+}

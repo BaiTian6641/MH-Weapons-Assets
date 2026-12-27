@@ -1,0 +1,236 @@
+{
+  "id": "31",
+  "folder": "31_Alatreon_LS",
+  "name_en": "Dark Claw \"Demise\"",
+  "name_zh": "煌黑龙太刀",
+  "monster": "Alatreon",
+  "game": "Monster Hunter World: Iceborne",
+  "weapon_class": "Long Sword",
+  "family": "Wave_B_Legends",
+  "version": "v3",
+  "status": "w2_ready_for_review",
+  "w1_blind_audit_score": 9.8,
+  "cubes": 417,
+  "bones": 14,
+  "meshes": 0,
+  "talons": 10,
+  "dimensions_bb": [
+    5.556034,
+    65.168067,
+    27.960956
+  ],
+  "source": "Source/build_alatreon_ls_v3.py",
+  "bbmodel": "Model/Alatreon_LS.bbmodel",
+  "w1_bbmodel": "Model/Alatreon_LS_W1.bbmodel",
+  "fps": 24,
+  "animations": [
+    "sheathed_carry",
+    "iaijutsu_draw",
+    "combat_idle",
+    "spirit_reaper_slash",
+    "sheathe_return"
+  ],
+  "animation_end_frames": {
+    "sheathed_carry": 64,
+    "iaijutsu_draw": 36,
+    "combat_idle": 56,
+    "spirit_reaper_slash": 48,
+    "sheathe_return": 44
+  },
+  "loops": [
+    "sheathed_carry",
+    "combat_idle"
+  ],
+  "animation_phases": {
+    "spirit_reaper_slash": {
+      "spirit_crimson_surge": [
+        0.3,
+        0.9
+      ],
+      "spirit_helmbreaker": [
+        0.9,
+        1.6
+      ]
+    }
+  },
+  "phase_unit": "seconds",
+  "resolution": {
+    "width": 704,
+    "height": 704
+  },
+  "pixels_per_bb": 4,
+  "padding_px": 2,
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "texture_paths": {
+    "albedo": "Textures/albedo.png",
+    "normal": "Textures/normal.png",
+    "roughness": "Textures/roughness.png",
+    "metallic": "Textures/metallic.png",
+    "height": "Textures/height.png",
+    "emissive": "Textures/emissive.png"
+  },
+  "packed_texture": "Textures/mer.png",
+  "normal_convention": "OpenGL +Y",
+  "flipbook": {
+    "path": "Textures/emissive_anim.png",
+    "frames": 8,
+    "fps": 10,
+    "orientation": "vertical",
+    "cold_index": 0,
+    "peak_index": 7,
+    "group": "spirit_core",
+    "faces": [
+      "east",
+      "west"
+    ],
+    "cubes": [
+      "ember_2",
+      "ember_3",
+      "ember_4",
+      "ember_5",
+      "ember_6",
+      "ember_7",
+      "ember_8"
+    ],
+    "blockbench": {
+      "driver": "preview.texture_frame",
+      "flipbook_textures_in_animation": false
+    },
+    "tick_rule": "floor(clip seconds * 10), hold last index",
+    "frame_order": {
+      "sheathed_carry": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "iaijutsu_draw": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "combat_idle": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spirit_reaper_slash": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        6,
+        7,
+        5,
+        4,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sheathe_return": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "audit": "Preview/deai_metrics.json",
+  "live_blockbench_validated": false,
+  "previews": [
+    "Preview/pbr_hero.png",
+    "Preview/showcase_sheet.png",
+    "Preview/morph_strip.png",
+    "Preview/pbr_channels_sheet.png"
+  ],
+  "blind_audit_score": 9.9
+}

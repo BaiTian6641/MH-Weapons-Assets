@@ -1,0 +1,151 @@
+{
+  "id": "29",
+  "folder": "29_RagingBrachydios_GL",
+  "name_en": "Lightbreak Gunlance",
+  "name_zh": "猛爆碎龙铳枪",
+  "monster": "Raging Brachydios",
+  "game": "Monster Hunter World: Iceborne",
+  "weapon_class": "Gunlance",
+  "family": "Wave_B_Legends",
+  "version": "v3",
+  "status": "w2_ready_for_review",
+  "w1_blind_audit_score": 9.7,
+  "cubes": 427,
+  "bones": 26,
+  "meshes": 0,
+  "dimensions_bb": {
+    "gunlance_root": [
+      68.0,
+      13.112852,
+      7.909613
+    ],
+    "shield_root": [
+      13.259797,
+      26.42485,
+      10.905492
+    ]
+  },
+  "bbmodel": "Model/RagingBrachydios_GL.bbmodel",
+  "source": "Source/build_raging_brachy_gl_v3.py",
+  "primary_element": "blast",
+  "animations": [
+    "idle_guard",
+    "break_action_reload",
+    "wyrmstake_thrust",
+    "wyverns_fire",
+    "sheathed_carry"
+  ],
+  "fps": 24,
+  "animation_end_frames": {
+    "idle_guard": 36,
+    "break_action_reload": 37,
+    "wyrmstake_thrust": 54,
+    "wyverns_fire": 96,
+    "sheathed_carry": 36
+  },
+  "mechanisms": {
+    "break_action_degrees": 42,
+    "shell_count": 6,
+    "cylinder_index_degrees": 60,
+    "wyrmstake_travel_bb": 6.5,
+    "radiator_flaps": 8,
+    "aft_degrees": 34,
+    "fore_degrees": 21
+  },
+  "resolution": {
+    "width": 800,
+    "height": 800
+  },
+  "pixels_per_bb": 4,
+  "padding_px": 2,
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "texture_paths": {
+    "albedo": "Textures/albedo.png",
+    "normal": "Textures/normal.png",
+    "roughness": "Textures/roughness.png",
+    "metallic": "Textures/metallic.png",
+    "height": "Textures/height.png",
+    "emissive": "Textures/emissive.png"
+  },
+  "packed_texture": "Textures/mer.png",
+  "normal_convention": "OpenGL +Y",
+  "flipbook": {
+    "path": "Textures/emissive_anim.png",
+    "frames": 8,
+    "fps": 10,
+    "frame_order": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      3,
+      3,
+      2,
+      1,
+      0,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1,
+      0,
+      0
+    ],
+    "orientation": "vertical",
+    "peak_index": 7,
+    "phase_samples": {
+      "idle_guard": {
+        "frame": 0,
+        "page": 0
+      },
+      "wyrmstake_thrust": {
+        "frame": 44,
+        "page": 3
+      },
+      "wyverns_fire": {
+        "frame": 72,
+        "page": 7
+      }
+    }
+  },
+  "audit": "Preview/deai_metrics.json",
+  "previews": [
+    "Preview/pbr_hero.png",
+    "Preview/showcase_sheet.png",
+    "Preview/morph_strip.png",
+    "Preview/pbr_channels_sheet.png"
+  ],
+  "live_blockbench_validated": false,
+  "blind_audit_score": 9.9
+}

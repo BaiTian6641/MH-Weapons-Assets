@@ -1,0 +1,423 @@
+{
+  "faces": 2580,
+  "texels": 187306,
+  "atlas": [
+    768,
+    768
+  ],
+  "min_uv_det": 1,
+  "uv_overlaps": 0,
+  "atlas_checkers": 0,
+  "atlas_orphans": 0,
+  "dark_frames": 0,
+  "white_rims": 0,
+  "checkers": 0,
+  "orphans": 0,
+  "materials": {
+    "nergigante_black_keratin": {
+      "texels": 72970,
+      "faces": 840,
+      "luma": [
+        12.858,
+        78.139
+      ],
+      "roughness": [
+        175,
+        218
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        121,
+        135
+      ],
+      "delta_L_pct": 25.6,
+      "quiet_pct": 88.475,
+      "min_face_quiet_pct": 56.25
+    },
+    "oiled_iron": {
+      "texels": 46534,
+      "faces": 612,
+      "luma": [
+        29.012,
+        119.105
+      ],
+      "roughness": [
+        109,
+        145
+      ],
+      "metallic": [
+        160,
+        196
+      ],
+      "height": [
+        121,
+        131
+      ],
+      "delta_L_pct": 35.331,
+      "quiet_pct": 90.132,
+      "min_face_quiet_pct": 58.333
+    },
+    "dried_crimson_hide": {
+      "texels": 33762,
+      "faces": 210,
+      "luma": [
+        27.091,
+        105.296
+      ],
+      "roughness": [
+        195,
+        232
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        121,
+        134
+      ],
+      "delta_L_pct": 30.669,
+      "quiet_pct": 88.369,
+      "min_face_quiet_pct": 58.696
+    },
+    "charred_leather": {
+      "texels": 2114,
+      "faces": 54,
+      "luma": [
+        29.913,
+        88.942
+      ],
+      "roughness": [
+        210,
+        239
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        121,
+        133
+      ],
+      "delta_L_pct": 23.148,
+      "quiet_pct": 87.133,
+      "min_face_quiet_pct": 58.333
+    },
+    "nergigante_spike_root": {
+      "texels": 17394,
+      "faces": 216,
+      "luma": [
+        31.28,
+        147.149
+      ],
+      "roughness": [
+        194,
+        227
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        121,
+        133
+      ],
+      "delta_L_pct": 45.439,
+      "quiet_pct": 74.807,
+      "min_face_quiet_pct": 57.143
+    },
+    "nergigante_spike_ivory": {
+      "texels": 14532,
+      "faces": 648,
+      "luma": [
+        100.689,
+        221.043
+      ],
+      "roughness": [
+        191,
+        228
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        121,
+        133
+      ],
+      "delta_L_pct": 47.198,
+      "quiet_pct": 87.469,
+      "min_face_quiet_pct": 57.143
+    }
+  },
+  "channel_checkers": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "channel_orphans": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "normal_min_blue": 248,
+  "normal_max_length_error": 0.0045571,
+  "cubes": 430,
+  "bones": 49,
+  "meshes": 0,
+  "w1_geometry_identical": true,
+  "pixels_per_bb": 4,
+  "padding_px": 2,
+  "padded_overlaps": 0,
+  "positive_uv_faces": 2580,
+  "emissive_max": 0,
+  "emissive_pixels": 0,
+  "mer_emission_max": 0,
+  "quiet_texels": 163902,
+  "quiet_pct": 87.504938,
+  "min_face_quiet_pct": 56.25,
+  "spikes": {
+    "sheathed_visible_spike_pixels_640px": {
+      "impact": 0,
+      "axe": 0,
+      "front": 0,
+      "reverse": 0,
+      "top": 0,
+      "bottom": 0,
+      "three_quarter": 0,
+      "rear_three_quarter": 0
+    },
+    "ascending_gradients": 36,
+    "mean_luma_by_stage": {
+      "root": 69.2662,
+      "lance": 156.1673,
+      "spur": 190.8781,
+      "tip": 205.3938
+    }
+  },
+  "animation": {
+    "fps": 24,
+    "end_frames": {
+      "idle_drawn": 72,
+      "power_charge_eruption": 48,
+      "big_bang_slam": 64,
+      "sheathed_back": 48
+    },
+    "loops": [
+      "idle_drawn",
+      "sheathed_back"
+    ],
+    "joins_max_abs_bb": {
+      "idle_drawn -> idle_drawn": 0.0,
+      "sheathed_back -> sheathed_back": 0.0,
+      "sheathed_back -> idle_drawn": 0.0,
+      "idle_drawn -> power_charge_eruption": 0.0,
+      "power_charge_eruption -> big_bang_slam": 0.0,
+      "big_bang_slam -> idle_drawn": 0.0,
+      "big_bang_slam -> sheathed_back": 0.0,
+      "idle_drawn -> sheathed_back": 0.0,
+      "sheathed_back -> power_charge_eruption": 0.0,
+      "big_bang_slam -> power_charge_eruption": 0.0
+    },
+    "max_boundary_error_bb": 0.0,
+    "shaft_bend_deg": 0.0,
+    "scale_tracks": 0,
+    "max_spike_off_axis_bb": 7.40217842161188e-11,
+    "position_only_spike_clusters": 36,
+    "sheathed_travel_bb": 0.0,
+    "sheathed_rotation_deg": 0.0,
+    "w1_poses_exact": true,
+    "w1_rest_frame": 7,
+    "extra_tuck_bb": {
+      "impact_1_1": 1.139999735,
+      "impact_1_2": 1.959999609,
+      "impact_1_3": 0.809999633,
+      "impact_1_4": 1.449999481,
+      "impact_2_1": 1.730000166,
+      "impact_2_2": 1.279999788,
+      "impact_2_3": 2.010000213,
+      "impact_2_4": 0.800000019,
+      "impact_2_5": 1.23000014,
+      "impact_3_1": 1.139999644,
+      "impact_3_2": 1.959999857,
+      "impact_3_3": 0.81000007,
+      "impact_3_4": 1.449999992,
+      "impact_4_1": 1.729999611,
+      "impact_4_2": 1.28000026,
+      "impact_4_3": 2.009999855,
+      "impact_4_4": 0.800000367,
+      "impact_4_5": 1.229999937,
+      "impact_5_1": 1.140000424,
+      "impact_5_2": 1.960000164,
+      "impact_5_3": 0.809999686,
+      "impact_6_1": 1.44999985,
+      "impact_6_2": 1.729999817,
+      "impact_6_3": 1.279999784,
+      "crown_north_1": 0.0,
+      "crown_north_2": 0.0,
+      "crown_north_3": 0.0,
+      "crown_north_4": 0.0,
+      "crown_north_5": 0.0,
+      "crown_north_6": 0.0,
+      "crown_south_1": 0.0,
+      "crown_south_2": 0.0,
+      "crown_south_3": 0.0,
+      "crown_south_4": 0.0,
+      "crown_south_5": 0.0,
+      "crown_south_6": 0.0
+    },
+    "parked_to_lv3_bb": {
+      "impact_1_1": 6.439999708,
+      "impact_1_2": 6.159999334,
+      "impact_1_3": 7.189999659,
+      "impact_1_4": 6.369999585,
+      "impact_2_1": 5.989999931,
+      "impact_2_2": 7.050000294,
+      "impact_2_3": 6.920000496,
+      "impact_2_4": 6.809999637,
+      "impact_2_5": 6.000000192,
+      "impact_3_1": 7.289999283,
+      "impact_3_2": 6.439999453,
+      "impact_3_3": 6.090000234,
+      "impact_3_4": 5.359999691,
+      "impact_4_1": 6.329999465,
+      "impact_4_2": 6.78000006,
+      "impact_4_3": 8.470000045,
+      "impact_4_4": 5.130000033,
+      "impact_4_5": 7.17999986,
+      "impact_5_1": 6.990000624,
+      "impact_5_2": 6.150000417,
+      "impact_5_3": 6.29999992,
+      "impact_6_1": 5.800000071,
+      "impact_6_2": 7.769999909,
+      "impact_6_3": 6.379999786,
+      "crown_north_1": 5.66999999,
+      "crown_north_2": 6.089999969,
+      "crown_north_3": 4.249999639,
+      "crown_north_4": 4.840000061,
+      "crown_north_5": 4.460000221,
+      "crown_north_6": 5.889999826,
+      "crown_south_1": 5.9600003,
+      "crown_south_2": 6.379999599,
+      "crown_south_3": 4.540000244,
+      "crown_south_4": 5.130000297,
+      "crown_south_5": 4.750000342,
+      "crown_south_6": 6.179999934
+    },
+    "parked_to_lv3_range_bb": [
+      4.249999639,
+      8.470000045
+    ],
+    "travel_range_bb": [
+      3.9099997,
+      6.460000189
+    ],
+    "travel_bb": {
+      "impact_1_1": 5.299999973,
+      "impact_1_2": 4.199999725,
+      "impact_1_3": 6.380000026,
+      "impact_1_4": 4.920000104,
+      "impact_2_1": 4.259999765,
+      "impact_2_2": 5.770000507,
+      "impact_2_3": 4.910000283,
+      "impact_2_4": 6.009999618,
+      "impact_2_5": 4.770000052,
+      "impact_3_1": 6.149999639,
+      "impact_3_2": 4.479999596,
+      "impact_3_3": 5.280000164,
+      "impact_3_4": 3.9099997,
+      "impact_4_1": 4.599999854,
+      "impact_4_2": 5.4999998,
+      "impact_4_3": 6.460000189,
+      "impact_4_4": 4.329999665,
+      "impact_4_5": 5.949999923,
+      "impact_5_1": 5.8500002,
+      "impact_5_2": 4.190000253,
+      "impact_5_3": 5.490000234,
+      "impact_6_1": 4.350000221,
+      "impact_6_2": 6.040000093,
+      "impact_6_3": 5.100000002,
+      "crown_north_1": 5.66999999,
+      "crown_north_2": 6.089999969,
+      "crown_north_3": 4.249999639,
+      "crown_north_4": 4.840000061,
+      "crown_north_5": 4.460000221,
+      "crown_north_6": 5.889999826,
+      "crown_south_1": 5.9600003,
+      "crown_south_2": 6.379999599,
+      "crown_south_3": 4.540000244,
+      "crown_south_4": 5.130000297,
+      "crown_south_5": 4.750000342,
+      "crown_south_6": 6.179999934
+    },
+    "onset_frames": {
+      "impact_1_1": 18,
+      "impact_1_2": 15,
+      "impact_1_3": 16,
+      "impact_1_4": 17,
+      "impact_2_1": 15,
+      "impact_2_2": 12,
+      "impact_2_3": 11,
+      "impact_2_4": 13,
+      "impact_2_5": 15,
+      "impact_3_1": 11,
+      "impact_3_2": 7,
+      "impact_3_3": 7,
+      "impact_3_4": 11,
+      "impact_4_1": 13,
+      "impact_4_2": 9,
+      "impact_4_3": 7,
+      "impact_4_4": 9,
+      "impact_4_5": 13,
+      "impact_5_1": 13,
+      "impact_5_2": 11,
+      "impact_5_3": 13,
+      "impact_6_1": 16,
+      "impact_6_2": 16,
+      "impact_6_3": 16,
+      "crown_north_1": 27,
+      "crown_north_2": 26,
+      "crown_north_3": 22,
+      "crown_north_4": 22,
+      "crown_north_5": 21,
+      "crown_north_6": 23,
+      "crown_south_1": 26,
+      "crown_south_2": 25,
+      "crown_south_3": 21,
+      "crown_south_4": 21,
+      "crown_south_5": 20,
+      "crown_south_6": 22
+    },
+    "full_lock_frame": 36,
+    "impact_hold_frames": [
+      21,
+      23
+    ],
+    "dimensions_bb": {
+      "bind": [
+        25.569816,
+        52.418546,
+        14.787903
+      ],
+      "parked": [
+        24.397643,
+        52.418546,
+        14.787903
+      ],
+      "lv3": [
+        31.813147,
+        52.418546,
+        20.178784
+      ]
+    }
+  }
+}

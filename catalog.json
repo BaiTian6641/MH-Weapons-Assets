@@ -1,10 +1,10 @@
 {
   "repository": "MH-Weapons-MC-Armory",
-  "version": "1.1.0-wave-a",
+  "version": "1.2.0-wave-b",
   "target_total_weapons": 38,
-  "completed_weapons": 27,
-  "completed_cubes": 11259,
-  "completed_avg_score": 9.8889,
+  "completed_weapons": 35,
+  "completed_cubes": 14650,
+  "completed_avg_score": 9.8914,
   "weapon_classes_target": 14,
   "gogmazios_family_completed": 14,
   "gogmazios_family_target": 14,
@@ -989,16 +989,26 @@
       "monster": "Mizutsune",
       "weapon_class": "Sword & Shield",
       "family": "Wave_B_Legends",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 418,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/Mizutsune_SnS.bbmodel",
+      "bbmodel_sha256": "e2b635a7a16d8689c1f08bab67aa259f56649f748c23a71dac7a6c52076ec2cf",
       "variant_elements": [],
       "variant_bbmodels": [],
-      "animations": []
+      "animations": [
+        "folded_slash_idle",
+        "fan_unfold_flourish",
+        "ceremonial_fan_dance",
+        "guard_bracelet_ward",
+        "fan_fold_sheathe"
+      ],
+      "resolution": {
+        "width": 640,
+        "height": 640
+      }
     },
     {
       "id": "28",
@@ -1008,16 +1018,26 @@
       "monster": "Malzeno",
       "weapon_class": "Lance",
       "family": "Wave_B_Legends",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 427,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/Malzeno_Lance.bbmodel",
+      "bbmodel_sha256": "85320c1e12ad404778658f77a5aae460765772cf1c264f3b4ced4d1472c29f92",
       "variant_elements": [],
       "variant_bbmodels": [],
-      "animations": []
+      "animations": [
+        "sheathed_back",
+        "unsheathe_extend",
+        "noble_guard",
+        "blood_thrust_counter",
+        "sheathe_retract"
+      ],
+      "resolution": {
+        "width": 736,
+        "height": 736
+      }
     },
     {
       "id": "29",
@@ -1027,16 +1047,26 @@
       "monster": "Raging Brachydios",
       "weapon_class": "Gunlance",
       "family": "Wave_B_Legends",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 427,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/RagingBrachydios_GL.bbmodel",
+      "bbmodel_sha256": "271cb2b9feb170b9d3ba5fd91428c9bec2fb60fb220a47220cd9a2be024d0fe1",
       "variant_elements": [],
       "variant_bbmodels": [],
-      "animations": []
+      "animations": [
+        "idle_guard",
+        "break_action_reload",
+        "wyrmstake_thrust",
+        "wyverns_fire",
+        "sheathed_carry"
+      ],
+      "resolution": {
+        "width": 800,
+        "height": 800
+      }
     },
     {
       "id": "30",
@@ -1046,16 +1076,26 @@
       "monster": "Fatalis",
       "weapon_class": "Great Sword",
       "family": "Wave_B_Legends",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 415,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/Fatalis_GS.bbmodel",
+      "bbmodel_sha256": "9284f3b43ab3d9278d0dccb6ed1ad75a7009d52bdbff27392e3c0901ba031d7d",
       "variant_elements": [],
       "variant_bbmodels": [],
-      "animations": []
+      "animations": [
+        "sheathed_back",
+        "unsheathe_shoulder",
+        "charge_lv1_to_lv3",
+        "true_charged_slash",
+        "idle_dormant"
+      ],
+      "resolution": {
+        "width": 704,
+        "height": 704
+      }
     },
     {
       "id": "31",
@@ -1065,16 +1105,26 @@
       "monster": "Alatreon",
       "weapon_class": "Long Sword",
       "family": "Wave_B_Legends",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 417,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/Alatreon_LS.bbmodel",
+      "bbmodel_sha256": "deaa858767f7c5219d91be83bdfb5da2e2c012661ceaa638ac2fd8425761ebce",
       "variant_elements": [],
       "variant_bbmodels": [],
-      "animations": []
+      "animations": [
+        "sheathed_carry",
+        "iaijutsu_draw",
+        "combat_idle",
+        "spirit_reaper_slash",
+        "sheathe_return"
+      ],
+      "resolution": {
+        "width": 704,
+        "height": 704
+      }
     },
     {
       "id": "32",
@@ -1084,16 +1134,25 @@
       "monster": "Nergigante",
       "weapon_class": "Hammer",
       "family": "Wave_B_Legends",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 430,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/Nergigante_Hammer.bbmodel",
+      "bbmodel_sha256": "383a917dec43ab7c3783919d83792d03e337530a77b411bbb2b6e182f0f5f04d",
       "variant_elements": [],
       "variant_bbmodels": [],
-      "animations": []
+      "animations": [
+        "idle_drawn",
+        "power_charge_eruption",
+        "big_bang_slam",
+        "sheathed_back"
+      ],
+      "resolution": {
+        "width": 768,
+        "height": 768
+      }
     },
     {
       "id": "33",
@@ -1103,16 +1162,25 @@
       "monster": "Velkhana",
       "weapon_class": "Insect Glaive",
       "family": "Wave_B_Legends",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0_straight_ig",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 429,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/Velkhana_IG.bbmodel",
+      "bbmodel_sha256": "bb16a7f6906b9cb9642b42a3ffcf575b5abd9fb11af43464b8b5c3bbb56dc7d4",
       "variant_elements": [],
       "variant_bbmodels": [],
-      "animations": []
+      "animations": [
+        "sheathed_straight_idle",
+        "unsheathe_draw",
+        "combat_twirl_and_mark",
+        "kinsect_flight_harvest"
+      ],
+      "resolution": {
+        "width": 544,
+        "height": 544
+      }
     },
     {
       "id": "34",
@@ -1141,16 +1209,28 @@
       "monster": "Rey Dau",
       "weapon_class": "Light Bowgun",
       "family": "Wave_C_Wilds",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 428,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/ReyDau_LBG.bbmodel",
+      "bbmodel_sha256": "23dc51b0883a1d91a3f049f9bd17008a5ba62ae19f37cf6d0b86524dd82fab72",
       "variant_elements": [],
       "variant_bbmodels": [],
-      "animations": []
+      "animations": [
+        "idle_drawn",
+        "rail_charge_expanded",
+        "recoil_fire",
+        "reload_canister",
+        "stow",
+        "stowed_compact",
+        "draw"
+      ],
+      "resolution": {
+        "width": 896,
+        "height": 896
+      }
     },
     {
       "id": "36",
