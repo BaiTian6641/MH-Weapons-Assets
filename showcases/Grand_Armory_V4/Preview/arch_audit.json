@@ -1,0 +1,853 @@
+{
+  "faces": 13560,
+  "texels": 705144,
+  "atlas": [
+    1792,
+    1792
+  ],
+  "min_uv_det": 4,
+  "uv_overlaps": 0,
+  "atlas_checkers": 0,
+  "atlas_orphans": 0,
+  "dark_frames": 0,
+  "white_rims": 0,
+  "checkers": 0,
+  "orphans": 0,
+  "materials": {
+    "paver": {
+      "texels": 7680,
+      "faces": 60,
+      "luma": [
+        100.909,
+        132.468
+      ],
+      "roughness": [
+        220,
+        234
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        123,
+        129
+      ],
+      "delta_L_pct": 12.376,
+      "quiet_pct": 96.159,
+      "min_face_quiet_pct": 90.234
+    },
+    "moss": {
+      "texels": 768,
+      "faces": 6,
+      "luma": [
+        94.409,
+        126.616
+      ],
+      "roughness": [
+        220,
+        234
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        123,
+        129
+      ],
+      "delta_L_pct": 12.63,
+      "quiet_pct": 95.443,
+      "min_face_quiet_pct": 86.328
+    },
+    "runner": {
+      "texels": 1512,
+      "faces": 24,
+      "luma": [
+        52.638,
+        82.503
+      ],
+      "roughness": [
+        220,
+        229
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 11.712,
+      "quiet_pct": 100.0,
+      "min_face_quiet_pct": 100.0
+    },
+    "selvedge": {
+      "texels": 683,
+      "faces": 6,
+      "luma": [
+        52.638,
+        82.503
+      ],
+      "roughness": [
+        220,
+        229
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 11.712,
+      "quiet_pct": 88.932,
+      "min_face_quiet_pct": 82.812
+    },
+    "brass": {
+      "texels": 354,
+      "faces": 10,
+      "luma": [
+        50.945,
+        239.507
+      ],
+      "roughness": [
+        67,
+        96
+      ],
+      "metallic": [
+        210,
+        235
+      ],
+      "height": [
+        121,
+        133
+      ],
+      "delta_L_pct": 73.946
+    },
+    "coal": {
+      "texels": 69540,
+      "faces": 1164,
+      "luma": [
+        30.939,
+        50.002
+      ],
+      "roughness": [
+        220,
+        229
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 7.476,
+      "quiet_pct": 100.0,
+      "min_face_quiet_pct": 100.0
+    },
+    "ash": {
+      "texels": 28352,
+      "faces": 342,
+      "luma": [
+        106.688,
+        138.459
+      ],
+      "roughness": [
+        220,
+        229
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 12.459,
+      "quiet_pct": 100.0,
+      "min_face_quiet_pct": 100.0
+    },
+    "beam": {
+      "texels": 33006,
+      "faces": 360,
+      "luma": [
+        44.517,
+        128.713
+      ],
+      "roughness": [
+        212,
+        239
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        121,
+        132
+      ],
+      "delta_L_pct": 33.018,
+      "quiet_pct": 97.204,
+      "min_face_quiet_pct": 88.194
+    },
+    "gold": {
+      "texels": 73180,
+      "faces": 2160,
+      "luma": [
+        93.293,
+        223.594
+      ],
+      "roughness": [
+        90,
+        120
+      ],
+      "metallic": [
+        187,
+        214
+      ],
+      "height": [
+        125,
+        133
+      ],
+      "delta_L_pct": 51.098,
+      "quiet_pct": 82.216,
+      "min_face_quiet_pct": 50.0
+    },
+    "oak": {
+      "texels": 55344,
+      "faces": 732,
+      "luma": [
+        32.966,
+        102.306
+      ],
+      "roughness": [
+        212,
+        239
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        121,
+        132
+      ],
+      "delta_L_pct": 27.192,
+      "quiet_pct": 97.456,
+      "min_face_quiet_pct": 75.0
+    },
+    "flame": {
+      "texels": 7080,
+      "faces": 276,
+      "luma": [
+        124.012,
+        247.814
+      ],
+      "roughness": [
+        88,
+        104
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        133
+      ],
+      "delta_L_pct": 48.55
+    },
+    "ruby": {
+      "texels": 5992,
+      "faces": 132,
+      "luma": [
+        52.638,
+        82.503
+      ],
+      "roughness": [
+        220,
+        229
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 11.712,
+      "quiet_pct": 80.925,
+      "min_face_quiet_pct": 65.833
+    },
+    "iron": {
+      "texels": 48614,
+      "faces": 1116,
+      "luma": [
+        40.876,
+        119.105
+      ],
+      "roughness": [
+        102,
+        131
+      ],
+      "metallic": [
+        174,
+        203
+      ],
+      "height": [
+        125,
+        133
+      ],
+      "delta_L_pct": 30.678,
+      "quiet_pct": 83.26,
+      "min_face_quiet_pct": 60.0
+    },
+    "lily": {
+      "texels": 4608,
+      "faces": 36,
+      "luma": [
+        158.956,
+        196.799
+      ],
+      "roughness": [
+        220,
+        234
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        123,
+        129
+      ],
+      "delta_L_pct": 14.841,
+      "quiet_pct": 95.985,
+      "min_face_quiet_pct": 90.234
+    },
+    "marquetry": {
+      "texels": 756,
+      "faces": 6,
+      "luma": [
+        134.67,
+        196.799
+      ],
+      "roughness": [
+        220,
+        239
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        121,
+        129
+      ],
+      "delta_L_pct": 24.365,
+      "quiet_pct": 89.583,
+      "min_face_quiet_pct": 84.375
+    },
+    "obs": {
+      "texels": 35394,
+      "faces": 576,
+      "luma": [
+        30.662,
+        59.533
+      ],
+      "roughness": [
+        175,
+        190
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 11.322,
+      "quiet_pct": 100.0,
+      "min_face_quiet_pct": 100.0
+    },
+    "pearl": {
+      "texels": 10800,
+      "faces": 150,
+      "luma": [
+        172.598,
+        215.735
+      ],
+      "roughness": [
+        220,
+        229
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 16.917,
+      "quiet_pct": 100.0,
+      "min_face_quiet_pct": 100.0
+    },
+    "marble": {
+      "texels": 35790,
+      "faces": 432,
+      "luma": [
+        163.113,
+        197.821
+      ],
+      "roughness": [
+        220,
+        229
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 13.611,
+      "quiet_pct": 99.941,
+      "min_face_quiet_pct": 94.167
+    },
+    "silver": {
+      "texels": 28132,
+      "faces": 846,
+      "luma": [
+        154.461,
+        248.003
+      ],
+      "roughness": [
+        90,
+        120
+      ],
+      "metallic": [
+        187,
+        214
+      ],
+      "height": [
+        125,
+        133
+      ],
+      "delta_L_pct": 36.683,
+      "quiet_pct": 84.608,
+      "min_face_quiet_pct": 60.0
+    },
+    "bone": {
+      "texels": 24480,
+      "faces": 300,
+      "luma": [
+        174.381,
+        219.94
+      ],
+      "roughness": [
+        214,
+        225
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 17.866,
+      "quiet_pct": 99.8,
+      "min_face_quiet_pct": 94.167
+    },
+    "sapphire": {
+      "texels": 2744,
+      "faces": 60,
+      "luma": [
+        35.044,
+        62.502
+      ],
+      "roughness": [
+        149,
+        164
+      ],
+      "metallic": [
+        34,
+        47
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 10.768,
+      "quiet_pct": 79.227,
+      "min_face_quiet_pct": 65.833
+    },
+    "wylk": {
+      "texels": 2950,
+      "faces": 162,
+      "luma": [
+        77.017,
+        229.679
+      ],
+      "roughness": [
+        89,
+        111
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        133
+      ],
+      "delta_L_pct": 59.867
+    },
+    "slate": {
+      "texels": 9216,
+      "faces": 72,
+      "luma": [
+        43.233,
+        72.739
+      ],
+      "roughness": [
+        220,
+        234
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        123,
+        129
+      ],
+      "delta_L_pct": 11.571,
+      "quiet_pct": 95.443,
+      "min_face_quiet_pct": 90.234
+    },
+    "brassline": {
+      "texels": 1364,
+      "faces": 12,
+      "luma": [
+        51.305,
+        72.739
+      ],
+      "roughness": [
+        220,
+        229
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 8.406,
+      "quiet_pct": 88.802,
+      "min_face_quiet_pct": 82.812
+    },
+    "basalt": {
+      "texels": 30674,
+      "faces": 462,
+      "luma": [
+        47.725,
+        72.653
+      ],
+      "roughness": [
+        220,
+        229
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 9.776,
+      "quiet_pct": 100.0,
+      "min_face_quiet_pct": 100.0
+    },
+    "blue": {
+      "texels": 40078,
+      "faces": 510,
+      "luma": [
+        46.027,
+        75.116
+      ],
+      "roughness": [
+        220,
+        229
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 11.408,
+      "quiet_pct": 100.0,
+      "min_face_quiet_pct": 100.0
+    },
+    "bronze": {
+      "texels": 80148,
+      "faces": 2346,
+      "luma": [
+        67.366,
+        173.803
+      ],
+      "roughness": [
+        89,
+        116
+      ],
+      "metallic": [
+        194,
+        221
+      ],
+      "height": [
+        125,
+        133
+      ],
+      "delta_L_pct": 41.74,
+      "quiet_pct": 82.258,
+      "min_face_quiet_pct": 50.0
+    },
+    "indigo": {
+      "texels": 2744,
+      "faces": 60,
+      "luma": [
+        35.044,
+        62.502
+      ],
+      "roughness": [
+        149,
+        164
+      ],
+      "metallic": [
+        34,
+        47
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 10.768,
+      "quiet_pct": 80.102,
+      "min_face_quiet_pct": 68.182
+    },
+    "wine": {
+      "texels": 16160,
+      "faces": 198,
+      "luma": [
+        45.393,
+        67.794
+      ],
+      "roughness": [
+        220,
+        229
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 8.785,
+      "quiet_pct": 100.0,
+      "min_face_quiet_pct": 100.0
+    },
+    "dragon": {
+      "texels": 3298,
+      "faces": 138,
+      "luma": [
+        73.801,
+        214.22
+      ],
+      "roughness": [
+        70,
+        90
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        133
+      ],
+      "delta_L_pct": 55.066
+    },
+    "verdant": {
+      "texels": 683,
+      "faces": 6,
+      "luma": [
+        109.761,
+        132.468
+      ],
+      "roughness": [
+        220,
+        229
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 8.905,
+      "quiet_pct": 88.932,
+      "min_face_quiet_pct": 83.203
+    },
+    "teal": {
+      "texels": 31742,
+      "faces": 432,
+      "luma": [
+        69.877,
+        105.68
+      ],
+      "roughness": [
+        220,
+        229
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        129
+      ],
+      "delta_L_pct": 14.04,
+      "quiet_pct": 100.0,
+      "min_face_quiet_pct": 100.0
+    },
+    "thunder": {
+      "texels": 5260,
+      "faces": 192,
+      "luma": [
+        150.138,
+        250.74
+      ],
+      "roughness": [
+        70,
+        90
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        133
+      ],
+      "delta_L_pct": 39.452
+    },
+    "impact": {
+      "texels": 2028,
+      "faces": 66,
+      "luma": [
+        91.285,
+        244.31
+      ],
+      "roughness": [
+        70,
+        90
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        133
+      ],
+      "delta_L_pct": 60.01
+    },
+    "ice": {
+      "texels": 2028,
+      "faces": 66,
+      "luma": [
+        125.826,
+        245.433
+      ],
+      "roughness": [
+        70,
+        90
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        133
+      ],
+      "delta_L_pct": 46.905
+    },
+    "poison": {
+      "texels": 1962,
+      "faces": 54,
+      "luma": [
+        103.221,
+        247.752
+      ],
+      "roughness": [
+        89,
+        110
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        125,
+        133
+      ],
+      "delta_L_pct": 56.679
+    }
+  },
+  "channel_checkers": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "channel_orphans": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "normal_min_blue": 252,
+  "normal_max_length_error": 0.0044346,
+  "emission_leaks": 0,
+  "padding_px": 2,
+  "uv_scope": "unique modular asset faces, instances share library UVs",
+  "max_floor_delta_L_pct": 14.841,
+  "min_wall_floor_quiet_pct": 82.812
+}

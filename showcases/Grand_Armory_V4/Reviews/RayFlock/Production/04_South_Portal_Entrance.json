@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V4 04_South_Portal_Entrance",
+  "source_sha256": "977d7b971d2ef6c673d506a146b225eb860d46b3e9b15c00d091dd4f7a70f954",
+  "request": {
+    "width": 3840,
+    "height": 2160,
+    "samples": 128,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "STRICT",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "KC2QHHL4ZGMUXBGAEZJ46VD44N",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "STRICT",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 128,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "633990b9f59d946d3c8807a69f06de635841d6458f562163ee083e3cf98f27df"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V4 09_East_14Class_Vault_Wide",
+  "source_sha256": "d21ab5bbab47c508556ad5f3465e3658af343d85f412b05f5c29d8c05bb69b5f",
+  "request": {
+    "width": 3840,
+    "height": 2160,
+    "samples": 128,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "STRICT",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "UQAZSTVLG6YKQ2SZJZ3KAQ5K6L",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "STRICT",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 128,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "d36c665135fe4f05185791a3dbe097754941087a7f399be05db8b28a4801d53c"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V4 Pilot 01_Grand_Cathedral_Overview",
+  "source_sha256": "9ceeea1fc7783fae4b245de903efb4ed766b38b2e52de17a698883bde333a5f5",
+  "request": {
+    "width": 1280,
+    "height": 720,
+    "samples": 16,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "STRICT",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "46ZLW7UFLJ3MOPHKP6B54AZ52V",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "STRICT",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 16,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "828117b3cfddb36bd12472fa4d166f2d2912eb215ae1d7d152089e7603ed1175"
+    }
+  ]
+}

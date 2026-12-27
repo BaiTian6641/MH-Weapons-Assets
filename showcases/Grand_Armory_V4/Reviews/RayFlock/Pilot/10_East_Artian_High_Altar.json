@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V4 Pilot 10_East_Artian_High_Altar",
+  "source_sha256": "10cb5d5b2f7b655bba55291ef5d69c263b8c89182c953511574c978c20ddeb48",
+  "request": {
+    "width": 1280,
+    "height": 720,
+    "samples": 16,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "STRICT",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "GNOXBF3YVJYFIUWNI5ZR3FAXKV",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "STRICT",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 16,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "56165b5cea2b4acffebb451675087c2788fd8111df6046b62b2f2ab688dfd60e"
+    }
+  ]
+}

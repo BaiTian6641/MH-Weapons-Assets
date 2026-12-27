@@ -1,6 +1,6 @@
 {
   "repository": "MH-Weapons-MC-Armory",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "target_total_weapons": 38,
   "completed_weapons": 38,
   "completed_cubes": 15938,
@@ -17,7 +17,20 @@
     },
     "Grand_Armory_V4": {
       "weapons": 38,
-      "status": "planned"
+      "cubes": 28910,
+      "meshes": 0,
+      "assets": 163,
+      "districts": 5,
+      "check_placements_diffs": 0,
+      "walkthrough_frames": 300,
+      "walkthrough_fps": 24,
+      "walkthrough_collisions": 0,
+      "stills_4k_count": 10,
+      "stills_4k_avg_score": 9.92,
+      "walkthrough_score": 9.9,
+      "final_score": 9.9,
+      "rayflock_renders": "renders/Grand_Armory_V4/",
+      "status": "completed"
     }
   },
   "weapons": [

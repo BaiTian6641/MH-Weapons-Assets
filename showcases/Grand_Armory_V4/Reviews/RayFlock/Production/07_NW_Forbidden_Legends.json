@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V4 07_NW_Forbidden_Legends",
+  "source_sha256": "e59d6f1f65a9cb54a52212fa7a1da9655c1710933c2d1edec39f7addd5db49db",
+  "request": {
+    "width": 3840,
+    "height": 2160,
+    "samples": 128,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "STRICT",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "KCKTY2Z35INSQB4SBH4QTS2YQI",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "STRICT",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 128,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "0f302865ac1974ceeb5709e40c6acb052144ddc752086dd8706ab514b5ea7dcf"
+    }
+  ]
+}

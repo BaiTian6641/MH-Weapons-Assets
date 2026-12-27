@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V4 Pilot 08_NE_Wilds_Frontier",
+  "source_sha256": "0fe1f8674fe7503a0822f51524ea8c6353d5fe57924d6bde405a407cf944443b",
+  "request": {
+    "width": 1280,
+    "height": 720,
+    "samples": 16,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "STRICT",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "X7ACQ3Q3EGB5PW2VNOLR6T3WB2",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "STRICT",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 16,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "60a6a8f5d9feb83bf3bb5ec7e451a71f5184c506cbd5bbedc60ea99cc3d36d27"
+    }
+  ]
+}

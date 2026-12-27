@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V4 Pilot 06_West_Frost_Apex_Close",
+  "source_sha256": "19baa683ac6dfa5daba90791c22c6cc2777fd3c997a84c3eda5b4c14e0936b0c",
+  "request": {
+    "width": 1280,
+    "height": 720,
+    "samples": 16,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "STRICT",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "KCOA4QZXNDIUN2GBCQKHKGS4IU",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "STRICT",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 16,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "3fa869b6678c72d553b5003aa5c96654d1c64e46b418333ed59b2ba9a36f1d54"
+    }
+  ]
+}

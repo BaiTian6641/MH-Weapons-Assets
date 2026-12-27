@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V4 Pilot 09_East_14Class_Vault_Wide",
+  "source_sha256": "d21ab5bbab47c508556ad5f3465e3658af343d85f412b05f5c29d8c05bb69b5f",
+  "request": {
+    "width": 1280,
+    "height": 720,
+    "samples": 16,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "STRICT",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "6BNW7YXU7GMJUPFAF4DOQ3D7LD",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "STRICT",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 16,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "48f40381f82035a2df86982aa4a3377062ddc084f69ef6416f47637668cddd9c"
+    }
+  ]
+}

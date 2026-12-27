@@ -1,0 +1,221 @@
+{
+  "01": {
+    "visible_corners": 3208,
+    "baked_max_bb": 1.4537525978405241e-09,
+    "with_overrides_max_bb": 1.4537525978405241e-09
+  },
+  "02": {
+    "visible_corners": 3440,
+    "baked_max_bb": 1.2451997872014903e-09,
+    "with_overrides_max_bb": 1.2451997872014903e-09
+  },
+  "03": {
+    "visible_corners": 3440,
+    "baked_max_bb": 1.0552025314800372e-09,
+    "with_overrides_max_bb": 1.0552025314800372e-09
+  },
+  "04": {
+    "visible_corners": 3440,
+    "baked_max_bb": 1.1623070944985529e-09,
+    "with_overrides_max_bb": 1.1623070944985529e-09
+  },
+  "05": {
+    "visible_corners": 3408,
+    "baked_max_bb": 1.5504410925528917e-09,
+    "with_overrides_max_bb": 1.5504410925528917e-09
+  },
+  "06": {
+    "visible_corners": 3368,
+    "baked_max_bb": 1.133706419557757e-09,
+    "with_overrides_max_bb": 1.133706419557757e-09
+  },
+  "06B": {
+    "visible_corners": 3384,
+    "baked_max_bb": 1.1151035298901304e-09,
+    "with_overrides_max_bb": 1.1151035298901304e-09
+  },
+  "07": {
+    "visible_corners": 2992,
+    "baked_max_bb": 1.1671215890378926e-09,
+    "with_overrides_max_bb": 1.1671215890378926e-09
+  },
+  "08": {
+    "visible_corners": 3360,
+    "baked_max_bb": 1.3602374814402716e-09,
+    "with_overrides_max_bb": 1.3602374814402716e-09
+  },
+  "09": {
+    "visible_corners": 3400,
+    "baked_max_bb": 1.1610335026178773e-09,
+    "with_overrides_max_bb": 1.1610335026178773e-09
+  },
+  "10": {
+    "visible_corners": 3392,
+    "baked_max_bb": 1.1906698703449242e-09,
+    "with_overrides_max_bb": 1.1906698703449242e-09
+  },
+  "11": {
+    "visible_corners": 3368,
+    "baked_max_bb": 1.1460975945824383e-09,
+    "with_overrides_max_bb": 1.1460975945824383e-09
+  },
+  "12": {
+    "visible_corners": 3176,
+    "baked_max_bb": 9.711035080011425e-10,
+    "with_overrides_max_bb": 9.711035080011425e-10
+  },
+  "13": {
+    "visible_corners": 3440,
+    "baked_max_bb": 1.180633664328912e-09,
+    "with_overrides_max_bb": 1.180633664328912e-09
+  },
+  "14": {
+    "visible_corners": 2776,
+    "baked_max_bb": 1.0982059483200853e-09,
+    "with_overrides_max_bb": 1.0982059483200853e-09
+  },
+  "15": {
+    "visible_corners": 3200,
+    "baked_max_bb": 1.1841423705486687e-09,
+    "with_overrides_max_bb": 1.1841423705486687e-09
+  },
+  "16": {
+    "visible_corners": 3240,
+    "baked_max_bb": 1.2728131487714977e-09,
+    "with_overrides_max_bb": 1.2728131487714977e-09
+  },
+  "17": {
+    "visible_corners": 3440,
+    "baked_max_bb": 1.1186394516164679e-09,
+    "with_overrides_max_bb": 1.1186394516164679e-09
+  },
+  "18": {
+    "visible_corners": 3416,
+    "baked_max_bb": 1.2856516135176149e-09,
+    "with_overrides_max_bb": 1.2856516135176149e-09
+  },
+  "19": {
+    "visible_corners": 3320,
+    "baked_max_bb": 1.153382312519328e-09,
+    "with_overrides_max_bb": 1.153382312519328e-09
+  },
+  "20": {
+    "visible_corners": 3032,
+    "baked_max_bb": 1.1112654870007242e-09,
+    "with_overrides_max_bb": 1.1112654870007242e-09
+  },
+  "21": {
+    "visible_corners": 3360,
+    "baked_max_bb": 1.1605057901076745e-09,
+    "with_overrides_max_bb": 1.1605057901076745e-09
+  },
+  "22": {
+    "visible_corners": 3440,
+    "baked_max_bb": 1.2156772561851142e-09,
+    "with_overrides_max_bb": 1.2156772561851142e-09
+  },
+  "23": {
+    "visible_corners": 3368,
+    "baked_max_bb": 1.1941275098047225e-09,
+    "with_overrides_max_bb": 1.1941275098047225e-09
+  },
+  "24": {
+    "visible_corners": 3280,
+    "baked_max_bb": 1.1853502585110337e-09,
+    "with_overrides_max_bb": 1.1853502585110337e-09
+  },
+  "25": {
+    "visible_corners": 3272,
+    "baked_max_bb": 1.216113746270344e-09,
+    "with_overrides_max_bb": 1.216113746270344e-09,
+    "glaive_length_bb": 59.99999999953459,
+    "max_shaft_axis_sine": 3.569728788757874e-15
+  },
+  "26": {
+    "visible_corners": 3424,
+    "baked_max_bb": 1.1750701924399243e-09,
+    "with_overrides_max_bb": 1.1750701924399243e-09
+  },
+  "27": {
+    "visible_corners": 3344,
+    "baked_max_bb": 1.1575898225672534e-09,
+    "with_overrides_max_bb": 1.1575898225672534e-09
+  },
+  "28": {
+    "visible_corners": 3416,
+    "baked_max_bb": 1.2855619468516772e-09,
+    "with_overrides_max_bb": 1.2855619468516772e-09
+  },
+  "29": {
+    "visible_corners": 3416,
+    "baked_max_bb": 1.2141859177222361e-09,
+    "with_overrides_max_bb": 1.2141859177222361e-09
+  },
+  "30": {
+    "visible_corners": 3320,
+    "baked_max_bb": 7.996038281514695e-10,
+    "with_overrides_max_bb": 7.996038281514695e-10
+  },
+  "31": {
+    "visible_corners": 3336,
+    "baked_max_bb": 1.2319105736333968e-09,
+    "with_overrides_max_bb": 1.2319105736333968e-09
+  },
+  "32": {
+    "visible_corners": 3440,
+    "baked_max_bb": 1.0898577511983693e-09,
+    "with_overrides_max_bb": 1.0898577511983693e-09
+  },
+  "33": {
+    "visible_corners": 3432,
+    "baked_max_bb": 8.158464986845716e-10,
+    "with_overrides_max_bb": 8.158464986845716e-10,
+    "glaive_length_bb": 63.000000936870705,
+    "max_shaft_axis_sine": 3.885780586188048e-16
+  },
+  "34": {
+    "visible_corners": 3440,
+    "baked_max_bb": 1.2482189888386418e-09,
+    "with_overrides_max_bb": 1.2482189888386418e-09
+  },
+  "35": {
+    "visible_corners": 3424,
+    "baked_max_bb": 1.2109928098478596e-09,
+    "with_overrides_max_bb": 1.2109928098478596e-09
+  },
+  "36": {
+    "visible_corners": 3424,
+    "baked_max_bb": 1.213680882900492e-09,
+    "with_overrides_max_bb": 1.213680882900492e-09
+  },
+  "37": {
+    "visible_corners": 3440,
+    "baked_max_bb": 7.794437615218293e-10,
+    "with_overrides_max_bb": 7.794437615218293e-10
+  },
+  "impact_violet": {
+    "visible_corners": 1264,
+    "baked_max_bb": 1.671545904051418e-09,
+    "with_overrides_max_bb": 1.671545904051418e-09
+  },
+  "fire_blast": {
+    "visible_corners": 1264,
+    "baked_max_bb": 1.6715450659702753e-09,
+    "with_overrides_max_bb": 1.6715450659702753e-09
+  },
+  "dragon_abyss": {
+    "visible_corners": 1264,
+    "baked_max_bb": 1.6715424632608872e-09,
+    "with_overrides_max_bb": 1.6715424632608872e-09
+  },
+  "thunder_arc": {
+    "visible_corners": 1264,
+    "baked_max_bb": 1.511814980587651e-09,
+    "with_overrides_max_bb": 1.511814980587651e-09
+  },
+  "ice_cryo": {
+    "visible_corners": 1264,
+    "baked_max_bb": 1.671545904051418e-09,
+    "with_overrides_max_bb": 1.671545904051418e-09
+  }
+}

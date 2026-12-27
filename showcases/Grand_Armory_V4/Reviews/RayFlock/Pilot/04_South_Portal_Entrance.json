@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V4 Pilot 04_South_Portal_Entrance",
+  "source_sha256": "977d7b971d2ef6c673d506a146b225eb860d46b3e9b15c00d091dd4f7a70f954",
+  "request": {
+    "width": 1280,
+    "height": 720,
+    "samples": 16,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "STRICT",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "JVUS2UQE3CHCB55USWZ6T4QGSU",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "STRICT",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 16,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "1c1329e4d0ee8ea1d7151432cec71381b76529c355e29f3a36215138a53a53d1"
+    }
+  ]
+}

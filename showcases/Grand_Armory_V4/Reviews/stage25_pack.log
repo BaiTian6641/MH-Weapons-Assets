@@ -1,0 +1,19 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:12.014  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Stage25/Baseline/10_East_Artian_High_Altar.blend"
+Info: Saved copy as "10_East_Artian_High_Altar.blend"
+Repacked 10_East_Artian_High_Altar.blend 10cb5d5b2f7b655bba55291ef5d69c263b8c89182c953511574c978c20ddeb48
+00:13.903  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Stage25/Baseline/07_NW_Forbidden_Legends.blend"
+Info: Saved copy as "07_NW_Forbidden_Legends.blend"
+Repacked 07_NW_Forbidden_Legends.blend e59d6f1f65a9cb54a52212fa7a1da9655c1710933c2d1edec39f7addd5db49db
+00:16.232  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Stage25/Baseline/01_Grand_Cathedral_Overview.blend"
+Info: Saved copy as "01_Grand_Cathedral_Overview.blend"
+Repacked 01_Grand_Cathedral_Overview.blend c3e777221cd6943aa606f15fe48228232e3fe8d172ccde552b8b89c5ae25d6d1
+00:17.828  blend            | Read blend: "/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/renders/Grand_Armory_V4/Stage25/Baseline/Grand_Armory_V4_Master.blend"
+Info: Saved copy as "Grand_Armory_V4_Master.blend"
+Repacked Grand_Armory_V4_Master.blend 08f9764f88a923401c8faef9078a62d5ef1ca3d1e4b26bccd866b151583398c8
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

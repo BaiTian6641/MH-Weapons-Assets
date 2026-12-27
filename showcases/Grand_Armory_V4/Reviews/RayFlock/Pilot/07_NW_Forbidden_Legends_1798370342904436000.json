@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V4 Pilot 07_NW_Forbidden_Legends",
+  "source_sha256": "50c36f31670dc1396d2c9d2ee9273d59c4b54fd06bd00857c0e3a0eccd054903",
+  "request": {
+    "width": 1280,
+    "height": 720,
+    "samples": 16,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "STRICT",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "OOF7JZ6UMRG7UFHIEHQNO4QMBW",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "STRICT",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 16,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "1417b80e1f78853da9be7d7c794181e9f1c751d6e8acb93435228f1028937814"
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "stage": 2.5,
+  "blender": "5.3.1",
+  "master": {
+    "file": "Grand_Armory_V4_Master.blend",
+    "sha256": "08f9764f88a923401c8faef9078a62d5ef1ca3d1e4b26bccd866b151583398c8"
+  },
+  "root": "renders/Grand_Armory_V4",
+  "batches": {
+    "01_Grand_Cathedral_Overview": {
+      "file": "Batches/01_Grand_Cathedral_Overview.blend",
+      "sha256": "c3e777221cd6943aa606f15fe48228232e3fe8d172ccde552b8b89c5ae25d6d1",
+      "pilot": {
+        "width": 1280,
+        "height": 720,
+        "samples": 16,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      },
+      "production": {
+        "width": 3840,
+        "height": 2160,
+        "samples": 128,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      }
+    },
+    "02_Central_Nave_Oblique": {
+      "file": "Batches/02_Central_Nave_Oblique.blend",
+      "sha256": "b17a07d19c7f745a6b399fe5d910bdb24a1e5425270f84cd313495c5b9d23972",
+      "pilot": {
+        "width": 1280,
+        "height": 720,
+        "samples": 16,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      },
+      "production": {
+        "width": 3840,
+        "height": 2160,
+        "samples": 128,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      }
+    },
+    "03_World_x_Wilds_Dual_Altar": {
+      "file": "Batches/03_World_x_Wilds_Dual_Altar.blend",
+      "sha256": "0b826c60e4b68ba4a496608f43c9e230489928f2eff29650a20b34b1f1cf7692",
+      "pilot": {
+        "width": 1280,
+        "height": 720,
+        "samples": 16,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      },
+      "production": {
+        "width": 3840,
+        "height": 2160,
+        "samples": 128,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      }
+    },
+    "04_South_Portal_Entrance": {
+      "file": "Batches/04_South_Portal_Entrance.blend",
+      "sha256": "977d7b971d2ef6c673d506a146b225eb860d46b3e9b15c00d091dd4f7a70f954",
+      "pilot": {
+        "width": 1280,
+        "height": 720,
+        "samples": 16,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      },
+      "production": {
+        "width": 3840,
+        "height": 2160,
+        "samples": 128,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      }
+    },
+    "05_West_Alabaster_Cloister": {
+      "file": "Batches/05_West_Alabaster_Cloister.blend",
+      "sha256": "0907466284dcb674fecfe4cbedca7b5ab4e8fdc59a2a0a8c7b16bb84023de01d",
+      "pilot": {
+        "width": 1280,
+        "height": 720,
+        "samples": 16,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      },
+      "production": {
+        "width": 3840,
+        "height": 2160,
+        "samples": 128,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      }
+    },
+    "06_West_Frost_Apex_Close": {
+      "file": "Batches/06_West_Frost_Apex_Close.blend",
+      "sha256": "19baa683ac6dfa5daba90791c22c6cc2777fd3c997a84c3eda5b4c14e0936b0c",
+      "pilot": {
+        "width": 1280,
+        "height": 720,
+        "samples": 16,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      },
+      "production": {
+        "width": 3840,
+        "height": 2160,
+        "samples": 128,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      }
+    },
+    "07_NW_Forbidden_Legends": {
+      "file": "Batches/07_NW_Forbidden_Legends.blend",
+      "sha256": "e59d6f1f65a9cb54a52212fa7a1da9655c1710933c2d1edec39f7addd5db49db",
+      "pilot": {
+        "width": 1280,
+        "height": 720,
+        "samples": 16,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      },
+      "production": {
+        "width": 3840,
+        "height": 2160,
+        "samples": 128,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      }
+    },
+    "08_NE_Wilds_Frontier": {
+      "file": "Batches/08_NE_Wilds_Frontier.blend",
+      "sha256": "0fe1f8674fe7503a0822f51524ea8c6353d5fe57924d6bde405a407cf944443b",
+      "pilot": {
+        "width": 1280,
+        "height": 720,
+        "samples": 16,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      },
+      "production": {
+        "width": 3840,
+        "height": 2160,
+        "samples": 128,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      }
+    },
+    "09_East_14Class_Vault_Wide": {
+      "file": "Batches/09_East_14Class_Vault_Wide.blend",
+      "sha256": "d21ab5bbab47c508556ad5f3465e3658af343d85f412b05f5c29d8c05bb69b5f",
+      "pilot": {
+        "width": 1280,
+        "height": 720,
+        "samples": 16,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      },
+      "production": {
+        "width": 3840,
+        "height": 2160,
+        "samples": 128,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      }
+    },
+    "10_East_Artian_High_Altar": {
+      "file": "Batches/10_East_Artian_High_Altar.blend",
+      "sha256": "10cb5d5b2f7b655bba55291ef5d69c263b8c89182c953511574c978c20ddeb48",
+      "pilot": {
+        "width": 1280,
+        "height": 720,
+        "samples": 16,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      },
+      "production": {
+        "width": 3840,
+        "height": 2160,
+        "samples": 128,
+        "mode": "STILL_CLUSTER_CYCLES",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 1,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "REPLAY_VERIFIED",
+        "denoise": "UNIFIED_OIDN"
+      }
+    },
+    "Walkthrough_24fps": {
+      "file": "Batches/Walkthrough_24fps.blend",
+      "sha256": "c7167e00206943cd993d317505b3d72910de4adf3911b7b0e9be7922669c7d9a",
+      "pilot": {
+        "width": 960,
+        "height": 540,
+        "samples": 12,
+        "mode": "ANIMATION_POOL",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 300,
+        "frame_step": 25,
+        "seed": 173,
+        "finalizer": "NATIVE",
+        "denoise": "PRESERVE_SCENE"
+      },
+      "production": {
+        "width": 1920,
+        "height": 1080,
+        "samples": 48,
+        "mode": "ANIMATION_POOL",
+        "fidelity": "STRICT",
+        "frame_start": 1,
+        "frame_end": 300,
+        "frame_step": 1,
+        "seed": 173,
+        "finalizer": "NATIVE",
+        "denoise": "PRESERVE_SCENE"
+      }
+    }
+  }
+}

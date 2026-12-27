@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V4 Pilot 02_Central_Nave_Oblique",
+  "source_sha256": "b17a07d19c7f745a6b399fe5d910bdb24a1e5425270f84cd313495c5b9d23972",
+  "request": {
+    "width": 1280,
+    "height": 720,
+    "samples": 16,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "STRICT",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "4RJIY737VAGJL5IGIT4PYNNTNW",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "STRICT",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 16,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "378192fad6bbe4f71f74122350fe5ee3318179496bd31f3d75debac0200f55cd"
+    }
+  ]
+}

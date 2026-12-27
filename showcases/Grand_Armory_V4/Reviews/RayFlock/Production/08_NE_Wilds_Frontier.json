@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V4 08_NE_Wilds_Frontier",
+  "source_sha256": "0fe1f8674fe7503a0822f51524ea8c6353d5fe57924d6bde405a407cf944443b",
+  "request": {
+    "width": 3840,
+    "height": 2160,
+    "samples": 128,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "STRICT",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "22SAC57PCPLYQSLTJC5INMP2S7",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "STRICT",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 128,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "fa216c757f4ad8f15036178abf90cf1892376f7c8b4fc8bf030253fd50e4e2cf"
+    }
+  ]
+}

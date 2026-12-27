@@ -1,0 +1,33 @@
+{
+  "label": "Grand Armory V4 05_West_Alabaster_Cloister",
+  "source_sha256": "0907466284dcb674fecfe4cbedca7b5ab4e8fdc59a2a0a8c7b16bb84023de01d",
+  "request": {
+    "width": 3840,
+    "height": 2160,
+    "samples": 128,
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity": "STRICT",
+    "frame_start": 1,
+    "frame_end": 1,
+    "frame_step": 1,
+    "seed": 173,
+    "finalizer": "REPLAY_VERIFIED",
+    "denoise": "UNIFIED_OIDN"
+  },
+  "job": {
+    "job_id": "Q75VAOODGXJD2MWUNPOTYSDWA3",
+    "state": "COMPLETED",
+    "mode": "STILL_CLUSTER_CYCLES",
+    "fidelity_tier": "STRICT",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 128,
+    "completed_frames": 1
+  },
+  "outputs": [
+    {
+      "frame": 1,
+      "sha256": "c93daf04ac99900ae00683bd3be61e7235fcaed493ecfe0192049f1a9fac48de"
+    }
+  ]
+}

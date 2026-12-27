@@ -1,0 +1,39 @@
+28824 visible cubes 82 slot bindings 1.671545904051418e-09 max BB delta
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/showcases/Grand_Armory_V4/Source/build_blender_armory.py:69: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes=True;mat['source_slot']=slot;mat['variant']=variant
+Geometry 9093 batches 43 weapons
+/Users/tianrui6641/Documents/ChatGPT/Tass/MH-Weapons-MC-Armory/showcases/Grand_Armory_V4/Source/build_blender_armory.py:175: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  sk=bpy.data.worlds.new('Winter skylight');sc.world=sk;sk.use_nodes=True
+Bound 88 materials 368 images 190 lights
+Info: Packed 368 file(s)
+Info: Saved copy as "Grand_Armory_V4_Master.blend"
+Packed Grand_Armory_V4_Master.blend 38346535
+Info: Saved copy as "Walkthrough_24fps.blend"
+Packed Walkthrough_24fps.blend 38346631
+Info: Saved copy as "01_Grand_Cathedral_Overview.blend"
+Packed 01_Grand_Cathedral_Overview.blend 38266797
+Info: Saved copy as "02_Central_Nave_Oblique.blend"
+Packed 02_Central_Nave_Oblique.blend 38263583
+Info: Saved copy as "03_World_x_Wilds_Dual_Altar.blend"
+Packed 03_World_x_Wilds_Dual_Altar.blend 38263567
+Info: Saved copy as "04_South_Portal_Entrance.blend"
+Packed 04_South_Portal_Entrance.blend 38263766
+Info: Saved copy as "05_West_Alabaster_Cloister.blend"
+Packed 05_West_Alabaster_Cloister.blend 38263835
+Info: Saved copy as "06_West_Frost_Apex_Close.blend"
+Packed 06_West_Frost_Apex_Close.blend 38262348
+Info: Saved copy as "07_NW_Forbidden_Legends.blend"
+Packed 07_NW_Forbidden_Legends.blend 38265258
+Info: Saved copy as "08_NE_Wilds_Frontier.blend"
+Packed 08_NE_Wilds_Frontier.blend 38263862
+Info: Saved copy as "09_East_14Class_Vault_Wide.blend"
+Packed 09_East_14Class_Vault_Wide.blend 38263871
+Info: Saved copy as "10_East_Artian_High_Altar.blend"
+Packed 10_East_Artian_High_Altar.blend 38253542
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

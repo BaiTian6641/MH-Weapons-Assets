@@ -1,0 +1,77 @@
+{
+  "label": "Grand Armory V4 Pilot Walkthrough_24fps",
+  "source_sha256": "c7167e00206943cd993d317505b3d72910de4adf3911b7b0e9be7922669c7d9a",
+  "request": {
+    "width": 960,
+    "height": 540,
+    "samples": 12,
+    "mode": "ANIMATION_POOL",
+    "fidelity": "STRICT",
+    "frame_start": 1,
+    "frame_end": 300,
+    "frame_step": 25,
+    "seed": 173,
+    "finalizer": "NATIVE",
+    "denoise": "PRESERVE_SCENE"
+  },
+  "job": {
+    "job_id": "MIDEAXUVP4MNSGLDAPUA4ERPI3",
+    "state": "COMPLETED",
+    "mode": "ANIMATION_POOL",
+    "fidelity_tier": "STRICT",
+    "progress_pct": 100,
+    "blender_version": "5.3.1",
+    "completed_samples": 12,
+    "completed_frames": 12
+  },
+  "outputs": [
+    {
+      "frame": 276,
+      "sha256": "57e3632d5cb9026d95e7df3e577a6547dc2924f5c8c65db2e4b8b2e633567f13"
+    },
+    {
+      "frame": 251,
+      "sha256": "0b215bfed898707ca45a8372e6408f58e5a7a13b3c62d8987fa10a35dd32ea22"
+    },
+    {
+      "frame": 226,
+      "sha256": "cbf52362bd2d82523ab60052f4e78bf76e28de0c623a22f7b5081f496f9576c2"
+    },
+    {
+      "frame": 201,
+      "sha256": "4492e4e65d636c1619f64c534d1bcef10322bb889f36d1c60001e019316b07de"
+    },
+    {
+      "frame": 176,
+      "sha256": "8ce999e3b7dd0f49d4286feadc9f6b0b11087d3d6edff3e9d4297e424b99bb07"
+    },
+    {
+      "frame": 151,
+      "sha256": "43d964ddcda177c399454ee5306c5de7a9b72c1a3e509a119b1293c09a311f69"
+    },
+    {
+      "frame": 126,
+      "sha256": "11d475d91d1dda520cc07e460ee5bf8b89714ab5f3389ae6f17177fbad371080"
+    },
+    {
+      "frame": 101,
+      "sha256": "de5ae6af356325b8df6dc79e3d2cbcac0c1cc145503b60b3e1e9b55d0f2ea9e6"
+    },
+    {
+      "frame": 76,
+      "sha256": "55c7296036874073920806e94ca58b7d9f1e3fab987596ea4b5720312c6bbbc7"
+    },
+    {
+      "frame": 51,
+      "sha256": "fbeb282bd8c18ffa91c8c760bc0330a117ba906030fe9e619c3c72a469a266b2"
+    },
+    {
+      "frame": 26,
+      "sha256": "6d12600e005cb9d2d8ec6f3da4e7b9451df931426ab538bc84438cedaaa1594f"
+    },
+    {
+      "frame": 1,
+      "sha256": "fff0ced4aac2f631a16ed091c781fa2d0e92bf1eab09d5afa4117ee6a60ab9f1"
+    }
+  ]
+}

@@ -6,15 +6,17 @@
 - **`v1.0.0` (`55dedc3`)**: 20 V3.5 Master Weapons (`8,362` pure cubes, `9.885/10` avg) + `Grand_Armory_V3` Three-Wing Sanctuary (`9.9/10`, 8×4K + 240f 24fps RayFlock GPU cluster renders).
 - **Wave A (`cbfe9f9`)**: Completed **14/14 Gogmazios family** (`20`–`26`, `9.90/10` avg) + `14×5 = 70` zero-chassis-diff elemental matrix + `25_Gogmazios_IG` V3.1 rigid straight `60.00 BB` pole.
 - **Wave B (`7c19605`)**: Completed **7/7 Star Monsters & Forbidden Elder Dragons** (`27`–`33`, `9.90/10` avg) including rigid straight `63.00 BB` `33_Velkhana_IG` + 4-pivot Frost Butterfly Kinsect.
-- **`v2.0.0` (38 / 38 Grand Slam)**: Completed **4/4 *MH Wilds* Icons** (`34`–`37`, led by Nolan Lu's *Shatterseal* at **`10.0 / 10`**!) — **38 / 38 Master Weapons**, **`15,938` Pure Sculpted Cubes (`0` meshes)**, **`9.895 / 10` Overall Blind-Audit Average**!
-- **Phase 4 (`Grand_Armory_V4`)**: 38-Weapon Cathedral Showcase + RayFlock GPU Cluster 4K & 24fps Walkthrough (in progress).
+- **`v2.0.0` (`9c7423f`)**: Completed **4/4 *MH Wilds* Icons** (`34`–`37`, led by Nolan Lu's *Shatterseal* at **`10.0 / 10`**!) — **38 / 38 Master Weapons**, **`15,938` Pure Sculpted Cubes (`0` meshes)**, **`9.895 / 10` Overall Blind-Audit Average**!
+- **`v2.1.0` (`Grand_Armory_V4` Final Museum Pass — `9.9 / 10`)**: 5-District 38-Weapon Grand Cathedral (`28,910` pure cubes, `163` modular assets, `check_placements.py 0` diff, `0` collisions) rendered 100% on the **RayFlock GPU Cluster** (Blender `5.3.1`, `OPTIX`/`HIP`/`METAL`, `0` local Cycles renders): **10 × 4K (`3840×2160 @ 128 spp`) Stills (`9.92/10` avg, `03` & `10` = `10.0/10`) + 300-Frame (`12.5s`) `1080p @ 48 spp` 24fps Walkthrough (`9.9/10`)**!
 
-## Curated 4K Posters
+## Curated 4K Posters & `Grand_Armory_V4` Galleries
 - **All 38 Weapons Master Wall**: [`posters/all_38_weapons_master_poster.png`](posters/all_38_weapons_master_poster.png) (`4096×2560`)
 - **Gogmazios 14/14 Complete Arsenal**: [`posters/gogmazios_14_weapons_complete_poster.png`](posters/gogmazios_14_weapons_complete_poster.png) (`3840×2160`)
 - **Gogma Artian 14×5 = 70 Elemental Matrix**: [`posters/gogmazios_14x5_elements_poster.png`](posters/gogmazios_14x5_elements_poster.png) (`3840×2320`)
 - **Wave B 7 Star & Elder Dragon Legends**: [`posters/legends_7_weapons_poster.png`](posters/legends_7_weapons_poster.png) (`3840×2160`)
 - **Wave C 4 *MH Wilds* Icons**: [`posters/wilds_4_icons_poster.png`](posters/wilds_4_icons_poster.png) (`3840×2160`)
+- **`Grand_Armory_V4` 10×4K Stills Gallery**: [`showcases/Grand_Armory_V4/Preview/final_stills_gallery.png`](showcases/Grand_Armory_V4/Preview/final_stills_gallery.png)
+- **`Grand_Armory_V4` 300-Frame 24fps Keyframes & WebP**: [`showcases/Grand_Armory_V4/Preview/walkthrough_keyframes_sheet.png`](showcases/Grand_Armory_V4/Preview/walkthrough_keyframes_sheet.png) · [`walkthrough_preview_12fps.webp`](showcases/Grand_Armory_V4/Preview/walkthrough_preview_12fps.webp) · local MP4 `renders/Grand_Armory_V4/Grand_Armory_V4_Walkthrough_24fps.mp4`
 
 ## Master Roster (`38 / 38` Completed · All `14 / 14` Weapon Classes)
 
