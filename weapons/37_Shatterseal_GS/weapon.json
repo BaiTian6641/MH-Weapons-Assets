@@ -1,0 +1,71 @@
+{
+  "id": "37",
+  "folder": "37_Shatterseal_GS",
+  "name_en": "Shatterseal",
+  "name_zh": "破碎封镜之剑",
+  "alias_zh": "玻璃大剑",
+  "concept_artist": "Nolan Lu",
+  "monster": null,
+  "weapon_class": "Great Sword",
+  "family": "Wave_C_Wilds",
+  "version": "v3",
+  "stage": "W2",
+  "status": "completed",
+  "w1_blind_audit_score": 9.9,
+  "cubes": 430,
+  "meshes": 0,
+  "bones": 55,
+  "bbmodel": "Model/Shatterseal_GS.bbmodel",
+  "animations": [
+    "idle_shattered",
+    "charge_lv1_to_lv3",
+    "tcs_sealed_monolith",
+    "sheathed_back",
+    "shattering_reflection_loop"
+  ],
+  "fps": 24,
+  "clusters": [
+    "cluster_1_core_anchor",
+    "cluster_2_upper_right_corner",
+    "cluster_3_mid_lower_splinters",
+    "cluster_4_lower_right_shards"
+  ],
+  "lv3_seal_frame": 34,
+  "lv3_seal_error_bb": 0.0,
+  "resolution": {
+    "width": 768,
+    "height": 768
+  },
+  "pixel_density": 4,
+  "material_groups": 2,
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "textures": {
+    "atlas": "Textures/{channel}.png",
+    "mer": "Textures/mer.png",
+    "flipbook": "Textures/shatterseal_rift_glow_{channel}.png",
+    "frame_size": [
+      64,
+      64
+    ],
+    "frames": 8,
+    "fps": 10
+  },
+  "previews": [
+    "Preview/pbr_hero.png",
+    "Preview/showcase_sheet.png",
+    "Preview/morph_strip.png",
+    "Preview/pbr_channels_sheet.png",
+    "Preview/shattering_reflection_loop.webp"
+  ],
+  "metrics": "Preview/deai_metrics.json",
+  "source": "Source/build_shatterseal_gs_v3.py",
+  "live_blockbench_validated": false,
+  "blind_audit_score": 10.0
+}

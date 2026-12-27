@@ -1,0 +1,64 @@
+{
+  "id": "35",
+  "folder": "35_ReyDau_LBG",
+  "name_en": "Szelatya Clairgun (Rey Dau Railgun LBG)",
+  "name_zh": "煌雷龙电磁轨道轻弩",
+  "monster": "Rey Dau",
+  "weapon_class": "Light Bowgun",
+  "family": "Wave_C_Wilds",
+  "version": "v3",
+  "status": "completed",
+  "stage": "W2",
+  "w1_blind_audit_score": 9.7,
+  "blind_audit_score": 9.9,
+  "cubes": 428,
+  "meshes": 0,
+  "bones": 40,
+  "bbmodel": "Model/ReyDau_LBG.bbmodel",
+  "bbmodel_sha256": "23dc51b0883a1d91a3f049f9bd17008a5ba62ae19f37cf6d0b86524dd82fab72",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "animations": [
+    "idle_drawn",
+    "rail_charge_expanded",
+    "recoil_fire",
+    "reload_canister",
+    "stow",
+    "stowed_compact",
+    "draw"
+  ],
+  "fps": 24,
+  "resolution": {
+    "width": 896,
+    "height": 896
+  },
+  "pixel_density": 4,
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "textures": {
+    "cold": "Textures/cold_{channel}.png",
+    "peak": "Textures/{channel}.png",
+    "flipbook": "Textures/rail_arc_{channel}.png",
+    "frame_size": [
+      256,
+      64
+    ],
+    "frames": 8,
+    "fps": 10
+  },
+  "previews": [
+    "Preview/pbr_hero.png",
+    "Preview/showcase_sheet.png",
+    "Preview/morph_strip.png",
+    "Preview/pbr_channels_sheet.png"
+  ],
+  "metrics": "Preview/deai_metrics.json",
+  "source": "Source/build_reydau_lbg_v3.py",
+  "live_blockbench_validated": false
+}

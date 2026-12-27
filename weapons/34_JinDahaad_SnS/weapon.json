@@ -1,0 +1,55 @@
+{
+  "id": "34",
+  "folder": "34_JinDahaad_SnS",
+  "name_en": "Precipice Mateptro (Jin Dahaad Flail SnS)",
+  "name_zh": "冻峰龙连枷片手剑",
+  "monster": "Jin Dahaad",
+  "weapon_class": "Sword & Shield",
+  "family": "Wave_C_Wilds",
+  "version": "v3",
+  "status": "completed",
+  "blind_audit_score": 9.9,
+  "w1_blind_audit_score": 9.8,
+  "cubes": 430,
+  "bones": 19,
+  "meshes": 0,
+  "primary_element": "ice",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "bbmodel": "Model/JinDahaad_SnS.bbmodel",
+  "bbmodel_sha256": "cf85eb8590bec60c75c8c7861b62db3322d74b43079b1a56158ba1451e1e5b1e",
+  "animations": [
+    "idle_drawn",
+    "flail_whip_swing",
+    "shield_bash_guard",
+    "sheathed_back"
+  ],
+  "fps": 24,
+  "resolution": {
+    "width": 704,
+    "height": 704
+  },
+  "texture_channels": [
+    "albedo",
+    "normal",
+    "roughness",
+    "metallic",
+    "height",
+    "emissive"
+  ],
+  "packed_texture": "Textures/mer.png",
+  "flipbook": {
+    "path": "Textures/emissive_anim.png",
+    "frames": 8,
+    "fps": 10,
+    "clip": "flail_whip_swing",
+    "window_seconds": [
+      0.4,
+      1.2
+    ],
+    "first_exposed_frame": 4,
+    "phase": "floor(10 * clip_seconds) % 8"
+  },
+  "audit": "Preview/deai_metrics.json",
+  "live_blockbench_validated": false
+}

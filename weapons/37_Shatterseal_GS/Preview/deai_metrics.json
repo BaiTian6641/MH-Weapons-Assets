@@ -1,0 +1,213 @@
+{
+  "faces": 2580,
+  "texels": 104326,
+  "atlas": [
+    768,
+    768
+  ],
+  "min_uv_det": 1,
+  "uv_overlaps": 0,
+  "atlas_checkers": 0,
+  "atlas_orphans": 0,
+  "dark_frames": 0,
+  "white_rims": 0,
+  "checkers": 0,
+  "orphans": 0,
+  "materials": {
+    "shatterseal_mirror_prism": {
+      "texels": 78012,
+      "faces": 1276,
+      "luma": [
+        65.612,
+        251.869
+      ],
+      "roughness": [
+        36,
+        61
+      ],
+      "metallic": [
+        217,
+        239
+      ],
+      "height": [
+        118,
+        136
+      ],
+      "delta_L_pct": 73.042,
+      "quiet_pct": 76.969,
+      "min_face_quiet_pct": 55.102
+    },
+    "tarnished_gold": {
+      "texels": 16464,
+      "faces": 684,
+      "luma": [
+        46.788,
+        183.667
+      ],
+      "roughness": [
+        65,
+        86
+      ],
+      "metallic": [
+        220,
+        239
+      ],
+      "height": [
+        119,
+        135
+      ],
+      "delta_L_pct": 53.678,
+      "quiet_pct": 70.791,
+      "min_face_quiet_pct": 55.102
+    },
+    "alabaster_bone": {
+      "texels": 1824,
+      "faces": 72,
+      "luma": [
+        185.509,
+        235.614
+      ],
+      "roughness": [
+        137,
+        152
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        124,
+        131
+      ],
+      "delta_L_pct": 19.649,
+      "quiet_pct": 82.895,
+      "min_face_quiet_pct": 76.923
+    },
+    "brass": {
+      "texels": 7910,
+      "faces": 534,
+      "luma": [
+        73.754,
+        238.929
+      ],
+      "roughness": [
+        65,
+        82
+      ],
+      "metallic": [
+        223,
+        237
+      ],
+      "height": [
+        122,
+        133
+      ],
+      "delta_L_pct": 64.775,
+      "quiet_pct": 79.229,
+      "min_face_quiet_pct": 56.25
+    },
+    "shatterseal_rift_glow": {
+      "texels": 116,
+      "faces": 14,
+      "luma": [
+        80.056,
+        235.941
+      ],
+      "roughness": [
+        43,
+        43
+      ],
+      "metallic": [
+        232,
+        232
+      ],
+      "height": [
+        131,
+        131
+      ],
+      "delta_L_pct": 61.131
+    }
+  },
+  "channel_checkers": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "channel_orphans": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "normal_min_blue": 241,
+  "normal_max_length_error": 0.0051081,
+  "flipbook_checkers": 0,
+  "flipbook_orphans": 0,
+  "pixel_density": 4,
+  "padding_px": 2,
+  "padded_overlaps": 0,
+  "padding_mismatches": 0,
+  "quiet_pixels": 79479,
+  "non_emissive_texels": 104210,
+  "quiet_pct": 76.268,
+  "min_face_quiet_pct": 55.102,
+  "cubes": 430,
+  "meshes": 0,
+  "bones": 55,
+  "material_groups": 2,
+  "min_cube_dimension_bb": 0.32,
+  "emission_leaks": 0,
+  "emissive_faces": 14,
+  "emission": {
+    "fps": 10,
+    "frames": 8,
+    "frame_px": [
+      64,
+      64
+    ],
+    "peak_used_texels": 116,
+    "texture_leaks": 0,
+    "flipbook_leaks": 0,
+    "idle_and_carry_visible_emission_pixels": 0,
+    "visible_pixels_across_four_views": {
+      "idle_shattered@0": 0,
+      "idle_shattered@18": 0,
+      "idle_shattered@36": 0,
+      "idle_shattered@54": 0,
+      "sheathed_back@0": 0,
+      "charge_lv1_to_lv3@33": 0,
+      "tcs_sealed_monolith@15": 0,
+      "tcs_sealed_monolith@20": 0,
+      "tcs_sealed_monolith@48": 0,
+      "tcs_sealed_monolith@0": 2014
+    }
+  },
+  "animations": {
+    "fps": 24,
+    "scale_tracks": 0,
+    "loop_error_bb": {
+      "idle_shattered": 0.0,
+      "sheathed_back": 0.0,
+      "shattering_reflection_loop": 0.0
+    },
+    "max_loop_error_bb": 0.0,
+    "clip_joins_bb": {
+      "idle_shattered -> charge_lv1_to_lv3": 0.0,
+      "charge_lv1_to_lv3 -> tcs_sealed_monolith": 0.0,
+      "tcs_sealed_monolith -> idle_shattered": 0.0
+    },
+    "seal_frame": 34,
+    "seal_hold_end": 40,
+    "corners_compared": 3440,
+    "seal_max_error_bb": 0.0,
+    "gaps_per_side_100_samples_per_bb": {
+      "front": 0,
+      "rear": 0
+    }
+  }
+}

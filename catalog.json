@@ -1,10 +1,10 @@
 {
   "repository": "MH-Weapons-MC-Armory",
-  "version": "1.2.0-wave-b",
+  "version": "2.0.0",
   "target_total_weapons": 38,
-  "completed_weapons": 35,
-  "completed_cubes": 14650,
-  "completed_avg_score": 9.8914,
+  "completed_weapons": 38,
+  "completed_cubes": 15938,
+  "completed_avg_score": 9.8947,
   "weapon_classes_target": 14,
   "gogmazios_family_completed": 14,
   "gogmazios_family_target": 14,
@@ -1190,16 +1190,25 @@
       "monster": "Jin Dahaad",
       "weapon_class": "Sword & Shield",
       "family": "Wave_C_Wilds",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 430,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/JinDahaad_SnS.bbmodel",
+      "bbmodel_sha256": "cf85eb8590bec60c75c8c7861b62db3322d74b43079b1a56158ba1451e1e5b1e",
       "variant_elements": [],
       "variant_bbmodels": [],
-      "animations": []
+      "animations": [
+        "idle_drawn",
+        "flail_whip_swing",
+        "shield_bash_guard",
+        "sheathed_back"
+      ],
+      "resolution": {
+        "width": 704,
+        "height": 704
+      }
     },
     {
       "id": "35",
@@ -1240,16 +1249,25 @@
       "monster": "Arkveld",
       "weapon_class": "Dual Blades",
       "family": "Wave_C_Wilds",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 9.9,
+      "cubes": 428,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/Arkveld_DB.bbmodel",
+      "bbmodel_sha256": "4e671606ab857eba4f6b58ca71b836952b282b984e59ba57be2a5a38e085037f",
       "variant_elements": [],
       "variant_bbmodels": [],
-      "animations": []
+      "animations": [
+        "idle_normal",
+        "demon_mode_transform",
+        "demon_flurry_slash",
+        "dual_sheathed"
+      ],
+      "resolution": {
+        "width": 768,
+        "height": 768
+      }
     },
     {
       "id": "37",
@@ -1259,16 +1277,26 @@
       "monster": "Design Contest Winner",
       "weapon_class": "Great Sword",
       "family": "Wave_C_Wilds",
-      "version": "planned",
-      "status": "planned",
-      "blind_audit_score": null,
-      "cubes": null,
+      "version": "v3.0",
+      "status": "completed",
+      "blind_audit_score": 10.0,
+      "cubes": 430,
       "meshes": 0,
-      "bbmodel": null,
-      "bbmodel_sha256": null,
+      "bbmodel": "Model/Shatterseal_GS.bbmodel",
+      "bbmodel_sha256": "ba1cb7bc8a12cbd2954b76714a0f489c8e3966e4b9ed8bc56d621d3c647d73ce",
       "variant_elements": [],
       "variant_bbmodels": [],
-      "animations": []
+      "animations": [
+        "idle_shattered",
+        "charge_lv1_to_lv3",
+        "tcs_sealed_monolith",
+        "sheathed_back",
+        "shattering_reflection_loop"
+      ],
+      "resolution": {
+        "width": 768,
+        "height": 768
+      }
     }
   ]
 }

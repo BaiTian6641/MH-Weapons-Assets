@@ -1,0 +1,233 @@
+{
+  "faces": 2580,
+  "texels": 118956,
+  "atlas": [
+    704,
+    704
+  ],
+  "min_uv_det": 1,
+  "uv_overlaps": 0,
+  "atlas_checkers": 0,
+  "atlas_orphans": 0,
+  "dark_frames": 0,
+  "white_rims": 0,
+  "checkers": 0,
+  "orphans": 0,
+  "materials": {
+    "charred_leather": {
+      "texels": 3592,
+      "faces": 198,
+      "luma": [
+        33.335,
+        76.766
+      ],
+      "roughness": [
+        215,
+        229
+      ],
+      "metallic": [
+        0,
+        0
+      ],
+      "height": [
+        121,
+        131
+      ],
+      "delta_L_pct": 17.032,
+      "quiet_pct": 90.451,
+      "min_face_quiet_pct": 55.0
+    },
+    "tarnished_gold": {
+      "texels": 24400,
+      "faces": 1032,
+      "luma": [
+        75.573,
+        213.688
+      ],
+      "roughness": [
+        67,
+        96
+      ],
+      "metallic": [
+        210,
+        234
+      ],
+      "height": [
+        121,
+        135
+      ],
+      "delta_L_pct": 54.163,
+      "quiet_pct": 88.324,
+      "min_face_quiet_pct": 55.0
+    },
+    "jindahaad_bronze_fin": {
+      "texels": 29982,
+      "faces": 666,
+      "luma": [
+        48.951,
+        195.095
+      ],
+      "roughness": [
+        67,
+        96
+      ],
+      "metallic": [
+        210,
+        234
+      ],
+      "height": [
+        121,
+        135
+      ],
+      "delta_L_pct": 57.311,
+      "quiet_pct": 85.264,
+      "min_face_quiet_pct": 55.0
+    },
+    "espresso_iron": {
+      "texels": 20702,
+      "faces": 120,
+      "luma": [
+        20.637,
+        50.38
+      ],
+      "roughness": [
+        146,
+        174
+      ],
+      "metallic": [
+        92,
+        122
+      ],
+      "height": [
+        121,
+        130
+      ],
+      "delta_L_pct": 11.664,
+      "quiet_pct": 94.271,
+      "min_face_quiet_pct": 58.152
+    },
+    "jindahaad_verdigris": {
+      "texels": 40280,
+      "faces": 564,
+      "luma": [
+        59.605,
+        181.097
+      ],
+      "roughness": [
+        174,
+        204
+      ],
+      "metallic": [
+        21,
+        40
+      ],
+      "height": [
+        121,
+        132
+      ],
+      "delta_L_pct": 47.644,
+      "quiet_pct": 84.307,
+      "min_face_quiet_pct": 55.0
+    }
+  },
+  "channel_checkers": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "channel_orphans": {
+    "albedo": 0,
+    "normal": 0,
+    "roughness": 0,
+    "metallic": 0,
+    "height": 0,
+    "emissive": 0
+  },
+  "normal_min_blue": 248,
+  "normal_max_length_error": 0.0045571,
+  "px_per_BB": 4,
+  "padding_px": 2,
+  "min_face_quiet_pct": 55.0,
+  "thermal": {
+    "frames": 8,
+    "fps": 10,
+    "window_seconds": [
+      0.4,
+      1.2
+    ],
+    "cold_emission_pixels": 0,
+    "emission_leaks": 0,
+    "exposed_faces": 13,
+    "active_texels": 1376,
+    "checkers": 0,
+    "orphans": 0
+  },
+  "kinematics": {
+    "joints": 4,
+    "links": 3,
+    "link_pitch_BB": 3.26,
+    "minimum_pin_seat_BB": 0.065,
+    "scale_tracks": 0,
+    "clips": {
+      "idle_drawn": {
+        "frames_sampled": 49,
+        "exposed_frames": [],
+        "max_join_gap_BB": 0.0,
+        "max_pitch_error_BB": 0.0,
+        "endpoint_error_BB": 0.0,
+        "idle_boundary_error_BB": 0.0
+      },
+      "flail_whip_swing": {
+        "frames_sampled": 45,
+        "exposed_frames": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "max_join_gap_BB": 0.0,
+        "max_pitch_error_BB": 0.0,
+        "endpoint_error_BB": 0.0,
+        "idle_boundary_error_BB": 0.0
+      },
+      "shield_bash_guard": {
+        "frames_sampled": 33,
+        "exposed_frames": [],
+        "max_join_gap_BB": 0.0,
+        "max_pitch_error_BB": 0.0,
+        "endpoint_error_BB": 0.0,
+        "idle_boundary_error_BB": 0.0
+      },
+      "sheathed_back": {
+        "frames_sampled": 49,
+        "exposed_frames": [],
+        "max_join_gap_BB": 0.0,
+        "max_pitch_error_BB": 0.0,
+        "endpoint_error_BB": 0.0
+      }
+    }
+  },
+  "quiet_pct": 87.292,
+  "min_cube_dimension_BB": 0.34,
+  "cubes": 430,
+  "bones": 19,
+  "meshes": 0
+}

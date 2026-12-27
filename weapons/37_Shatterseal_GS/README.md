@@ -1,0 +1,79 @@
+# Shatterseal · 破碎封镜之剑
+
+**Great Sword · MH Wilds · 37 · W2 v3**  
+Based on [Nolan Lu’s contest concept and four-cluster rig sheet](_inputs/refs/01_nolan_lu_official_concept.png).
+
+[Open the Blockbench project](Model/Shatterseal_GS.bbmodel) · [Play the 24 fps loop](Preview/shattering_reflection_loop.webp) · [Inspect the showcase](Preview/showcase_sheet.png)
+
+![Shatterseal floating with its glass fragments separated](Preview/pbr_hero.png)
+
+## Viewing the model
+
+The Blockbench 5.0 Free project embeds two material groups. The edit pose is the sealed mirror with a cold impact scar. For the suspended silhouette, select `idle_shattered` in Animate. Select `shattering_reflection_loop` for the full action. Material view uses the embedded PBR maps. Enable animated texture playback for the changing colors of the rift. The physical inlays follow the bones even if the texture clock is paused.
+
+The hilt points up along +Y. The +Z face shows the gold spine on the left and the cutting land on the right. The sealed weapon is approximately 66 BB long with a 12 BB blade, a 2 BB mirror core and a 0.56 BB cutting land. The back-carry pose has a fixed 27° cant and a 2.6 BB offset behind the grip. It is a weapon-only pose, with no hunter model attached.
+
+## Rig and motion
+
+The approved silhouette is built from 430 cubes and 55 bones. The four primary groups sit directly under `shatterseal`. Children handle secondary splinters, paired bevels, and the eight short-travel inlay controls.
+
+| Group | What moves |
+|---|---|
+| `cluster_1_core_anchor` | Ivory grip, five collars, pommel, gold scrolls and upper-left mirror |
+| `cluster_2_upper_right_corner` | Detached corner, quillon cap, lancet and radial fan |
+| `cluster_3_mid_lower_splinters` | Long central fragments, lower-left tip and edge slivers |
+| `cluster_4_lower_right_shards` | Outer foot, needle and corner chip |
+
+All clips use 24 fps position and rotation keys. Frame numbers start at zero. The last key of a loop closes onto its first key.
+
+| Animation | Frames | Action |
+|---|---|---|
+| `idle_shattered` | 0–72 | Three seconds of phase-offset levitation |
+| `charge_lv1_to_lv3` | 0–40 | Lv1 at F9, Lv2 at F23, final pull from F31 and Lv3 lock at F34 |
+| `tcs_sealed_monolith` | 0–48 | Starts sealed, winds up at F8, impacts at F14, opens on F15 and rebounds at F20 |
+| `sheathed_back` | 0–48 | Closed diagonal carry with the glow buried |
+| `shattering_reflection_loop` | 0–160 | Idle, charge and cleave joined at F72 and F112, with impact at F126 |
+
+The [charge strip](Preview/morph_strip.png) uses a locked front camera across the top row. The lower row follows the cleave and magnifies the break. The [motion proof](Preview/shattering_reflection_loop.webp) is silent, with 160 frames in 6.667 seconds.
+
+## Surface and light
+
+The build projects two hand-authored pixel paintings from the sealed blade onto the individual shards. The two horizons differ. Both sides share the crater and branching hairlines. Reflection bands change color without cutting into the height map. The crater floor descends to 118 and its rim reaches 136. Inclined cuts and slightly recessed glass lips prevent the beveled faces from fighting the silver flats. W2 replaces buried W1 edge fillers with deeper bevels and uses the recovered cube budget for 14 solid rift inlays.
+
+[Six-channel sheet and rift frames](Preview/pbr_channels_sheet.png) · [Texture files](Textures/) · [Manifest](weapon.json)
+
+- The 768 × 768 PNG set is the combined frame-zero atlas. Albedo and emission use sRGB. The normal map uses OpenGL +Y. Height, metallic and roughness use linear 8-bit values. `mer.png` packs metallic, emissive strength and roughness into R, G and B.
+- The upper-left 64 × 64 reservation holds the 14 luminous face islands. Blockbench uses a separate animated material at those UVs and clears the reservation in the embedded static group. Only the outward faces of the inlays use the animated material. All other faces have zero emission.
+- `shatterseal_rift_glow_*.png` holds eight vertically stacked 64 × 64 frames at 10 fps. The inlays stay inside the host fragments until the final catch. Only their slanted edges appear at peak charge. They retract at the break. Each file uses the same layout and two-pixel edge padding.
+- The build specializes the supplied De-AI recipes in memory for this weapon. It keeps the supplied clustering, normal derivation and audit functions. The original tools and W1 project remain unchanged.
+
+| Material | Metallic bytes | Roughness bytes | Quiet area |
+|---|---:|---:|---:|
+| Mercury mirror and slate bevels | 217–239 | 36–61 | 76.969% |
+| Antique frame | 220–239 | 65–86 | 70.791% |
+| Polished gold trim | 223–237 | 65–82 | 79.229% |
+| Porcelain | 0 | 137–152 | 82.895% |
+
+## Verification
+
+[Full De-AI and pose metrics](Preview/deai_metrics.json)
+
+- 430 cubes, zero meshes, 0.32 BB minimum dimension, no scale tracks.
+- 2,580 face islands at 4 px/BB, rounded to the nearest whole texel with a one-texel minimum. The minimum UV determinant is 1. There are zero UV or padding overlaps, padding mismatches, checkerboards, or orphan pixels.
+- 79,479 of 104,210 non-emissive face texels are quiet, or 76.268%. The least quiet face measures 55.102%. The maximum normal length error is 0.0051081.
+- The full atlas and all eight strip frames have zero emission outside the allowed inlay islands and their padding. Four viewing angles at four idle times and the back-carry pose show zero visible emission.
+- All 3,440 exported cube corners match the opening TCS pose with 0.0 BB maximum deviation throughout charge F34–40. The three clip joins and three loop boundaries have 0.0 BB maximum deviation. A separate glass-only coverage test at 100 samples per BB on each axis finds zero uncovered samples on either side of the sealed rectangle.
+
+The supplied Blockbench reader and NumPy rasterizer evaluate the saved project. The studio previews use GGX lighting, shadow maps and analytic softbox reflections. Lighting and texture playback can differ in a live editor. Live Blockbench and in-game validation have not been run. No Blender rendering is involved.
+
+## Rebuild
+
+Run from the weapon directory with Python 3, NumPy and Pillow. The build reads [the approved W1 model](Model/Shatterseal_GS_W1.bbmodel) and the local `_inputs` modules. It writes the W2 model, texture maps, manifest, audit and four PNG previews.
+
+```sh
+./Source/build_shatterseal_gs_v3.py
+```
+
+Pass `--webp` to regenerate the separate animated preview as well. That option needs Pillow with animated WebP support. The five model clips are always included.
+
+[Build source](Source/build_shatterseal_gs_v3.py) · [W1 silhouette reference](Preview/w1_silhouette_sheet.png)

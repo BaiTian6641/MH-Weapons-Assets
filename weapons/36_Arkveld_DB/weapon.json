@@ -1,0 +1,37 @@
+{
+  "id": "36",
+  "folder": "36_Arkveld_DB",
+  "name_en": "Inspired Ywain",
+  "name_zh": "锁刃龙双剑",
+  "monster": "Arkveld",
+  "weapon_class": "Dual Blades",
+  "family": "Wilds",
+  "version": "v3",
+  "status": "completed",
+  "w1_blind_audit_score": 9.6,
+  "cubes": 428,
+  "bones": 78,
+  "meshes": 0,
+  "bbmodel": "Model/Arkveld_DB.bbmodel",
+  "bbmodel_sha256": "4e671606ab857eba4f6b58ca71b836952b282b984e59ba57be2a5a38e085037f",
+  "variant_elements": [],
+  "variant_bbmodels": [],
+  "animations": [
+    "idle_normal",
+    "demon_mode_transform",
+    "demon_flurry_slash",
+    "dual_sheathed"
+  ],
+  "resolution": {
+    "width": 768,
+    "height": 768
+  },
+  "fps": 24,
+  "material_groups": 2,
+  "emission": {
+    "frames": 8,
+    "fps": 10,
+    "cell_px": 96
+  },
+  "blind_audit_score": 9.9
+}
